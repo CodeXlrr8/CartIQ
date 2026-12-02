@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  --cq-bg: #11131a;
+  --cq-surface: #1a1d27;
+  --cq-border: #282c3a;
+  --cq-red: #ff3b3b;
+  --cq-green: #10b981;
+  --cq-amber: #f59e0b;
+  --cq-text: #f8fafc;
+  --cq-muted: #94a3b8;
+
+  --cq-red-tint: rgba(255, 59, 59, 0.12);
+  --cq-green-tint: rgba(16, 185, 129, 0.12);
+  --cq-amber-tint: rgba(245, 158, 11, 0.12);
+  --cq-red-glow: 0 0 0 4px rgba(255, 59, 59, 0.25);
+}
+
+@theme inline {
+  --color-cq-bg: var(--cq-bg);
+  --color-cq-surface: var(--cq-surface);
+  --color-cq-border: var(--cq-border);
+  --color-cq-red: var(--cq-red);
+  --color-cq-green: var(--cq-green);
+  --color-cq-amber: var(--cq-amber);
+  --color-cq-text: var(--cq-text);
+  --color-cq-muted: var(--cq-muted);
+  --font-sans: var(--font-jakarta), "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  color-scheme: dark;
+  background-color: var(--cq-bg);
+  color: var(--cq-text);
+}
+
+body {
+  background-color: var(--cq-bg);
+  color: var(--cq-text);
+  font-family: var(--font-jakarta), "Inter", system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.cq-red-tint {
+  background-color: var(--cq-red-tint);
+  border-color: var(--cq-red);
+}
+
+.cq-green-tint {
+  background-color: var(--cq-green-tint);
+  border-color: var(--cq-green);
+}
+
+.cq-amber-tint {
+  background-color: var(--cq-amber-tint);
+  border-color: var(--cq-amber);
+}
+
+.cq-cta-glow:hover:not(:disabled) {
+  box-shadow: var(--cq-red-glow);
+  filter: brightness(1.06);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--cq-red);
+  outline-offset: 2px;
+}
+
+/* Subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cq-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cq-border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}
+
+/* Hatched pattern utility for OOS zones or subtle indicators */
+.cq-oos-hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(148, 163, 184, 0.08),
+    rgba(148, 163, 184, 0.08) 4px,
+    transparent 4px,
+    transparent 8px
+  );
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-container {
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

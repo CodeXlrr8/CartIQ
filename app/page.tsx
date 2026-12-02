@@ -1,0 +1,232 @@
+"use client";
+
+import { useState } from "react";
+import { startOfWeek } from "date-fns";
+import { MonthlySpend, SpendPanels } from "@/components/vault/SpendPanels";
+import { evaluateRefundItem } from "@/lib/guard";
+import { Pill } from "@/components/ui/Pill";
+import Link from "next/link";
+import {
+  ArrowRight,
+  RefreshCw,
+  ShieldAlert,
+  TrendingDown,
+} from "lucide-react";
+import { formatINR, getStoreMeta } from "@/lib/format";
+import { formatShortDate, getCountdownStatus, toLocalISODate } from "@/lib/dates";
+import {
+  selectActiveReturnOrders,
+  selectPendingRefunds,
+  selectTotalSavedViaCartIQ,
+  useCartIQStore,
+} from "@/lib/store";
+import { Badge, CountdownBadge } from "@/components/ui/Badge";
+import { Button } from "@/components/ui/Button";
+import { Card } from "@/components/ui/Card";
+import { Skeleton } from "@/components/ui/Skeleton";
+
+export default function DashboardPage() {
+  const hydrated = useCartIQStore((s) => s.hydrated);
+  const orders = useCartIQStore((s) => s.orders);
+  const query = useCartIQStore(s => s.searchQuery).trim().toLowerCase();
+  const [category, setCategory] = useState("All");
+  const guardWatches = useCartIQStore((s) => s.guardWatches);
+  const avoidedOverpaySavings = useCartIQStore((s) => s.avoidedOverpaySavings);
+  const highlightedOrderId = useCartIQStore((s) => s.highlightedOrderId);
+  const openReceiptDrawer = useCartIQStore((s) => s.openReceiptDrawer);
+
+  if (!hydrated) {
+    return (
+      <div className="space-y-6">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          {Array.from({ length: 4 }).map((_, i) => (
+            <Skeleton key={i} className="h-28" />
+          ))}
+        </div>
+        <Skeleton className="h-64" />
+      </div>
+    );
+  }
+
+  const totalSaved = selectTotalSavedViaCartIQ({
+    avoidedOverpaySavings,
+    guardWatches,
+  });
+  const activeReturns = selectActiveReturnOrders({ orders });
+  const pendingRefunds = selectPendingRefunds({ orders });
+  const now = new Date();
+  const today = toLocalISODate(now);
+  const weekStart = toLocalISODate(startOfWeek(now,{weekStartsOn:1}));
+  const overdue = pendingRefunds.filter(order => evaluateRefundItem(order,now)?.isOverdue);
+  const nextReturn = activeReturns.map(order => getCountdownStatus(order.returnDeadline,now)).sort((a,b)=>a.hoursLeft-b.hoursLeft)[0];
+  const groups: Record<string, typeof orders> = { Today: [], "This week": [], Earlier: [] };
+  const filtered = orders.filter(order =>
+    (category === "All" || order.category === category) &&
+    [order.store, order.orderNo, order.category, ...order.items.flatMap(i=>[i.name,i.variant])].some(value=>value?.toLowerCase().includes(query))
+  ).sort((a,b)=>b.orderDate.localeCompare(a.orderDate));
+  for (const order of filtered) {
+    const day = order.orderDate.slice(0,10);
+    groups[day === today ? "Today" : day >= weekStart ? "This week" : "Earlier"].push(order);
+  }
+  const pendingRefundAmount = pendingRefunds.reduce(
+    (sum, o) => sum + (o.refund?.amount ?? 0),
+    0
+  );
+
+  return (
+    <div className="space-y-6 tabular">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 className="text-2xl font-bold tracking-tight text-cq-text">
+            Vault Dashboard
+          </h1>
+          <p className="mt-1 text-sm text-cq-muted">
+            {orders.length} orders in your vault.
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2.5">
+          <Button variant="primary" onClick={openReceiptDrawer}>+ Add Receipt</Button>
+          <Link href="/pre-check">
+            <Button
+              variant="secondary"
+              rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}
+            >
+              Open Pre-Check
+            </Button>
+          </Link>
+          <Link href="/post-guard">
+            <Button
+              variant="secondary"
+              rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}
+            >
+              Open Post-Guard
+            </Button>
+          </Link>
+        </div>
+      </div>
+
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <Card><MonthlySpend orders={orders} /></Card>
+
+        <Card>
+          <p className="text-xs font-medium text-cq-muted">Saved via CartIQ</p>
+          <p className="mt-2 tabular text-2xl font-bold text-cq-green">
+            {formatINR(totalSaved)}
+          </p>
+          <p className="mt-1 text-xs text-cq-muted">
+            Arbitrage drops + avoided fake hikes
+          </p>
+        </Card>
+
+        <Card>
+          <p className="text-xs font-medium text-cq-muted">
+            Active Return Windows
+          </p>
+          <p className="mt-2 tabular text-2xl font-bold text-cq-amber">
+            {activeReturns.length}
+          </p>
+          <p className="mt-1 text-xs text-cq-muted">
+            {nextReturn ? "Next window · " + nextReturn.label : "No open windows"}
+          </p>
+        </Card>
+
+        <Card tone={overdue.length > 0 ? "red" : "default"}>
+          <p className="text-xs font-medium text-cq-muted">Pending Refunds</p>
+          <p className="mt-2 tabular text-2xl font-bold text-cq-text">
+            {formatINR(pendingRefundAmount)}
+          </p>
+          <p className="mt-1 text-xs text-cq-muted tabular">
+            {pendingRefunds.length} awaiting credit · {overdue.length} overdue
+          </p>
+        </Card>
+      </div>
+
+      <SpendPanels orders={orders} />
+      <Card padding="none" className="overflow-hidden">
+        <div className="space-y-3 border-b border-cq-border px-5 py-4">
+          <h2 className="text-lg font-semibold">Smart Order Feed</h2>
+          <div className="flex flex-wrap gap-2">{["All","Electronics","Fashion","Groceries","Subscriptions"].map(c=>
+            <Pill key={c} active={category === c} onClick={()=>setCategory(c)}>{c}</Pill>)}</div>
+        </div>
+        {!filtered.length && <p className="p-6 text-sm text-cq-muted">No orders match this search and category.</p>}
+        {Object.entries(groups).filter(([,items])=>items.length).map(([group,items])=><section key={group} className="divide-y divide-cq-border/70">
+          <h3 className="bg-cq-bg px-5 py-2 text-xs font-semibold text-cq-muted">{group}</h3>
+          {items.map((order) => {
+            const meta = getStoreMeta(order.store);
+            const countdown = getCountdownStatus(order.returnDeadline);
+            const isHighlighted = highlightedOrderId === order.id;
+
+            return (
+              <details key={order.id} open={isHighlighted || undefined}>
+              <summary
+                className={`cursor-pointer flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between ${
+                  isHighlighted ? "bg-cq-border/50" : ""
+                }`}
+              >
+                <div className="flex items-start gap-3 min-w-0">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-cq-border bg-cq-bg text-xs font-bold text-cq-text">
+                    {meta.code}
+                  </div>
+                  <div className="min-w-0">
+                    <p className="truncate text-sm font-semibold text-cq-text">
+                      {order.items[0]?.name ?? order.orderNo}
+                      {order.items.length > 1
+                        ? ` +${order.items.length - 1} more`
+                        : ""}
+                    </p>
+                    <p className="mt-0.5 text-xs text-cq-muted tabular">
+                      {order.store} · {formatShortDate(order.orderDate)} ·{" "}
+                      {order.orderNo}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2 sm:justify-end">
+                  <Badge tone="neutral">{order.category}</Badge>
+                  {order.returnDeadline && (
+                    <CountdownBadge status={countdown} />
+                  )}
+                  {order.refund?.status === "pending" && (
+                    <Badge
+                      tone={evaluateRefundItem(order,now)?.isOverdue ? "red" : "amber"}
+                      icon={<RefreshCw className="h-3 w-3" aria-hidden="true" />}
+                    >
+                      Refund Pending
+                    </Badge>
+                  )}
+                  {order.refund?.status === "credited" && <Badge tone="green">Refund credited</Badge>}
+                  {order.recurring && (
+                    <Badge
+                      tone="amber"
+                      icon={<TrendingDown className="h-3 w-3" aria-hidden="true" />}
+                    >
+                      {order.recurring.cadence}
+                    </Badge>
+                  )}
+                  {order.warranty && (
+                    <Badge
+                      tone="green"
+                      icon={<ShieldAlert className="h-3 w-3" aria-hidden="true" />}
+                    >
+                      {order.warranty.months}m Warranty
+                    </Badge>
+                  )}
+                  <span className="tabular text-sm font-bold text-cq-text ml-1">
+                    {formatINR(order.total)}
+                  </span>
+                </div>
+              </summary>
+              <div className="space-y-2 border-t border-cq-border px-5 py-4 text-sm">
+                {order.items.map((item,i)=><p key={i}>{item.name}{item.variant && " · "+item.variant} · {item.qty} × {formatINR(item.unitPrice,{decimals:true})}</p>)}
+                {order.returnDeadline && <p>Return deadline · {formatShortDate(order.returnDeadline)}</p>}
+                {order.warranty && <p>Warranty ends · {formatShortDate(order.warranty.expiresOn)}</p>}
+                {order.refund && order.refund.status !== "none" && <p>Refund · {formatINR(order.refund.amount)}</p>}
+              </div>
+              </details>
+            );
+          })}
+        </section>)}
+      </Card>
+    </div>
+  );
+}
