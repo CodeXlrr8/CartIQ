@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type RefObject } from "react";
+import { useEffect, useEffectEvent, type RefObject } from "react";
 
 const FOCUSABLE_SELECTOR = [
   "a[href]",
@@ -16,6 +16,7 @@ export function useFocusTrap(
   containerRef: RefObject<HTMLElement | null>,
   onClose: () => void
 ) {
+  const close = useEffectEvent(onClose);
   useEffect(() => {
     if (!isOpen) return;
 
@@ -37,7 +38,7 @@ export function useFocusTrap(
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         event.preventDefault();
-        onClose();
+        close();
         return;
       }
 
@@ -81,5 +82,5 @@ export function useFocusTrap(
         previouslyFocused.focus();
       }
     };
-  }, [isOpen, containerRef, onClose]);
+  }, [isOpen, containerRef]);
 }

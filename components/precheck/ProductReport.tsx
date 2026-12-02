@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { Headphones, Package, Smartphone } from "lucide-react";
 import { Badge, VerdictBadge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
@@ -15,6 +15,7 @@ import { StoreComparison } from "./StoreComparison";
 export function ProductReport({ product, variant, onVariant }: {
   product: Product; variant: Variant; onVariant: (id: string) => void;
 }) {
+  const [includeOffers, setIncludeOffers] = useState(false);
   const history = useCartIQStore(s => s.priceHistory[product.id][variant.id]);
   const productOffers = useCartIQStore(s => s.storeOffers[product.id]);
   const reviews = useCartIQStore(s => s.reviews[product.id]);
@@ -43,7 +44,7 @@ export function ProductReport({ product, variant, onVariant }: {
       <div className="flex flex-wrap gap-2">{product.variants.map(v => <Pill key={v.id} active={variant.id === v.id} onClick={() => onVariant(v.id)}>{v.label}</Pill>)}</div>
       <div className="flex flex-wrap items-center gap-3 border-t border-cq-border pt-4"><VerdictBadge verdict={verdict.verdict} /><p className="text-sm">{verdict.summary}</p></div>
     </Card>
-    <PriceHistory series={series} hikes={hikes} />
+    <PriceHistory series={series} hikes={hikes} includeOffers={includeOffers} onOffersChange={setIncludeOffers} />
     <div className="grid gap-4 lg:grid-cols-2">
       <Card tone={zone ? "red" : "green"}>
         <h3 className="font-semibold">{zone ? "Pre-sale hike detected" : "No manipulation detected"}</h3>
@@ -60,6 +61,6 @@ export function ProductReport({ product, variant, onVariant }: {
         <div className="mt-2 flex flex-wrap gap-2">{credibility.flags.map(flag => <Badge key={flag} tone="amber" className="max-w-full whitespace-normal">{flag}</Badge>)}</div>
       </Card>
     </div>
-    <StoreComparison offers={offers} product={product} variant={variant} />
+    <StoreComparison includeOffers={includeOffers} offers={offers} product={product} variant={variant} />
   </>;
 }

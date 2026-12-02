@@ -29,6 +29,7 @@ export default function DashboardPage() {
   const hydrated = useCartIQStore((s) => s.hydrated);
   const orders = useCartIQStore((s) => s.orders);
   const query = useCartIQStore(s => s.searchQuery).trim().toLowerCase();
+  const setSearchQuery = useCartIQStore(s => s.setSearchQuery);
   const [category, setCategory] = useState("All");
   const guardWatches = useCartIQStore((s) => s.guardWatches);
   const avoidedOverpaySavings = useCartIQStore((s) => s.avoidedOverpaySavings);
@@ -86,22 +87,11 @@ export default function DashboardPage() {
         </div>
         <div className="flex flex-wrap items-center gap-2.5">
           <Button variant="primary" onClick={openReceiptDrawer}>+ Add Receipt</Button>
-          <Link href="/pre-check">
-            <Button
-              variant="secondary"
-              rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}
-            >
-              Open Pre-Check
-            </Button>
-          </Link>
-          <Link href="/post-guard">
-            <Button
-              variant="secondary"
-              rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}
-            >
-              Open Post-Guard
-            </Button>
-          </Link>
+          {[["/pre-check","Open Pre-Check"],["/post-guard","Open Post-Guard"]].map(([href,label])=>(
+            <Link key={href} href={href} className="inline-flex h-10 items-center gap-2 rounded-xl border border-cq-border bg-cq-surface px-4 text-sm hover:bg-cq-border">
+              {label}<ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
+          ))}
         </div>
       </div>
 
@@ -148,7 +138,11 @@ export default function DashboardPage() {
           <div className="flex flex-wrap gap-2">{["All","Electronics","Fashion","Groceries","Subscriptions"].map(c=>
             <Pill key={c} active={category === c} onClick={()=>setCategory(c)}>{c}</Pill>)}</div>
         </div>
-        {!filtered.length && <p className="p-6 text-sm text-cq-muted">No orders match this search and category.</p>}
+        {!filtered.length && <div className="space-y-3 p-6">
+          <p className="text-sm text-cq-muted">{orders.length ? "No orders match this search and category." : "Your vault is empty. Add a receipt to track your first order."}</p>
+          {orders.length ? <Button size="sm" onClick={()=>{setCategory("All");setSearchQuery("");}}>Clear filters</Button> :
+            <Button size="sm" onClick={openReceiptDrawer}>Add a receipt</Button>}
+        </div>}
         {Object.entries(groups).filter(([,items])=>items.length).map(([group,items])=><section key={group} className="divide-y divide-cq-border/70">
           <h3 className="bg-cq-bg px-5 py-2 text-xs font-semibold text-cq-muted">{group}</h3>
           {items.map((order) => {

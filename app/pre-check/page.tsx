@@ -21,7 +21,7 @@ function Analyzer({ query, variantId }: { query: string; variantId: string | nul
     const timer = window.setTimeout(() => setReady(true), 600);
     return () => window.clearTimeout(timer);
   }, []);
-  const match = resolveCatalogQuery(query || products[0].id, products);
+  const match = resolveCatalogQuery(query || products[0]?.id || "", products);
   const product = match.product;
   const variant = product?.variants.find(v => v.id === variantId) ?? match.variant;
   function select(id: string, variant?: string) {
@@ -39,12 +39,12 @@ function Analyzer({ query, variantId }: { query: string; variantId: string | nul
         <input aria-label="Product URL or name" className="min-w-0 flex-1 rounded-xl border border-cq-border bg-cq-bg px-3 text-sm" placeholder="Paste a product URL or search by name" value={input} onChange={e => setInput(e.target.value)} />
         <Button variant="primary" type="submit" disabled={!input.trim()}>Analyze</Button>
       </form>
-      <p className="text-xs text-cq-muted">Try a demo product</p>
+      {products.length>0 && <p className="text-xs text-cq-muted">Try a demo product</p>}
       <div className="flex flex-wrap gap-2">{products.map(p => <Pill key={p.id} active={p.id === product?.id} onClick={() => select(p.id)}>{p.title}</Pill>)}</div>
     </Card>
     {!ready ? <Skeleton className="h-72" /> : product && variant ?
       <ProductReport key={variant.id} product={product} variant={variant} onVariant={id => select(product.id, id)} /> :
-      <EmptyState icon={<Search />} title="Not in demo catalog" description="Choose a demo product to explore its prices and reviews." action={<div className="flex flex-wrap justify-center gap-2">{match.suggestions.map(p => <Pill key={p.id} onClick={() => select(p.id)}>{p.title}</Pill>)}</div>} />}
+      <EmptyState icon={<Search />} title="Not in demo catalog" description={products.length ? "Choose a demo product to explore its prices and reviews." : "No demo products are available."} action={<div className="flex flex-wrap justify-center gap-2">{match.suggestions.map(p => <Pill key={p.id} onClick={() => select(p.id)}>{p.title}</Pill>)}</div>} />}
   </main>;
 }
 

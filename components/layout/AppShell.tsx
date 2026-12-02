@@ -65,6 +65,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           target.tagName === "TEXTAREA" ||
           target.tagName === "SELECT" ||
           target.isContentEditable);
+      if (document.querySelector('[role="dialog"][aria-modal="true"]')) return;
       if (isTyping || e.metaKey || e.ctrlKey || e.altKey) return;
 
       if (e.key.toLowerCase() === "a") {

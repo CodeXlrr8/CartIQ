@@ -18,9 +18,14 @@ function Invoice({order}: {order: Order}) {
   const money = (value:number)=>formatINR(value,{decimals:true});
   return <article className="min-w-0 space-y-4 break-words tabular">
     <header><h3 className="text-xl font-bold">{order.store}</h3><p className="text-sm text-cq-muted">Order {order.orderNo} · {formatShortDate(order.orderDate)}</p></header>
-    <table className="w-full table-fixed text-left text-xs"><thead><tr className="border-b border-cq-border text-cq-muted">
+    <table className="block w-full table-fixed text-left text-xs sm:table"><thead className="hidden sm:table-header-group"><tr className="border-b border-cq-border text-cq-muted">
       <th className="w-[34%] py-2">Item</th><th className="w-[10%]">Qty</th><th className="text-right">Unit price</th><th className="text-right">Amount</th></tr></thead>
-      <tbody>{order.items.map((i,n)=><tr key={n} className="align-top border-b border-cq-border"><td className="py-2 pr-1">{i.name}<small className="block text-cq-muted">{i.variant}</small></td><td>{i.qty}</td><td className="text-right">{money(i.unitPrice)}</td><td className="text-right">{money(i.qty*i.unitPrice)}</td></tr>)}</tbody></table>
+      <tbody className="grid gap-2 sm:table-row-group">{order.items.map((i,n)=>
+        <tr key={n} className="block rounded-lg border border-cq-border p-3 align-top sm:table-row sm:border-x-0 sm:border-t-0">
+          <td className="block py-2 pr-1 font-medium sm:table-cell">{i.name}<small className="block text-cq-muted">{i.variant}</small></td>
+          {[["Qty", i.qty], ["Unit price", money(i.unitPrice)], ["Amount", money(i.qty*i.unitPrice)]].map(([label,value])=>
+            <td key={label} className="flex justify-between py-1 sm:table-cell sm:text-right"><span className="text-cq-muted sm:hidden">{label}</span>{value}</td>)}
+        </tr>)}</tbody></table>
     <dl className="space-y-1 text-sm"><div className="flex justify-between"><dt>Item subtotal</dt><dd>{money(subtotal)}</dd></div>
       {adjustment!==0 && <div className="flex justify-between"><dt>Other charges / discounts</dt><dd>{money(adjustment)}</dd></div>}
       <div className="flex justify-between font-bold"><dt>Order total</dt><dd>{money(order.total)}</dd></div></dl>

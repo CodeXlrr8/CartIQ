@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CartIQ
 
-## Getting Started
+CartIQ is a local-first shopping assistant with a seeded Indian retail catalog. Compare prices before buying, then track orders, returns, refunds, and warranties in your browser.
 
-First, run the development server:
+## Setup
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Use Node.js 22 LTS (22.12 or later in the 22.x series) or Node.js 24 LTS. From the project folder on Windows, run:
+
+```powershell
+npm.cmd ci
+npm.cmd run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000). The production build uses Next.js font loading and may need network access on its first run.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Purpose |
+| --- | --- |
+| `npm.cmd run dev` | Start the development server |
+| `npx.cmd tsc --noEmit` | Check TypeScript |
+| `npm.cmd run lint` | Run ESLint |
+| `npx.cmd vitest run` | Run unit tests once |
+| `npm.cmd run build` | Build for production |
+| `npm.cmd start` | Serve the production build |
 
-## Learn More
+## Architecture
 
-To learn more about Next.js, take a look at the following resources:
+The Next.js App Router serves Dashboard at `/`, Pre-Check at `/pre-check`, and Post-Guard at `/post-guard`. Components use Tailwind theme tokens and Recharts. The Zustand store in `lib/store.ts` persists structured orders, alerts, watches, and read notifications in local storage. Pasted receipt text stays in the editor until it closes.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`lib/seed` generates the demo catalog and dated histories. `lib/parser` extracts receipt fields and validates edits with Zod. Pricing, review credibility, spending, and post-purchase rules live in `lib/pricing`, `lib/credibility`, `lib/analytics`, and `lib/guard`. Bell items are derived from the same store data.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Eight-step demo
 
-## Deploy on Vercel
+1. Open Dashboard. Inspect the monthly KPIs, category donut, leak alerts, and amber return countdowns. Use **Last 3 months** for a broader spending breakdown.
+2. Press **A**, load the Amazon sample, preview it, edit the order number, and save. Find that number in the feed and check the active-return count. Monthly Spend uses the receipt’s calendar month.
+3. Save the Croma sample. Open Post-Guard’s warranty vault and find the LG monitor with its two-year warranty and serial number.
+4. In Pre-Check, select the Galaxy S24 FE. The 128GB variant shows **Wait** and a red pre-sale hike. Select 256GB for **Buy Now** and a nine-day gap in its 180-day history.
+5. Toggle **Include bank/UPI offers**. Compare the dashed chart line and effective prices by store. Choose **Set Target Price Alert**, save the target, and check the toast.
+6. Select boAt Airdopes. Inspect the **Avoid** verdict and the credibility flags beneath the score.
+7. In Post-Guard, use **Compare & Reorder** on the Sony price-drop alert. Return to Post-Guard and simulate a drop on a monitored item. Its alert appears and the bell count increases.
+8. Open the bell and follow a refund, warranty, or price-drop notification to its section. Target-price hits link to a catalog variant and duplicate-purchase alerts link to Dashboard’s leak alerts.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Ctrl/Cmd+K** focuses global search. **Esc** closes the active drawer or modal. **Reset demo data** restores the seeded vault and discards demo edits and newly added receipts.

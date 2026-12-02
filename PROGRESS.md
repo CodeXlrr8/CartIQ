@@ -42,6 +42,7 @@
 - [x] TypeScript, ESLint, 41 Vitest tests and production build passed. Verified the production flow at 360px, including new bell alerts, refund KPI updates, serial editing, invoice dismissal with Escape and horizontal overflow.
 
 ## Phase 7: Polish and QA
-- [ ] Keyboard shortcuts, focus trap, a11y pass, E2E demo walkthrough
-- [ ] `npm run build`, `npm run lint`, `vitest run`
-- [ ] Concise `README.md`
+- [x] Completed all eight demo steps on the production build at 360px and 1440px. Verified receipt edits and KPI changes, warranty creation, variant verdicts and chart gaps, shared bank-offer toggle, alerts and all six notification destinations.
+- [x] Verified keyboard shortcuts, visible focus, modal focus and Escape, mobile card layouts, empty vault and reset-to-seed behavior. No horizontal overflow or browser console warnings or errors during either walkthrough.
+- [x] TypeScript, ESLint, all 41 Vitest tests, and production build passed.
+- [x] README covers Windows setup, scripts, architecture and the eight-step demo.

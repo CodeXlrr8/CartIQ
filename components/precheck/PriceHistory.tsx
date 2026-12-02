@@ -7,12 +7,14 @@ import { formatAxisDate, formatShortDate } from "@/lib/dates";
 import { formatINR } from "@/lib/format";
 import { computePriceStats, sliceSeriesByDays, type DailyPricePoint, type HikeDetectionResult } from "@/lib/pricing";
 
-export function PriceHistory({ series, hikes }: { series: DailyPricePoint[]; hikes: HikeDetectionResult }) {
+export function PriceHistory({ series, hikes, includeOffers, onOffersChange }: {
+  series: DailyPricePoint[]; hikes: HikeDetectionResult; includeOffers: boolean; onOffersChange: (enabled: boolean) => void;
+}) {
   const [days, setDays] = useState<30 | 90 | 180>(180);
-  const [includeOffers, setIncludeOffers] = useState(false);
   const data = sliceSeriesByDays(series, days);
   const stats = computePriceStats(data, hikes.flaggedDates);
   const start = data[0]?.date;
+  if (!series.length) return <Card><h3 className="font-semibold">Price history</h3><p className="mt-2 text-sm text-cq-muted">No prices recorded for this variant yet.</p></Card>;
   return <Card className="min-w-0 space-y-5">
     <div className="flex flex-wrap items-center justify-between gap-2"><h3 className="text-lg font-semibold">Price history</h3>
       <div className="flex gap-1">{([30,90,180] as const).map(n => <Pill key={n} active={days===n} onClick={() => setDays(n)}>{n} days</Pill>)}</div>
@@ -44,7 +46,7 @@ export function PriceHistory({ series, hikes }: { series: DailyPricePoint[]; hik
         </LineChart>
       </ResponsiveContainer>
     </div>
-    <div className="flex flex-wrap items-center justify-between gap-2"><Toggle label="Include bank/UPI offers" checked={includeOffers} onChange={setIncludeOffers} />
+    <div className="flex flex-wrap items-center justify-between gap-2"><Toggle label="Include bank/UPI offers" checked={includeOffers} onChange={onOffersChange} />
       {stats.oosDays > 0 && <p className="text-xs text-cq-muted">Gaps mark {stats.oosDays} out-of-stock days.</p>}</div>
   </Card>;
 }
