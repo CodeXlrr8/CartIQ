@@ -14,12 +14,12 @@ const VARIANT_CLASSES: Record<NonNullable<ButtonProps["variant"]>, string> = {
   primary:
     "bg-cq-red text-cq-text border border-cq-red cq-cta-glow font-semibold",
   secondary:
-    "bg-cq-surface text-cq-text border border-cq-border hover:bg-cq-border/50 font-medium",
+    "bg-cq-surface text-cq-text border border-cq-border enabled:hover:bg-cq-border font-medium",
   ghost:
-    "bg-transparent text-cq-muted border border-transparent hover:text-cq-text hover:bg-cq-border/35 font-medium",
-  mint: "bg-cq-green/15 text-cq-green border border-cq-green/40 hover:bg-cq-green/25 font-medium",
+    "bg-transparent text-cq-muted border border-transparent enabled:hover:text-cq-text enabled:hover:bg-cq-border/35 font-medium",
+  mint: "bg-cq-green/15 text-cq-green border border-cq-green/40 enabled:hover:bg-cq-green/25 font-medium",
   "outline-red":
-    "bg-cq-red/10 text-cq-red border border-cq-red/45 hover:bg-cq-red/20 font-medium",
+    "bg-cq-red/10 text-cq-red border border-cq-red/45 enabled:hover:bg-cq-red/20 font-medium",
 };
 
 const SIZE_CLASSES: Record<NonNullable<ButtonProps["size"]>, string> = {
@@ -52,8 +52,8 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         type={type}
         disabled={isDisabled}
         className={cn(
-          "inline-flex items-center justify-center whitespace-nowrap transition-all duration-150 select-none",
-          "disabled:opacity-50 disabled:cursor-not-allowed",
+          "inline-flex items-center justify-center whitespace-nowrap transition-all duration-150 select-none active:scale-[0.97]",
+          "disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100",
           VARIANT_CLASSES[variant],
           SIZE_CLASSES[size],
           className

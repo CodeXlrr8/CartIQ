@@ -1,5 +1,15 @@
 import type { Review } from "@/lib/types";
 
+/**
+ * Minimum sampled reviews before a 0-100 credibility score means anything.
+ * Below this the UI shows a "Review summary (sampled)" card instead.
+ */
+export const MIN_REVIEWS_FOR_CREDIBILITY = 20;
+
+export function canScoreCredibility(sampleSize: number): boolean {
+  return sampleSize >= MIN_REVIEWS_FOR_CREDIBILITY;
+}
+
 export interface CredibilityBreakdown {
   burstPenalty: number;
   unverifiedPenalty: number;

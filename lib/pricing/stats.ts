@@ -11,6 +11,14 @@ export interface PriceStats {
   oosDays: number;
 }
 
+/** Median of a numeric sample; 0 for an empty sample. */
+export function medianPrice(values: number[]): number {
+  const sorted = values.filter(value => Number.isFinite(value) && value > 0).sort((a, b) => a - b);
+  if (!sorted.length) return 0;
+  const middle = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[middle] : Math.round((sorted[middle - 1] + sorted[middle]) / 2);
+}
+
 /**
  * Computes price statistics for a variant history series.
  * - Out-of-stock days (`inStock === false` or `price === null`) are always excluded.

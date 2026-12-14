@@ -1,3 +1,4 @@
+import { subDays } from "date-fns";
 import { describe, expect, it } from "vitest";
 import { detectSpendLeaks, computeSpendSummary } from "@/lib/analytics";
 import {
@@ -307,6 +308,10 @@ describe("Post-Guard & Spend Analytics (lib/guard, lib/analytics)", () => {
     expect(spendAll.totalSpend).toBeGreaterThan(spendMonth.totalSpend);
     expect(spendMonth.sparkline).toHaveLength(6);
     expect(spendMonth.categories.length).toBeGreaterThanOrEqual(4);
+    const previous = computeSpendSummary(seed.orders, "month", subDays(FIXED_NOW, 30));
+    expect(previous.categories.length).toBeGreaterThanOrEqual(3);
+    expect(spendMonth.previousPeriodSpend).toBe(previous.totalSpend);
+    expect(spendMonth.sparkline.reduce((sum, point) => sum + point.amount, 0)).toBe(spendMonth.totalSpend);
 
     const leaks = detectSpendLeaks(seed.orders);
     expect(leaks.duplicates.length).toBeGreaterThanOrEqual(1);

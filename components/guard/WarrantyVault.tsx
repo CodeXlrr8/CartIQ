@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { EmptyIllustration } from "@/components/ui/EmptyState";
 import { Modal } from "@/components/ui/Modal";
 import { Pill } from "@/components/ui/Pill";
 import { ProgressBar } from "@/components/ui/ProgressBar";
@@ -40,19 +41,25 @@ export function WarrantyVault({orders,now}: {orders:Order[]; now:Date}) {
   const [serial,setSerial] = useState("");
   const [invoiceId,setInvoiceId] = useState("");
   const update = useCartIQStore(s=>s.updateOrderSerial);
+  const addReceipt = useCartIQStore(s=>s.openReceiptDrawer);
   const rows = orders.map(o=>evaluateWarranty(o,now)).filter(w=>w!==null)
     .filter(w=>filter==="Active" ? w.status!=="expired" : w.status===(filter==="Expiring" ? "expiring" : "expired"))
     .sort((a,b)=>a.expiresOn.localeCompare(b.expiresOn));
   const invoice = orders.find(o=>o.id===invoiceId && o.warranty);
-  return <section id="warranty" className="scroll-mt-20 space-y-3">
-    <h2 id="warranties" className="scroll-mt-20 text-lg font-semibold">Digital Warranty Vault</h2>
+  return <section id="warranty" className="scroll-mt-20 space-y-4">
+    <h2 id="warranties" className="scroll-mt-20 text-lg font-semibold tracking-tight text-cq-text">Digital Warranty Vault</h2>
     <div className="flex flex-wrap gap-2">{["Active","Expiring","Expired"].map(v=><Pill active={filter===v} key={v} onClick={()=>{setFilter(v);setEditing("");}}>{v}</Pill>)}</div>
-    {!rows.length && <p className="text-sm text-cq-muted">No {filter.toLowerCase()} warranties.</p>}
+    {!rows.length && <div className="flex flex-col items-center gap-3 rounded-2xl border border-cq-border bg-cq-surface px-6 py-8 text-center">
+      <EmptyIllustration />
+      <p className="text-sm text-cq-muted">No {filter.toLowerCase()} warranties.</p>
+      {filter==="Active" ? <Button size="sm" onClick={addReceipt}>Add a receipt</Button> :
+        <Button size="sm" onClick={()=>setFilter("Active")}>Show active warranties</Button>}
+    </div>}
     <div className="grid gap-4 md:grid-cols-2">{rows.map(w=>{
       const {order}=w;
       const tone=w.status==="expired" ? "muted" : w.status==="expiring" ? "amber" : "green";
-      return <Card key={order.id} className="min-w-0 space-y-3 break-words">
-        <header><h3 className="font-semibold">{order.items[0]?.name}</h3><p className="text-xs text-cq-muted">{order.store} · Purchased {formatShortDate(order.orderDate)}</p></header>
+      return <Card key={order.id} className="min-w-0 space-y-4 break-words">
+        <header><h3 className="text-sm font-semibold text-cq-text">{order.items[0]?.name}</h3><p className="mt-0.5 text-xs text-cq-muted">{order.store} · Purchased {formatShortDate(order.orderDate)}</p></header>
         <div className="space-y-1.5"><ProgressBar value={w.percentRemaining} tone={tone} ariaLabel="Warranty remaining" className={tone==="muted" ? "bg-cq-border" : undefined}/>
           <p className="text-sm">{w.remainingLabel}</p><p className="text-xs text-cq-muted">Expires {formatShortDate(w.expiresOn)}</p></div>
         <p className="text-sm">{w.serial ? "Serial · "+w.serial : "Order · "+order.orderNo}</p>

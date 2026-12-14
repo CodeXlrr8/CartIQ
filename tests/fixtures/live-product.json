@@ -1,0 +1,1322 @@
+{
+  "search_metadata": {
+    "id": "6b1e54922cd7a1239a584392",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/MnIj70G4vyi9sBCShWwh4PJTjEyUR7krrU1dVGw3l_g/6b1e54922cd7a1239a584392.json",
+    "markdown_endpoint": "https://serpapi.com/searches/MnIj70G4vyi9sBCShWwh4PJTjEyUR7krrU1dVGw3l_g/6b1e54922cd7a1239a584392.md",
+    "created_at": "2026-12-13 08:17:22 UTC",
+    "processed_at": "2026-12-13 08:17:22 UTC",
+    "google_product_url": "https://www.google.com/search?ibp=oshop&q=search&prds=catalogid%3A17755277695162489284%2Cproductid%3A7307170385857160612%2CheadlineOfferDocid%3A10482619470917900848%2CimageDocid%3A10696945895220420855%2Cgpcid%3A11726664398501807381%2Crds%3APC_11726664398501807381%7CPROD_PC_11726664398501807381%2Cmid%3A576462892684740299%2Cpvt%3Ahg&hl=en&gl=in&udm=28",
+    "raw_html_file": "https://serpapi.com/searches/MnIj70G4vyi9sBCShWwh4PJTjEyUR7krrU1dVGw3l_g/6b1e54922cd7a1239a584392.html",
+    "total_time_taken": 1.27
+  },
+  "search_parameters": {
+    "engine": "google_product",
+    "page_token": "jMZsP3icdVPJzuO4GQySe5BH6HvgBknt3fBBsjbL2ilRy8WQtVi2Fsu2bEtGnubvmQEmlwCTIOe8xswhzxJNgtwSAt-BqI-s-orFf_7mDx_l6e9N65UZa3LiE48n03Jvt3LOxB-H26V45OOp-CtHAQ5ygOIZnuEgC1iIfsyzMWsvx1PxN8hxDIM4jhUYyCKaFxBP_1SXWdGe-tKpqvImX_Jf-wDNIxYKNAcEyAkA8DT_51OXHcv_4qzACjTDCwxCgEaAZ5hvt-L-M-1u9hByiGVZmhJ4BkAecBQP_-T6jrz_P-D310d5m_-CL_38x0hfQQBAbDHfH4d_U_2PA9-6U_ETw7E0i5YRWJ7maIAE4dvwHD_q43ePR1v-4-PYfpz6j7r9KPsfLtnwrPJffvuhPBN5c8tlL_SVpC3apG8or8mnBIpzQqUk6A3otepsqymbEcIG0RQe9LSyQtsNA-lq94ZtKfbdaoox0Aix4rRLqOPbJ8Qlst0Hb0LZREqwLimpwrgpNMaim-I0Yp6hYl-wbFNZbM0kagnWbIVEdRhFaRy1Nn1QVLdQmMbv6uVmPwg7I43CIY2iQSpU6XEAxYSRTfvn4uw1RpMj9YpbobG0OiZn2yg1I7MoYmUaP-YNmXzAaIFqTLiz7SBuJ3Jun-FZvXsIzo4-OB4aGBslc9YPDumHexmHsxkQ43Amdagbuq20XUnqFEeDHC26PKqt8q6AZWCkTuxXuF32jUJbM8RF3Or5u3WxYo-pbNDRue5w6IeEKmTrLTKBwkOspDtfTuYwVttSUeM8GrtCH1KiCk3e-nPyVncHmLKHs7HJImOwiEplyguUvQViqk1x4G-jMASka5ikMTQfqDAg9mQtXnnNZGZy7VgxQbmuMP5Zekad2mV66hY6eeKGIG-Gvq_76kE2VLsJka8JurWk11mGK971KSK2GSNrMkktkfYCbDQBCzH4gGrNidVXIEssaY1LpC20sbj0JeBXSRma_DRSUCAXUtHaIAsne_FvTuO29vzLyQsXXUpI-Y09HWQ7jhYs6UUUtUs2kP0uwAvmYQGyKL2mr--m-636GYi6yz0qzkKV0dhhVo_-5D9qF9DqaLAXRSu8L8vH5CAt8DRCDPVDfrk0p_KX3_0eOxu83ojbr5_2e1zmj1u5Wpxz16Jk1yJb69vBGqmKlOP7fLwejsZrP5yuxXuV6_1qguml6_MX4rNKbHP7lWsleXesX5PlCVjpKqtVemmmYMjx1QrURKUe9cpR9_fyQPce8_UTVkR_o--xaCl4GyjrzdHbvnZb6esnUdmsxSwTFOOa-btH2IB-tm-nstxYrp3oD7vwG6mdtXeb1JvXZXrtTLNTyBZS2v02eF8_aY6jmcpelEKs7JVYsdxg69jrrbxmsgpUABUMFPgCCtyXwFr_xx1uqS-b9e3L1l0z4DME3GeG_owobvUFr2Ho95NJXVbPuxq_J_9EzTqHFyaZrEW4c_x3RTLyum_l9ipkeVfduTk29q0xXJ81nwdzWGPztRWX9fWTvejYXO-bjahgylOkZjzwwWTGyVMWV2iIJCh3EX-9oUnjz0sCy6GG29uOmvw9Jx83A2u-x5DneqkYmAtaPb3T0LA9XI15SD2Y3ryWVXVCuA_n2Wy2j4Z1l8gXTaQUZzqE2o3WX9p5jM7WXj6LnLLKVZ8LI6Y8jk3_DkzqLvtKb06wvg7Yn0exrHowbMG0l944O24ezzxEHdzpGoPddIr7J8_n4NUeeXfH8ds-xfLqRV9x98BPrnyYRXnHoANlN0Kdd_Pd_Hze2VdtWfBQY8ZDtf4eqPH5EDP1PqaNB0KvHzqmFTrH5aKt7ViU6yf4KFlNKPlj5uioC1St80VLN1tZlqpuf73M0r4rZT43A2l3T5OGRMkkuwePcq-J588OjKgDFEQv1FuFd2zq6Erdg9ooqcb3Gxu_RetfVctevw",
+    "gl": "in",
+    "hl": "en"
+  },
+  "product_results": {
+    "thumbnails": [
+      "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSXh_xkUimE6A6-H1TmPHV-Pk1vp4DuACnf6wbW53Sdev8qJ1Dc6rY8QvF0uUx6aL_SaSiJDdvGsd7h-Q4ZtGoQrL9FzBUWnet-tlbBnZmuUVLbGgMIBYPQYg",
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR7kkY664wOOG1Iy2xSnXbqAwbNInKIE10dNxnSZ31q5W_8XkvzB2AF8wcbJPy3wTsAoFXDnth6UrJiE_aIHoXvjwqMj_S8",
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQgTmbW1hfn4tXL6Plvewe643Jn42S9ZRp7PCwQblp4HC8I_1-oect4ponbsPuaOQkhIBNnyy6RkIxkH8htc3RSC2Iv3S3VaeTI0SeN9dV_WfrcEDUyFw9X",
+      "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTblHfmcH7Lpk3gwuCFBwl_42xS5fiHfgnPKeV288rQqN-mpTJ2V8J3FtqDCeRm-_UT29Psen6CkyAbPCXOKbRPGbk8Pgk-Ozn4e0tIsKGuYP5CRMidOf5j4Q",
+      "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRIBSO5lxWi7eGStUwglzYA6FEKt40K1jG4olSmGnpg1ro0vJX6OiF7rK8-A0xQEsCFUbOSZ97liMW5U0SYwAYXmE2hO16Jz5qI_eux36pW",
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSrwG3kz3FuE7RgIdze1iLQuXhuyoqHF-AXxuvQ62BIbigBlHxdv2WaABV0LH5D2sxmh6DV1Sx6hh5jh56lzpCGZ8TiuHGJ",
+      "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQzJVPyqcgpqRqtldppCReGoY8VwzDD2MZeoTSfHaMwMyyxRNIpkkVjzFhNuImuKYaSEhxrTPdisXk8OEZpsH_ArrmA_VM4ITVGVy95keE",
+      "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTaV5r5cijRvPsH6H0hJELarEEOuW7pL_h7OaDq85oDjb4lbkGLbElekqaBlTieTEgMlGjp3w0eX0w3DwvLuuSt02yJtD6uKu04Qyhkj8g",
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSfwrkXayS2SODuZ6Z4gdcMQcx0VtriCGbiSEijPH1akEZt2NGlCE9ZRNQvAK73DTrMrgLcoJ54Jpvb7Q78ecs8fRGocZHIyQ",
+      "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTZSIToDNBhdHmO70X-F6Jpju9X635bA32QF4mQ_YSVSbv3F7frEnnr8bP17f6Ooq8gxOeDfDtZtRRAJKRse8aM-e4g39bZ0VCz7cMVlR4",
+      "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRvphSkoXVp0cpPqy9rUp0y87edLAL--Q0hajwpqg-3tyZ_Xt4fSPlhf48RcRK276BmKrH-VZbBSuARj9kfCynB9IrxPADP",
+      "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ5-reRNSi8T6x6LbsJXtmlY94miVimTRBTAqPxb5eFwxApX5cl07b-waafKcfZSIw2jIlXzziOtmBODjO0mu2YJ_4Q3ASxRg",
+      "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR_Jc81TcWT84WK-FelfGeCqqR-cdbOgDj2e0A9DsR1yTKmZg6yAhBL_0OTMrzPls1G1WmuYNRWGziL-KgRxHdWmICCCHfvlGEF2zQ1FU0",
+      "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR8PQahOhk3h-IPegs3J3zBbmNdu2nbA_5ZqOW8hM3zjxUbUaGAJPxdtzUq152-lIpQksubJiBker8IpGyzlDGE9fh8wj-NelVWiWcRwQ7cmcQkJx_bKtykjjQ"
+    ],
+    "title": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+    "brand": "Sony",
+    "reviews": 23779,
+    "rating": 4.6,
+    "price_range": "₹9,000-₹27,999",
+    "stores": [
+      {
+        "position": 1,
+        "name": "JioMart Electronic",
+        "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.jiomart.com&client=SHOPPING&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "link": "https://www.jiomart.com/product/sony-wh1000xm5-wireless-industry-leading-active-noise-cancelling-headphones-with-mic-with-auto-noise-cancelling-optimizer-8-mics-for-crystal-clear-handsfree-calling-google-fast-pair-swift-pair-and-alexa-voice-control-black-mfqigc-7624656?source=shoppingads",
+        "title": "Sony WH-1000XM5 Wireless Industry Leading Active Noise Cancelling Headphones with Mic with Auto Noise Cancelling Optimizer, 8 Mics for Crystal Clear ",
+        "rating": 3.8,
+        "reviews": 930,
+        "details_and_offers": [
+          "Contact for online availability",
+          "Free delivery between Thu–Sat",
+          "Free 5-day returns"
+        ],
+        "price": "₹22,990",
+        "extracted_price": 22990,
+        "shipping": "Free",
+        "total": "₹22,990",
+        "extracted_total": 22990,
+        "condition": "Contact for online availability",
+        "merchant_id": "388119669",
+        "immersive_product_page_token": "5yBxm3icdVNJrqNWAFSUbQ7xL-DWAx5Tf3nBPHwzDwY2CHhgMKMxxv4oV8glfictdZZJLtN9mvxEyS6pXalUUqlU9dOXIluybjw16A-MpkkSp2mKJTEKhwyLM_DLNI_oViwN-p0mAI3RgGBIhqQxClAY_stpKv4yYjROURQkWIYEGANogsF-bfrsVIrj3zqgWIqFJMOSOA4gDhiS_DSj61doC-l_mX-0XUtM_0f8NK3LW316O3VvzfBWd2_l8LkYx7Ypv33_g2cJ3l7gtOenNPXK4jaXO8937T3HmzVHnZtU3a0uZnhHIV8p0qxDaUqPtk6Zd-CKi_64Kd5WpWNUTjZ5yZxLV94PLTYv865MEkG6agazuuxdpLPMHvOjvg4bzYGxopXAf37yJM4V1NTjDMnTfGkvnBzt_qLxz0-cJOy5LGMlfaS98-JsdcY3XkWZAhtmMS2J6z1sDT0xwnUwsQs-hQMkrdndiIcw3p-fFMtSDlLK8YEnpVIkGbavWeZeE_dYRUMWUBCHFSJphv7oG3uMZmkMstQ7E_bzR83es9QHCD6w2If3RncfvX0Po_DVHWub3IY7oy7FS9-hrX1-EsN9C-9VAOV4OzgDtNaaCZzXdvFmRVMHvZ7PEjFMENPl8sT9hecn8z2GcLkKAid5hCPx7ZIzPn2NrzC6jtZZMHccxSIGDrdW8q1XmR3pubP9dQbJBriWLRtNB0PcrEVvAeAWTHNOF8hI7Dpr68UmjVPMHTsymg1Ww7u12xrCIxa0q433SmSpu-zmfPPWXXu7SptboMUx80tU59TLZTwvpod4Uu9gaqWT5D3a5qZemwZ0xLJ7hMSQhlK6Q4cbvF4wI8Rngl-UVLVo-aIa98GxCjyiJjG6HLBQP55oPMa7Ihe2OvdDZNevTSGWR0E08DuztKoMANCLhGKcZucy83se1Z78SjmtB6y_IiVuhLiSoR8ZZXPijTbg3SWzVDhegFFf7XgJiZ4iLIWzQA_PMH0w1zhvZYLa-Uk-2HidIHAsRLkYWIxUKuKAP1JtwvuXAzRyJdCO3GK_csTteMPu7W91maGuGUqrqsr53ytCBqcwFtKAfV8JAAxkPvUN-kIwDIaxFMV-HrNprYpv3-HSTeOFi8Y7gSvFHeric9chkb-5YFIC-UQgpR6zPuEPoXlOWllA-FSjDsm-igxPmSxTumLBZlYZgQIPoCoXsIMP2C3vl7Mlm3h57g5IROcsLCDakiSLjEfRLkEewEfY17hL6E5EJMdclFujd5djpN9DEW0ZpoHyzOsx1mVmFMaoZV-NkLfMTq4Non51OlmJ8E72NtR5oK6SsJvjMBkMiexzhXkkg0wWhEtINZqNUO5iD1s8CfUuju5Ilp1MCaUYZ93AHRsnqC1DCgg34mAI9AAdydDFuyPyk9iX5cZV3SQnZD7aUO04Pz-uc_UVcKpN3yr6pdzYRKMhwrTSnJyOw1U6VYMcZ7iP_zyUgQQNqT8BCGXISQ",
+        "serpapi_immersive_product_api": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=5yBxm3icdVNJrqNWAFSUbQ7xL-DWAx5Tf3nBPHwzDwY2CHhgMKMxxv4oV8glfictdZZJLtN9mvxEyS6pXalUUqlU9dOXIluybjw16A-MpkkSp2mKJTEKhwyLM_DLNI_oViwN-p0mAI3RgGBIhqQxClAY_stpKv4yYjROURQkWIYEGANogsF-bfrsVIrj3zqgWIqFJMOSOA4gDhiS_DSj61doC-l_mX-0XUtM_0f8NK3LW316O3VvzfBWd2_l8LkYx7Ypv33_g2cJ3l7gtOenNPXK4jaXO8937T3HmzVHnZtU3a0uZnhHIV8p0qxDaUqPtk6Zd-CKi_64Kd5WpWNUTjZ5yZxLV94PLTYv865MEkG6agazuuxdpLPMHvOjvg4bzYGxopXAf37yJM4V1NTjDMnTfGkvnBzt_qLxz0-cJOy5LGMlfaS98-JsdcY3XkWZAhtmMS2J6z1sDT0xwnUwsQs-hQMkrdndiIcw3p-fFMtSDlLK8YEnpVIkGbavWeZeE_dYRUMWUBCHFSJphv7oG3uMZmkMstQ7E_bzR83es9QHCD6w2If3RncfvX0Po_DVHWub3IY7oy7FS9-hrX1-EsN9C-9VAOV4OzgDtNaaCZzXdvFmRVMHvZ7PEjFMENPl8sT9hecn8z2GcLkKAid5hCPx7ZIzPn2NrzC6jtZZMHccxSIGDrdW8q1XmR3pubP9dQbJBriWLRtNB0PcrEVvAeAWTHNOF8hI7Dpr68UmjVPMHTsymg1Ww7u12xrCIxa0q433SmSpu-zmfPPWXXu7SptboMUx80tU59TLZTwvpod4Uu9gaqWT5D3a5qZemwZ0xLJ7hMSQhlK6Q4cbvF4wI8Rngl-UVLVo-aIa98GxCjyiJjG6HLBQP55oPMa7Ihe2OvdDZNevTSGWR0E08DuztKoMANCLhGKcZucy83se1Z78SjmtB6y_IiVuhLiSoR8ZZXPijTbg3SWzVDhegFFf7XgJiZ4iLIWzQA_PMH0w1zhvZYLa-Uk-2HidIHAsRLkYWIxUKuKAP1JtwvuXAzRyJdCO3GK_csTteMPu7W91maGuGUqrqsr53ytCBqcwFtKAfV8JAAxkPvUN-kIwDIaxFMV-HrNprYpv3-HSTeOFi8Y7gSvFHeric9chkb-5YFIC-UQgpR6zPuEPoXlOWllA-FSjDsm-igxPmSxTumLBZlYZgQIPoCoXsIMP2C3vl7Mlm3h57g5IROcsLCDakiSLjEfRLkEewEfY17hL6E5EJMdclFujd5djpN9DEW0ZpoHyzOsx1mVmFMaoZV-NkLfMTq4Non51OlmJ8E72NtR5oK6SsJvjMBkMiexzhXkkg0wWhEtINZqNUO5iD1s8CfUuju5Ilp1MCaUYZ93AHRsnqC1DCgg34mAI9AAdydDFuyPyk9iX5cZV3SQnZD7aUO04Pz-uc_UVcKpN3yr6pdzYRKMhwrTSnJyOw1U6VYMcZ7iP_zyUgQQNqT8BCGXISQ"
+      },
+      {
+        "position": 2,
+        "name": "AJIO.com",
+        "logo": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.ajio.com&client=SHOPPING&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "link": "https://www.ajio.com/sony-sony-wh-1000xm5-wireless-nc-headphones-with-mic-8-mics-alexa-google-fast-pair-black/p/4931792460_multi#gmf",
+        "title": "Sony Sony WH-1000XM5 Wireless NC Headphones with Mic 8 Mics Alexa Google Fast Pair Black (Black)",
+        "rating": 4.6,
+        "reviews": 100,
+        "tags": [
+          "Best price"
+        ],
+        "details_and_offers": [
+          "In stock online",
+          "Free delivery between Mon–Wed",
+          "10-day returns"
+        ],
+        "price": "₹22,163",
+        "extracted_price": 22163,
+        "shipping": "Free",
+        "total": "₹22,163",
+        "extracted_total": 22163,
+        "merchant_id": "111127421",
+        "original_price": "₹34,990",
+        "extracted_original_price": 34990,
+        "discount": "37% off",
+        "immersive_product_page_token": "Aeesk3icdZNLjqNmAIQVZZtD9AU8-v-fn1e3vMC8afN-GTaIlw0GA8YYulGukEv0JCNNlplcZuY06RllmdSuVPqkUkn12-c8ndK2P9XF35CmSRLRNMWSkEKYYRGDPw9jX9zzqS6-0ASgIQ0IhmRIGlKAguiP05B_ByGNKIrCBMuQADKAJhj4Z31JT6XQ_8gBxVIsJhmWRAhgBBiS_DgWt6_Y4pP_gn-1HFNI_if8OMzTW3V6O7VvdfdWtW9l9ynv-6Yuv_38i2vy7pbn1KeHJHHL_D6WG9dzrC23MyqOOteJspkdqLshn80UaVSBOCShpVHGAhxh0l7usrsek_5QDhZ5Te1rWy77Bo7TuCnjmBdvqs7MDrsIdJpafRZqc7fSHOiPtOx7Tw-uyDm8kricLrqqJ275k60uz-ru6YET-S2Xpqyo9bR7nuy1Sne1e6QMng3SiBaFeQkaXYv1YO4MeEVD0GHSHJ2VeOH75elBNk15LybcznfFRDyIuuWpprFVhS080pgFFEb4WJA0Qz96-hbSLA0xS707fjs-qtaWpT5g8IGFH94X3Ty62ws-BK9OX1nk2i2MMuXPl7ZYm6cHIdg2eDn6WIrWvd1hc64Y335tJneUVaXTqvEsEt2AoSaVJ-67nh6M9xr89cbznOgStrhrpozx6Ft0w4dbb555Y8NRbMHg7t6InvkqsT09tpY3jyBeAdewZa1qoIvqOb-YADg5U5-TCTMiO4_qfLVI_RRxYUseRp1VUTu3a024xFRsKv19Eklsr5sxW91509xv4urkxWQb2fVQZdTztT9PhlvsSK3FiZkMovvS1HflVtegJabNS0B0SSAmm2J_x7cr1AM0ErtJThSTlq6KvnS2maMDNQiH6x4GWniiUYTaPOPXKvOCwqpe61woQ17Q0cJMjSIBALQ8phi73jjM-N5HsQbvKJ_mPbzcCjmq-egoYe-gl_Vppzf-zplSU8H9FejVzYqmgLhQhClzJrjgM05emFuUNRJBbbw46yxUxQUIc0HKOxaS8pHYo5dEHdDleY_1TPbVkJusV464h3e4NH9VZVq0dVeax2M5_rjiF0RiAFmGgiRLsAgiikEfL3XxGb4L0RjBT306zMf8209IvKs7_qrubN8Ro7Zow7PWBHI7Op0IDkhTXUCinNCCQtgd7W6wSql_DdqqL87G5F2gYkjxzliD9gBEpDcimUk74JwL5MKgC-BwdECFHNkgvMtUpzC-e_4kGEIlhV2se3KgZGftFjQNDC7TlK6tH54rovBjmF6GwJQCzxBOi9FqUSgFVbr6yA9ZO0LTkoFB0P0hzP1mitZ80ZWqLZo2dGVN8JpgSUEcemFBiFUx6oHURi6cXLG4OKhYCkmyUzkQI8Q6vtPXtl-ZuugTrlzZHhBx3EymKTYvmW8sqR8Br2nJUomDfVAc4uX3l9t4_Ao4xaLvR_q5XNlYpXEB1dIY7JZDCp0ofoYY7vHfgzKYoDH1D789yKM",
+        "serpapi_immersive_product_api": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=Aeesk3icdZNLjqNmAIQVZZtD9AU8-v-fn1e3vMC8afN-GTaIlw0GA8YYulGukEv0JCNNlplcZuY06RllmdSuVPqkUkn12-c8ndK2P9XF35CmSRLRNMWSkEKYYRGDPw9jX9zzqS6-0ASgIQ0IhmRIGlKAguiP05B_ByGNKIrCBMuQADKAJhj4Z31JT6XQ_8gBxVIsJhmWRAhgBBiS_DgWt6_Y4pP_gn-1HFNI_if8OMzTW3V6O7VvdfdWtW9l9ynv-6Yuv_38i2vy7pbn1KeHJHHL_D6WG9dzrC23MyqOOteJspkdqLshn80UaVSBOCShpVHGAhxh0l7usrsek_5QDhZ5Te1rWy77Bo7TuCnjmBdvqs7MDrsIdJpafRZqc7fSHOiPtOx7Tw-uyDm8kricLrqqJ275k60uz-ru6YET-S2Xpqyo9bR7nuy1Sne1e6QMng3SiBaFeQkaXYv1YO4MeEVD0GHSHJ2VeOH75elBNk15LybcznfFRDyIuuWpprFVhS080pgFFEb4WJA0Qz96-hbSLA0xS707fjs-qtaWpT5g8IGFH94X3Ty62ws-BK9OX1nk2i2MMuXPl7ZYm6cHIdg2eDn6WIrWvd1hc64Y335tJneUVaXTqvEsEt2AoSaVJ-67nh6M9xr89cbznOgStrhrpozx6Ft0w4dbb555Y8NRbMHg7t6InvkqsT09tpY3jyBeAdewZa1qoIvqOb-YADg5U5-TCTMiO4_qfLVI_RRxYUseRp1VUTu3a024xFRsKv19Eklsr5sxW91509xv4urkxWQb2fVQZdTztT9PhlvsSK3FiZkMovvS1HflVtegJabNS0B0SSAmm2J_x7cr1AM0ErtJThSTlq6KvnS2maMDNQiH6x4GWniiUYTaPOPXKvOCwqpe61woQ17Q0cJMjSIBALQ8phi73jjM-N5HsQbvKJ_mPbzcCjmq-egoYe-gl_Vppzf-zplSU8H9FejVzYqmgLhQhClzJrjgM05emFuUNRJBbbw46yxUxQUIc0HKOxaS8pHYo5dEHdDleY_1TPbVkJusV464h3e4NH9VZVq0dVeax2M5_rjiF0RiAFmGgiRLsAgiikEfL3XxGb4L0RjBT306zMf8209IvKs7_qrubN8Ro7Zow7PWBHI7Op0IDkhTXUCinNCCQtgd7W6wSql_DdqqL87G5F2gYkjxzliD9gBEpDcimUk74JwL5MKgC-BwdECFHNkgvMtUpzC-e_4kGEIlhV2se3KgZGftFjQNDC7TlK6tH54rovBjmF6GwJQCzxBOi9FqUSgFVbr6yA9ZO0LTkoFB0P0hzP1mitZ80ZWqLZo2dGVN8JpgSUEcemFBiFUx6oHURi6cXLG4OKhYCkmyUzkQI8Q6vtPXtl-ZuugTrlzZHhBx3EymKTYvmW8sqR8Br2nJUomDfVAc4uX3l9t4_Ao4xaLvR_q5XNlYpXEB1dIY7JZDCp0ofoYY7vHfgzKYoDH1D789yKM"
+      },
+      {
+        "position": 3,
+        "name": "Amazon.in",
+        "logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.amazon.in&client=SHOPPING&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "link": "/goto?url=CAES1QEBxCJF116cHPaJqa_nnna7wTrhr6g4ygeglCqYDXlyzpYaq0AziYW6H5ged4kOZuvnlDuLVmOwTa1Uo-HYpSvD8K2RgFq18xCHCP6GpeeA4yfZRj0qsP69M2C-hhfd2SvKw6-uVpjfp9-CxQ3sgDN2ZidQn7tzYx_8LtOlWE2I6tbEAoYpfvogH5YDgi0H46pOj9BOVAlOWunDxXvIcIMAWPG-Gb3CLa5K2__qv-J_v8LFCiaxentW0CLyPKgrJ9vzAeDDnOmKPbjJFCunS9D31JSO6Ds",
+        "title": "Sony WH-1000XM5 Best Active Noise Cancelling Wireless Bluetooth Over Ear Headphones with Mic for Clear Calling,Battery Life 30 Hours -Black",
+        "details_and_offers": [
+          "In stock online",
+          "Free delivery"
+        ],
+        "price": "₹24,999",
+        "extracted_price": 24999,
+        "shipping": "Free",
+        "total": "₹24,999",
+        "extracted_total": 24999,
+        "merchant_id": "141020976",
+        "immersive_product_page_token": "c6q43nicdZNLjqNWGIUVZZpF1AbcuvdyeVXJA4wvNm7zfhkmiJcN5mnAUEbZQjZRnbTUGSbZTPdqUh1lmPyzX0efdHSk75cvSTRGVXsp0r8gy9I0YlmGpyGDMMcjDn_p-ja9J2OR_slSgIUsoDiao1nIAAai3y5d8h2ELGIYBlM8RwPIAZbi4O9FHV2ybftPDhie4THN8TRCACPA0fSnPh2-Yl0M_wv-WTe1bfg_4aduGt_yy9uleiuat7x6y5rPSduWRfbtx58sTbTWoiC_PIWhlSX3PltZtqmvhY2aC8y1CPeryYSK5YnxxNBq7pIu9PQDo87A3I6H1_vOWs5he8o6nb5Fxq3K5mMJ-7FfZUEgkkFWuMnk5y0bRXobe4epWVgBtGd259gvTxYRTHEfWoJCLNkma_FiyPNHefPyJBBxLUQRTw4ta11HY8mjTWGdGVXk3chnyXaa3VI5BIo7NSq8oc5tMK315kK9iu388rTTtN2RhMLGsUhITkTRbVlT1_J2Dc8s5gGDET6nNMuxz7ayhizPQswz75-47p9lfc0zHzD4wMMP74uunq11jU_uw2xznV6amduPyce6Spfy5Wnrrks8nx0s-cvRaLA25ZxjPMrR6nfyvjnk_ZVQTYfhQcouwvd7eVLfa4i3QRQFYlEG2ZRjzNns4A_4NLTaVVRXAsOnHG7uJbG1h8S3bF_p9tSDYAFCyWeFfACNX0xJrQFgJlxxDUfMEX7q5emm08rFF7yKPvUKL6NqqpaCsqgxXeXK-yQSqW6rPl6saVXeB7KYSToaanw75THz8dZeR9VKN_ShwqEWdsR6LYv7figKUFHj6tWlmtAl4So93vFwg4qLemoz7sK9xkq3vTI3hpagE9NtT7cjdA_ehUU-qpJYXPLYdlM9fxTJNvPErYJmbiz3EgDgkAQMZxQrk-vf--z1zj7vLtMR1kO68wvRP0vYPilZcdkopbMxx0jb4_YGlHzQ_dGlaobSdoIGanzF4Ss3-HEpUczKDuJGR3mQAi_ZSknDQ3p3po7oNZQ7VH88YiXeObInjPpDoO7eHc7lH3kWpVXRZNr5nPX_qkhBlsGYxsy73RDSHGb5T3WRfoEYAgR4lvncRt10Tr79gMhd3og3eWM4JvGrtPIrFZ1Qbpp1PsWNDBWnmt39JlAcE2Wl2RqUDFSnGpPGHVynXOIHjLymRU6Z-gqBx8yRmqgxtbg5EGUb9LZrwpSSTKVM9wblLl7jzPbpnbPgormdFJ1SSiOqZ7gpY1OmFF9N6JaBoSBzcGrejlF3N6FauCcHZbuxju0UK5WE0yWng51UKJQAEjeZzUahvdOm9amWTsoWBKC7mXXXkDztFVeqfAuOFklrE6VzKklGtHOJj3jTMdvCcHJNIQ5loq52S_xwIPdQPNqKYOBqnnT2KUmxAffIvDQI5l9fh_78FQh7nb2fmUANPSeohXiLJJKXdO02Q5rv-Dkynv81lMMUi9m_AaM6yRA",
+        "serpapi_immersive_product_api": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=c6q43nicdZNLjqNWGIUVZZpF1AbcuvdyeVXJA4wvNm7zfhkmiJcN5mnAUEbZQjZRnbTUGSbZTPdqUh1lmPyzX0efdHSk75cvSTRGVXsp0r8gy9I0YlmGpyGDMMcjDn_p-ja9J2OR_slSgIUsoDiao1nIAAai3y5d8h2ELGIYBlM8RwPIAZbi4O9FHV2ybftPDhie4THN8TRCACPA0fSnPh2-Yl0M_wv-WTe1bfg_4aduGt_yy9uleiuat7x6y5rPSduWRfbtx58sTbTWoiC_PIWhlSX3PltZtqmvhY2aC8y1CPeryYSK5YnxxNBq7pIu9PQDo87A3I6H1_vOWs5he8o6nb5Fxq3K5mMJ-7FfZUEgkkFWuMnk5y0bRXobe4epWVgBtGd259gvTxYRTHEfWoJCLNkma_FiyPNHefPyJBBxLUQRTw4ta11HY8mjTWGdGVXk3chnyXaa3VI5BIo7NSq8oc5tMK315kK9iu388rTTtN2RhMLGsUhITkTRbVlT1_J2Dc8s5gGDET6nNMuxz7ayhizPQswz75-47p9lfc0zHzD4wMMP74uunq11jU_uw2xznV6amduPyce6Spfy5Wnrrks8nx0s-cvRaLA25ZxjPMrR6nfyvjnk_ZVQTYfhQcouwvd7eVLfa4i3QRQFYlEG2ZRjzNns4A_4NLTaVVRXAsOnHG7uJbG1h8S3bF_p9tSDYAFCyWeFfACNX0xJrQFgJlxxDUfMEX7q5emm08rFF7yKPvUKL6NqqpaCsqgxXeXK-yQSqW6rPl6saVXeB7KYSToaanw75THz8dZeR9VKN_ShwqEWdsR6LYv7figKUFHj6tWlmtAl4So93vFwg4qLemoz7sK9xkq3vTI3hpagE9NtT7cjdA_ehUU-qpJYXPLYdlM9fxTJNvPErYJmbiz3EgDgkAQMZxQrk-vf--z1zj7vLtMR1kO68wvRP0vYPilZcdkopbMxx0jb4_YGlHzQ_dGlaobSdoIGanzF4Ss3-HEpUczKDuJGR3mQAi_ZSknDQ3p3po7oNZQ7VH88YiXeObInjPpDoO7eHc7lH3kWpVXRZNr5nPX_qkhBlsGYxsy73RDSHGb5T3WRfoEYAgR4lvncRt10Tr79gMhd3og3eWM4JvGrtPIrFZ1Qbpp1PsWNDBWnmt39JlAcE2Wl2RqUDFSnGpPGHVynXOIHjLymRU6Z-gqBx8yRmqgxtbg5EGUb9LZrwpSSTKVM9wblLl7jzPbpnbPgormdFJ1SSiOqZ7gpY1OmFF9N6JaBoSBzcGrejlF3N6FauCcHZbuxju0UK5WE0yWng51UKJQAEjeZzUahvdOm9amWTsoWBKC7mXXXkDztFVeqfAuOFklrE6VzKklGtHOJj3jTMdvCcHJNIQ5loq52S_xwIPdQPNqKYOBqnnT2KUmxAffIvDQI5l9fh_78FQh7nb2fmUANPSeohXiLJJKXdO02Q5rv-Dkynv81lMMUi9m_AaM6yRA"
+      }
+    ],
+    "stores_next_page_token": "2Jze-3ica15aklmSk3rTJDg_r1Ih3EPX0MDAIMLXVCE8syg1J7W4WMEvP7M4VcE5MS85NScnMy9dwSM1MaUgIz8vtXhJcX5RJvPi3Lx8LgDISRqe",
+    "about_the_product": {
+      "title": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+      "link": "/goto?url=CAESfAHEIkXX_Zw1wtTyYTfDHk63ZzM2J2uhIN0RNr-1ScjLVVpWHPJPKIGMEh3GcYj_n1Y73ttfLxY2LDB7DxtPV_gZpkdw7G3y5oC92pVGa7zZq1OupZgndnrVfVKD1hjLz7GfEz04IxAhovZgUrtoHUmWy_K56rnKGl4-nz0",
+      "displayed_link": "sony.co.nz",
+      "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.sony.co.nz&client=SHOPPING&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL&nfrp=2",
+      "description": "Enjoy your audio with zero distractions using Sony's WH-1000XM5 Wireless Noise-Cancelling Headphones! Active noise cancellation uses two processors and eight mics to filter out more sound. Four of the mics are beamforming and use Precise Voice Pickup technology to better isolate your voice for pristine hands-free calls. Stunning sound quality is thanks to Hi-Res Audio support via a newly developed 30mm driver. Add in a lightweight design, additional convenience features, and up to 30 hours of power, and you have a pair of headphones that you can wear all day.",
+      "features": [
+        {
+          "title": "Brand",
+          "value": "Sony"
+        },
+        {
+          "title": "Use",
+          "value": "Studio"
+        },
+        {
+          "title": "Noise Cancelling",
+          "value": "Yes"
+        },
+        {
+          "title": "Form",
+          "value": "Over-ear"
+        },
+        {
+          "title": "Type",
+          "value": "Headphones"
+        },
+        {
+          "title": "With Microphone",
+          "value": "Yes"
+        },
+        {
+          "title": "Colour",
+          "value": "Midnight Blue, Smoky Pink"
+        },
+        {
+          "title": "Assistant Support",
+          "value": "Google Assistant, Amazon Alexa"
+        },
+        {
+          "title": "Quantity",
+          "value": "1 Pack"
+        }
+      ]
+    },
+    "ratings": [
+      {
+        "stars": 1,
+        "amount": 806,
+        "percentage": 3
+      },
+      {
+        "stars": 2,
+        "amount": 428,
+        "percentage": 2
+      },
+      {
+        "stars": 3,
+        "amount": 760,
+        "percentage": 3
+      },
+      {
+        "stars": 4,
+        "amount": 2462,
+        "percentage": 10
+      },
+      {
+        "stars": 5,
+        "amount": 19323,
+        "percentage": 81
+      }
+    ],
+    "reviews_images": [
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQuZUiRZJp22PmLZyY8zAOdLLptTXtuY0Jb9iIWz5GoDt7sSYF2mkazkzjwK4Gmh1ia8zoEeT5AsSO5Pmdlvy232ejvzea6",
+      "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR9_7Ft5mnStMpjik43uyzofxcGCiVTE2aP6PfPK4znK0KAfMQGAwwMkX0EO6ZRnaA3mPuBg_29CEIRFtNNeWv2nRBY_AxZ1w",
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQhtMLS3-Be9_AOAglFIL8j0fBc69gE_wCEncBsR0rxD0so45O6usSLpT-zuSDOCJ6bjghK7gsStsByaMXP1ggNkD6b9QSD",
+      "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRH8NfvulFrRDZPXC71TFlxKowLtO0qNZl1nwQUhLY45_At8FRNQts-KseVcBP3HSbpgh3W-o9f8NjzuU6GXwkFpdWQqV2GNg",
+      "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRlG3DmoTksfkyOxIRtgQd8LSMcoQKmZVEzPl_cXPhHhW6N9B9VvVb_OVupUlvukjHE446SSrNWNq2vJYF1hyf2GdtFrbP0",
+      "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS4YLhRCnSg66yw_Ep-fk6k3jvYBJTpNR4ge4H5HbUYO3lWxvFUOoFJ39vv3DAxwLv6aVOLDZx5OG5USsDXZWnDsoNIyQ-H",
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTbDQveHysU7WhdfJXTwbezOSeyvDSK1LgvOxiQhRGEsM4pkg87CsjxX28twqN73kDLYG8Y2YK5W1CtQzkcy0TlUcxlvfqF",
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSj5G2psJbs7N46kaSCXJbGspd7f7U1Ufe9xoQRm_vMhW3xG-gA8mrD6De5KYnoaclb9n_IpBoM8Ut1us4tSx01RL4XMZSr"
+    ],
+    "user_reviews": [
+      {
+        "title": "Two years later, a proven Autism lifesaver",
+        "text": "I've owned my XM5's for two years now, and they've saved my sanity more times than I can count. Having good headphones makes my autistic life more bearable. The noise cancelling is amazing, especially for the lower, bassier sounds. I can stand next to a big auditorium subwoofer and only feel the bass. The cancellation in the middle range is acceptable but they fall short in the highs so those screechy sounds like kids on a plane won't be as isolated as I'd desire. Nothing heavy metal can't take care of. The beauty of the ANC is how it completely kills reverberation in situations such as in a large gym hall with someone blasting loud music. The ANC removes the reverb so I don't immediately explode. One of my friends will sometimes use the Loop Engage 2 earplugs underneath, for even greater effect. The ANC doesn't completely cut out voices, so I can still have a chat to people. The ambient mode is also effective, as you can adjust the passthrough level in the app.\nBattery life is great, I don't have to really worry about charging them, and the carry case means I'm not worried about them sustaining damage. The sound quality is a bit bassy out of the box, but the Sound Connect app is super effective for dialling in preferences. The app also shows you how loud whatever is playing actually is, which is great for me cus hearing damage sucks. As a metalhead, the sound is great for heavy metal, and the occasional orchestral soundtracks. I've set two EQ preferences and I just toggle between the two. The headband is a little bit thin for really long (8+ hour) wearings, but I wear a thin beanie or a cap to make it a bit more comfortable. Another feature that's quite nice is the two-device interconnection. Works well, having music on the laptop and being able to take a call on my phone with no problems.\nThere are some quirks and gremlins that I've noticed. If the right side touch control interface is dirty, the controls will misfire. Just give it a clean with a soft cloth dampened with IPA alcohol and it'll stop. They'll also sometimes turn themselves off without explanation, but it's usually when the battery is getting low. These occurrences are rare, about once or twice a month.\n\nThat's just my 2 cents on these headphones, get into a JB store and try them out.",
+        "user_name": "wyldc4t",
+        "source": "jbhifi.com.au",
+        "rating": 5,
+        "date": "2 months ago",
+        "icon": "https://lh3.googleusercontent.com/shsm/AGYqVK3l83PmxBrP6d-_2miQhPEcwbbI0dHw6Njhhn91Ao5DWage-FXCBWSW6DzzRJVuk_t9gA=w40-h40-c0x00000000-cc"
+      },
+      {
+        "title": "Poor Build Quality",
+        "text": "Bought mine August 2024. I work from home, so I thought these would be excellent to block out some noise. I got a year and a half out of them before they broke.\n\nPros:\nNoise-cancelling technology, weight, sound, clamping pressure.\n\nCons:\nSix months before my extended warranty expired, my headset snapped. If you look at the extendable arms, there is a horizontal line where the ear cup can swivel. Just under this line is a piece of angled plastic (with the Sony name printed on it) that connects to the cup itself. This bit is where my product broke.\n\nAll I was doing was taking them off my head like a normal person. Two hands, slightly open them, and take them off. I have a small head, so I am on the smallest adjustment of the headset, and they don't need to open far for them to come on and off. I heard a snap as I took them off, only to be met with a nasty crack that destroyed the ear clamping potential. The sound was still working fine, but the product had instantly become useless with the snap.\n\nI sent in a support email with a picture of the snap. I was told: \"Kindly note that this is considered a physical damage that voids the warranty terms and conditions. Therefore, we can only proceed with a chargeable service.\"\n\nThis is a physical issue with the design. With enough time and pressure, that angled piece of plastic has a hard time dealing with normal daily stress, and ends up snapping. I know this after visiting several forums, seeing my EXACT same crack on many other customer headsets. I don't actually travel with this headset at all, since I work from home. This headset is taken off, and set into its case on my side table each and every day. It lives a very boring life. I don't take it off with one hand and slap it around like a pool noodle. I thought I'd have a better experience with support, but the response I received only reinforced every negative comment about Sony in the forums over this same structural problem.\n\nIt's quite disheartening to see so many others with my same issue. It's irritating that this isn't classified as a known issue, either. I didn't even get two years with these things. On top of that, I had swapped from Bose TO Sony for noise-cancelling. This product is far too expensive and lacks the structural integrity of daily use for me to want to purchase from this line or brand again.",
+        "user_name": "MailannaW",
+        "source": "sony.co.uk",
+        "link": "http://c7.ugc.bazaarvoice.com/12872-en_gb/wh-1000xm5/review/1214007854/redirect.htm?ctc_referralType=Shopping&ctc_referralDescription=Google",
+        "rating": 1,
+        "date": "9 months ago",
+        "icon": "https://lh3.googleusercontent.com/shsm/AGYqVK3Ew1si2xUqsdkDzDOba8bs6phD3BPfo3sUkQBQuxWgtWlGYwXH8x6FYhEIRgqHrZlm3Q=w40-h40-c0x00000000-cc",
+        "images": [
+          "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQuZUiRZJp22PmLZyY8zAOdLLptTXtuY0Jb9iIWz5GoDt7sSYF2mkazkzjwK4Gmh1ia8zoEeT5AsSO5Pmdlvy232ejvzea6"
+        ]
+      },
+      {
+        "text": "My order was well-packed and arrived in excellent condition. The color of the Smoky Pink variant is slightly darker in person but still pretty. It was super easy to set it up with my phone and PC, and configuring the settings using the phone app went smoothly. The touch controls work very well. I've been using these for a month so I can say that even though they're lightweight, they're not the most comfortable headphones I've ever used. The headband is smooth yet I experience a slight discomfort on my scalp after hours of use. Similarly, my ears feel uncomfortable with extended use and I think it's because of the oval shape of the earcups.\n\nNoise cancellation is pretty good as expected from Sony, and it doesn't give me that unpleasant feeling of pressure in my ears. Sound quality is also good especially after you find the perfect equalizer settings for you. There are 2 slots in the app for custom settings, and the rest are pre-configured.",
+        "source": "shopee.ph",
+        "link": "https://shopee.ph/product/124930893/23120225724",
+        "rating": 5,
+        "date": "4 months ago",
+        "icon": "https://lh3.googleusercontent.com/shsm/AGYqVK10f3_LqMu0EW50k0Emy8v12ycPlM6cnBt-pXseAtmz5-JWv3znN8khztoJ3WxDAmrFOA=w40-h40-c0x00000000-cc",
+        "images": [
+          "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR9_7Ft5mnStMpjik43uyzofxcGCiVTE2aP6PfPK4znK0KAfMQGAwwMkX0EO6ZRnaA3mPuBg_29CEIRFtNNeWv2nRBY_AxZ1w",
+          "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQhtMLS3-Be9_AOAglFIL8j0fBc69gE_wCEncBsR0rxD0so45O6usSLpT-zuSDOCJ6bjghK7gsStsByaMXP1ggNkD6b9QSD",
+          "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRH8NfvulFrRDZPXC71TFlxKowLtO0qNZl1nwQUhLY45_At8FRNQts-KseVcBP3HSbpgh3W-o9f8NjzuU6GXwkFpdWQqV2GNg"
+        ]
+      },
+      {
+        "text": "I’m quite disappointed that my headphones didn’t arrive on time due to “unavoidable circumstances.” However, despite the delay, I want to remain fair in my product review. This is truly one of the best noise-cancelling headphones I’ve ever used. It delivers impressive high-resolution audio, intelligent sound processing, excellent call quality, and smart adaptive features. The comfort, sleek design, and long battery life make it even better. Most importantly, the personalized and immersive 360 Spatial Sound Personalizer takes the listening experience to another level! Sony didn't' hold back with this version........",
+        "user_name": "makoy1689",
+        "source": "shopee.ph",
+        "link": "https://shopee.ph/product/293399949/15786532092",
+        "rating": 5,
+        "date": "11 months ago",
+        "icon": "https://lh3.googleusercontent.com/shsm/AGYqVK2mXgH0IkoyXTJO8RKnHTY-oTSFXeo1W1TA-qyTc7GKLCHqDgrce4FJtQXNUE5nRQolOA=w40-h40-c0x00000000-cc",
+        "images": [
+          "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRlG3DmoTksfkyOxIRtgQd8LSMcoQKmZVEzPl_cXPhHhW6N9B9VvVb_OVupUlvukjHE446SSrNWNq2vJYF1hyf2GdtFrbP0"
+        ]
+      },
+      {
+        "title": "Avoid this product",
+        "text": "I bought these in July 2025, expecting \"industry-leading\" quality for a premium price. Less than a year later, the slider arm has already snapped during normal use.\n​What’s most frustrating is that I have a pair of \"budget\" brand headphones that have lasted years and feel significantly sturdier than these. After doing some research, it’s clear this is a common design flaw with the WH-1000XM5. The plastic swivel point is far too fragile for daily wear and tear.\n​The noise canceling and sound are great, but it doesn't matter how good they sound if they are held together by tape within a few months. If you are looking for durability, look elsewhere—or at least look at the previous XM4 model which has a much more reliable hinge. Very disappointed in Sony's build quality on this flagship model.",
+        "user_name": "rmunir",
+        "source": "sony.co.uk",
+        "link": "http://c7.ugc.bazaarvoice.com/12872-en_gb/wh-1000xm5/review/1218232259/redirect.htm?ctc_referralType=Shopping&ctc_referralDescription=Google",
+        "rating": 1,
+        "date": "7 months ago",
+        "icon": "https://lh3.googleusercontent.com/shsm/AGYqVK1U-SFEt2wDaqbeGPhuL7ZGGX1NjJI45MJ2yaNeuy7wsHyvsUxJzQ9YlNjBYwMuAHlzUQ=w40-h40-c0x00000000-cc",
+        "images": [
+          "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS4YLhRCnSg66yw_Ep-fk6k3jvYBJTpNR4ge4H5HbUYO3lWxvFUOoFJ39vv3DAxwLv6aVOLDZx5OG5USsDXZWnDsoNIyQ-H",
+          "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTbDQveHysU7WhdfJXTwbezOSeyvDSK1LgvOxiQhRGEsM4pkg87CsjxX28twqN73kDLYG8Y2YK5W1CtQzkcy0TlUcxlvfqF"
+        ]
+      },
+      {
+        "title": "Great Sound, Amazing Noise Cancelling… I’ve Basically Lost My Wife",
+        "text": "I bought these for my wife, who had been bravely soldiering on with a pair of bargain bin headphones for far too long. She absolutely loves the sound, though she would be the first to admit she is not an audiophile. Her main test is simply “does it sound good?”\n\nI compared them with my Apple AirPods Max and noticed the bass is not quite as punchy, but there is an app that lets you tweak the settings, which should help dial things in. Otherwise, the audio is clear, detailed, and has great separation between instruments.\n\nThe noise cancelling is clearly very effective. Getting my wife’s attention now requires a physical approach. Calling her name no longer works, and I have had to upgrade to gently launching a cushion in her direction. Honestly, the headphones might be too good.",
+        "user_name": "Jablunt",
+        "source": "very.co.uk",
+        "link": "http://c7.ugc.bazaarvoice.com/17045-en_gb/1600755293/review/1213675363/redirect.htm?ctc_referralType=Shopping&ctc_referralDescription=Google",
+        "rating": 4,
+        "date": "9 months ago",
+        "icon": "https://lh3.googleusercontent.com/shsm/AGYqVK3OYSCou_Bugj2Fy09TxsPapUjtRMfS7-63LM-ixCu22d0jGpBk_TrsbiQXz4Efeq3doA=w40-h40-c0x00000000-cc",
+        "images": [
+          "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSj5G2psJbs7N46kaSCXJbGspd7f7U1Ufe9xoQRm_vMhW3xG-gA8mrD6De5KYnoaclb9n_IpBoM8Ut1us4tSx01RL4XMZSr"
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "title": "Sony WH-1000XM5 - 3 Years Later Review",
+        "link": "https://www.youtube.com/watch?v=vRc_6PgmM8M",
+        "source": "YouTube",
+        "channel": "SoundGuys",
+        "duration": "9:55",
+        "thumbnail": "https://i.ytimg.com/vi/vRc_6PgmM8M/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3lDd6BHWk2bi0Q8xhaNqGbH3Tljxw",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM5 Review: Two Steps Forward, One Step Back!",
+        "link": "https://www.youtube.com/watch?v=6CsJZxfZsL0",
+        "source": "YouTube",
+        "channel": "Marques Brownlee",
+        "duration": "10:13",
+        "thumbnail": "https://i.ytimg.com/vi/6CsJZxfZsL0/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3mOYmJzSnEOgkofPE3dZPU_A5F_AQ",
+        "preview": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSffvrnItSroqTVKz-ETSSxBMVlkmJ6Ce-zfA",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH1000XM5: Painfully Honest Review",
+        "link": "https://www.youtube.com/watch?v=vcO43qPu9e4",
+        "source": "YouTube",
+        "channel": "Jason T Lewis ",
+        "duration": "9:57",
+        "thumbnail": "https://i.ytimg.com/vi/vcO43qPu9e4/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3mdzLFXjLCwsBGf1I2OPr1T2UQxQQ",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM5 | Industry-Leading Noise Cancellation",
+        "link": "https://www.youtube.com/watch?v=0aeauN4R7O4",
+        "source": "YouTube",
+        "channel": "Sony India",
+        "duration": "1:59",
+        "thumbnail": "https://i.ytimg.com/vi/0aeauN4R7O4/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3lMofV3uTj800hhxE3CGLy5ixAOmg",
+        "preview": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcShSaGm6C_0Oqs-M1XTTuJXC_lVUbu0m21AOw",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM6 and WH-1000XM5 Reviewed & Compared by an ...",
+        "link": "https://www.youtube.com/watch?v=MBSjoqUFWxk",
+        "source": "YouTube",
+        "channel": "This is Tech Today",
+        "duration": "24:21",
+        "thumbnail": "https://i.ytimg.com/vi/MBSjoqUFWxk/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3lzYntyeCsN68Z_no_pS15RhDzDhQ",
+        "preview": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTK86dDHtbaKPo-rvjAMMMpd9p4uXkwIED7-w",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM5 ANC Headphones Review - The Best I've Ever ...",
+        "link": "https://www.youtube.com/watch?v=jx5i0FXuyRA",
+        "source": "YouTube",
+        "channel": "David Susilo Unscripted",
+        "duration": "5:09",
+        "thumbnail": "https://i.ytimg.com/vi/jx5i0FXuyRA/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3lT7NTFha6TWC_mKRCs1qql2kYWxA",
+        "preview": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSLluCOHvOaSDXcpg8gjgXFbKKmY95zMgxqrQ",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM5 Sound Review by MKBHD",
+        "link": "https://www.facebook.com/MKBHD/videos/sony-wh-1000xm5-its-sound-is-something-interesting-mkbhd-sony-reels/528290823514869/",
+        "source": "Facebook",
+        "channel": "MKBHD",
+        "duration": "1:24",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAC5yPhTa9o7RK2uelJyLgZtnD_YPz49vMW5PRn9Js0jF6Nw&s",
+        "preview": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSx3kEuvJZiQeViYrl-WN-drJ4-vGhvdbqN9g",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM5 Two-Years Later Review: Still Worth BUYING?",
+        "link": "https://www.youtube.com/watch?v=vMi6olkSj7g",
+        "source": "YouTube",
+        "channel": "SoundGuys",
+        "duration": "7:30",
+        "thumbnail": "https://i.ytimg.com/vi/vMi6olkSj7g/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3lQMoJoFSSTOnjJATkv_9KtF-MQTQ",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Important Things to Know Before Buying Sony WH-1000XM5",
+        "link": "https://www.amazon.com/live/video/05c0952929544234a37a5ef9ae267025?ref_=asvh_vdp",
+        "source": "Amazon.com",
+        "channel": "Marcus Stone",
+        "duration": "7:49",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7CRMC1AzmBrim4zxpyXYJeYOr47IdscwM0iV7rx0STxxfpg&s",
+        "preview": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQWKUAplZ0JukevwRGb4NDOmDkJ2lHqKUu-2A",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.amazon.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM5 Review: Still Amazing!",
+        "link": "https://www.youtube.com/watch?v=UZvUH8tejj8",
+        "source": "YouTube",
+        "channel": "TwoByteThomas",
+        "duration": "14:19",
+        "thumbnail": "https://i.ytimg.com/vi/UZvUH8tejj8/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3noDl86Gn9mZbPTTumDbYUdauLO0Q",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "The Sony WH-1000XM5 Noise-Cancelling Headphones Review",
+        "link": "https://www.youtube.com/watch?v=W-Y0HqzwW08",
+        "source": "YouTube",
+        "channel": "THE ABSOLUTE SOUND",
+        "duration": "26:37",
+        "thumbnail": "https://i.ytimg.com/vi/W-Y0HqzwW08/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3mCyX-0jSmACVKp-H7lDRwOt3ZMRA",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "title": "Sony WH-1000XM5 Headphones | Unboxing & Review",
+        "link": "https://www.youtube.com/watch?v=Kj1lr6LXrFc",
+        "source": "YouTube",
+        "channel": "RonOnTech",
+        "duration": "40:50",
+        "thumbnail": "https://i.ytimg.com/vi/Kj1lr6LXrFc/mqdefault.jpg?sqp=-oaymwEGCMACELQB&rs=AMzJL3nBQl3sJJeFlpfgTsZJ0HgWgiI05w",
+        "source_logo": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      }
+    ],
+    "discussions_and_forums": [
+      {
+        "title": "I Tried The Sony WH-1000XM5: Are These the Ultimate ANC Headphones? : r/readbeforebuying",
+        "link": "https://www.reddit.com/r/readbeforebuying/comments/1gxj7io/i_tried_the_sony_wh1000xm5_are_these_the_ultimate/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "2 years ago",
+        "items": [
+          {
+            "snippet": "These headphones offer top-notch noise canceling, great sound quality, and impressive battery life.",
+            "link": "https://www.reddit.com/r/readbeforebuying/comments/1gxj7io/i_tried_the_sony_wh1000xm5_are_these_the_ultimate/#:~:text=These%20headphones%20offer%20top%2Dnotch%20noise%20canceling%2C%20great%20sound%20quality%2C%20and%20impressive%20battery%20life."
+          },
+          {
+            "snippet": "I was impressed by the long-lasting battery of the Sony XM5 headphones.",
+            "link": "https://www.reddit.com/r/readbeforebuying/comments/1gxj7io/i_tried_the_sony_wh1000xm5_are_these_the_ultimate/#:~:text=I%20was%20impressed%20by%20the%20long%2Dlasting%20battery%20of%20the%20Sony%20XM5%20headphones."
+          },
+          {
+            "snippet": "Battery life is great - I got about 30 hours of use before needing to recharge.",
+            "link": "https://www.reddit.com/r/readbeforebuying/comments/1gxj7io/i_tried_the_sony_wh1000xm5_are_these_the_ultimate/#:~:text=Battery%20life%20is%20great%20%2D%20I%20got,hours%20of%20use%20before%20needing%20to%20recharge."
+          },
+          {
+            "snippet": "These headphones offer top-notch noise canceling, great sound quality, and impressive battery life.",
+            "link": "https://www.google.com/goto?url=CAESswIBxCJF133yYnnJyBZXQcLkZ8xEUsZXuynLBRMMfUvKqXM1jfYlNR1zhRVUsy0X5L5gtn78RDrUTUJ5Lo5cqYSK4Tfsj1l3hapMEAqvPNFM9U1NIRt85LBaRZEoxqmIA18cVaPh0CYkOJn0MBh1Q1iY3Y56jIm1oTvXmrsaoVXCOWTdIacJ7DGLkdt2IzLlwIa6CPj3Zuv4ADy5Jt85ynjpke01_ZukK1bmLQRE0zf9FhxQcRfxgt9WtFgJ-ApaeiJwexXBKv556cg7OKnJhyHEhCVHK7ZztFVqU3LF2px86j88gKl7pBE90qKo_Y6lNKC8jCBcXn0M6sBmte4ih9BeBveqsvJa8iHetpFXWKwN17B-A8P3OWFQkDTfXJQBNOZDpldFYFYan3-Uh9-akBSYE9Qk&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "I was impressed by the long-lasting battery of the Sony XM5 headphones.",
+            "link": "https://www.google.com/goto?url=CAESkQIBxCJF15SZ_asb6UMQZZtJ87JtpWVp-KtGq6AEglksFnqoHdcNUuXaymUMkjtlpvPD_QpWHc4O_uKy0tJlk6sB3N68HnKpZlDmdQxir7W_txLvElaDEIpILLH7N7jOLb78xB_yeO5Nu7u9lGb8kQkPH4GRzSkZjD__CmFQT6cPt1XS3bnATL_ZowkSENu-yJo9kLdRN5EmS6x96UwNX9hL65ZES74OvthlbCH3fADW6U-T3tVEJjhCOJQ43VtEl9hGX4X20YRGp0VLJezs0OpRQQFO5PQUp8Cz-8VNxdbX70FnHRZgxuvSw3GSbqt84xVlO4IU4WLglbG7n3Wf098MBoXh-3dTYSbEMWFVD-uLtWY&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Battery life is great - I got about 30 hours of use before needing to recharge.",
+            "link": "https://www.google.com/goto?url=CAESkgIBxCJF19iBno-8oNt1KLgod6aYpzlzWOhGGjieB5eIOmZDiL-NgQO3D2ft5uBbTKgMXgb8awNGiTt4HbgT5f3-KDhSnwvkTRdx32-01PXbYnsweRObHNvA5zeDb3MFIIWSEgYUoey4o_yQ76mWYrXD1dHN74Z9yUEQDBFi6TvZ392XUSiV30XmV5TMLbU1L51oKY4p7HYrDfSdLZAj3EFX9HSgk_xaVZPKPOLsJ2OgLPa0lRJhU3DxOL4p4oErtqYKcN74hMMEvX5atcEd9YfNAYVyK0eNFkjyGHWq3R6G8eZGzWVqNoAJ0DonNmUgbON7Khtl67368Obl3l-Rqwbns50Ag2IG1IGF3EaE1BuVdEn0&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ]
+      },
+      {
+        "title": "Bose QuietComfort Ultra Headphones VS Sony WH-1000XM5 : r/bose",
+        "link": "https://www.reddit.com/r/bose/comments/1gnbhq3/bose_quietcomfort_ultra_headphones_vs_sony/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "2 years ago",
+        "items": [
+          {
+            "snippet": "It also has auto/Adaptive ANC which adjusts the amount of ANC based on the surrounding noise.",
+            "link": "https://www.reddit.com/r/bose/comments/1gnbhq3/bose_quietcomfort_ultra_headphones_vs_sony/#:~:text=It%20also%20has%20auto/Adaptive%20ANC%20which%20adjusts,of%20ANC%20based%20on%20the%20surrounding%20noise."
+          },
+          {
+            "snippet": "If you have large ears, your ears will be touching the drivers mesh which makes them very uncomfortable for long listening sessions as pressure builds up.",
+            "link": "https://www.reddit.com/r/bose/comments/1gnbhq3/bose_quietcomfort_ultra_headphones_vs_sony/#:~:text=If%20you%20have%20large%20ears%2C%20your%20ears,long%20listening%20sessions%20as%20pressure%20builds%20up."
+          },
+          {
+            "snippet": "If you want better comfort, better build quality, better transparency mode, better after sales support, prefer warmer sound, don't use these for calls, get the ",
+            "link": "https://www.reddit.com/r/bose/comments/1gnbhq3/bose_quietcomfort_ultra_headphones_vs_sony/#:~:text=If%20you%20want%20better%20comfort%2C%20better%20build,don't%20use%20these%20for%20calls%2C%20get%20the"
+          },
+          {
+            "snippet": "It also has auto/Adaptive ANC which adjusts the amount of ANC based on the surrounding noise.",
+            "link": "https://www.google.com/goto?url=CAESiQIBxCJF153JIVtTkcpCIhEtO244Y89T3qwNiaNn4x5pSu9zUvrcoXku6-w2IKFXdzUE0-3Dkue1PHvt3A9lldHWJUgYU1zaCt8OVPX8rg7E9SHQgk26hVTwNY8rEyXkxi8zxSQJ8-R60NAs8uGewBidrWvKelSS-D-FAxU7LdQTvcq0nXF768ISoYanw-zkWHjssX3lFxC7AEQAW150x3HKgsqajFDqojPKtS_PPK-AFk6DTmbgfjH0lscPHnZCLVTppxJns75ah4uQ7igVeKu9UO-e9zq4OahC7V0iz_VxhAnGujfUlPXk_643govY2WQorxTZ0jnmsa0qSbo3WUCZ39LarjnT_Mtt&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "If you have large ears, your ears will be touching the drivers mesh which makes them very uncomfortable for long listening sessions as pressure builds up.",
+            "link": "https://www.google.com/goto?url=CAESiQIBxCJF16XyczHNDTm-rdreQyEHtRvo4DyHL-iuRfyitR-F1fgrjBUTTYJNlrP9GHG_LkUoL2YyVjWkKC7s2Z_apND13HvjTpsJauKiyUScDVS9A4rl9StGoa82EY0xILkoYrHbygDWJPkPahh8b9OJguR4cWD9SGqyXEGXpydkcAnr79khAlcJ3nz_pjih081IPb1L0k6oWSXkW7wyotsauHA269SvLeBdQoFryROcG1f15n9xOLbbiQM3AJRMuSyphlvDi6kNMs32MCZzRFERzqFIEh-2un8IKN2BvbTm41z2GxZMuNGn316x38ZoqyqOUEotzKlFI8S_Gh_p39b7hRH-ns9Vp2Ry&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "If you want better comfort, better build quality, better transparency mode, better after sales support, prefer warmer sound, don't use these for calls, get the",
+            "link": "https://www.google.com/goto?url=CAEShgIBxCJF17GcrDMkLDwx4vC-pjzMxDDjHk5D5iNer-7nlhhhIeUJ8s3tSVS9kGSGP3gBoUyxfXSgdOnNdquXucn0Pis3GEsND5k8ROl7Z7gXA1UqCzHgOO2RSWsfaDiDvLS_nGfd56wdWv0CRxHDz7B_gwgsAEeTEqy6yOd4IFQs12ZsEMF3_iF0gaM4PkypdZeUVTmXNzL_5Bdal63CKDYpZHz0jP1NOMLzGkfeicGIAdVmAaaXz5lCTMKz80Ux9Gaccx4tWLkukAgxc49XgvBHmZCrxD6yvmaWYqU-zQAXh43HtMO7aXDPc2VkCe1Olj9WNbe0qhF28P8K_6_ppv3rdtM65Kgr&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ]
+      },
+      {
+        "title": "Immersive Audio Bliss-My First Impressions of the Sony WH-1000XM5 Headphones. : r/SonyHeadphones",
+        "link": "https://www.reddit.com/r/SonyHeadphones/comments/13h64u1/immersive_audio_blissmy_first_impressions_of_the/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "3 years ago",
+        "items": [
+          {
+            "snippet": "The battery life is also impressive, and I can use them for hours or even more than a week without having to recharge them.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/13h64u1/immersive_audio_blissmy_first_impressions_of_the/#:~:text=The%20battery%20life%20is%20also%20impressive%2C%20and,a%20week%20without%20having%20to%20recharge%20them."
+          },
+          {
+            "snippet": "It blocks out external sounds so effectively that I couldn't even hear my roommates, who are very noisy.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/13h64u1/immersive_audio_blissmy_first_impressions_of_the/#:~:text=It%20blocks%20out%20external%20sounds%20so%20effectively,hear%20my%20roommates%2C%20who%20are%20very%20noisy."
+          },
+          {
+            "snippet": "The sound quality is top-notch, and the noise-canceling feature works like a charm.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/13h64u1/immersive_audio_blissmy_first_impressions_of_the/#:~:text=The%20sound%20quality%20is%20top%2Dnotch%2C%20and%20the%20noise%2Dcanceling%20feature%20works%20like%20a%20charm."
+          },
+          {
+            "snippet": "The battery life is also impressive, and I can use them for hours or even more than a week without having to recharge them.",
+            "link": "https://www.google.com/goto?url=CAESmQIBxCJF1znceQtKJvG6e_y1OR9oMYpP3HQKFOzLvXA5IkatoiaDmanPMRaQQJi3Xmy1_JBabYwoib8eAxbt8ROFLBnd3L4VczeYYpvgrCfIgNIozJfS2ySHggxc5b19OTykR34zamJ_ZMSZHnnIs6TQPBfWPXEjxtaaEXlWI4W5xESY1IkiHhcN3Tntn0FbhvjAzeIfGn4rwiKOwOtw-waNkINCDzmQqNusIDqMnRZHntrWR9bWDjE6apzfrsVQAxJUy-cPpovEA0m-Mw6d8uw5C5S_zTnqU-LKBtIpFW86GxMDvZOeFD3rHEhhdM4S62QeIR9Y1IeoClWIW_BK7MLr8-kKPXItSugykrY7DtZrrKETVh3uddh4HA&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "It blocks out external sounds so effectively that I couldn't even hear my roommates, who are very noisy.",
+            "link": "https://www.google.com/goto?url=CAESnAIBxCJF145rSyfryRVtCX_vILTmZjHRqY1SkU2wQNYKjUauYgBmVcJyGDzk0cXIoesr_9h9xsmOiNoXHVjittdsTiSV33dZKou47VuTzL2NGG5KQbDZUJXzI4eQLQvaX75s3t6CZkCYsEtCtl7e07xCN8TtyuQRNvMxBsNOZHsJ7x5Z_WW93ZY_D4QTXpWIob7qkS_eXRH-BNFJdPrC8mf-GQJk5QcRPkutYyi8vDNgUJGkDTLQW2P--dFe7p0Tv8yXMdCMkiSabCwizRnP5VFxwSss3RZee2p0rJcCmzlaDbdhyKEos7PT-AWd1wv1GNQEJ6X5mp6A87Tnz57kp4-Av4Qs8Rb461UU2GrGDm8gAocaNj5MLu-yxIEDyg&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "The sound quality is top-notch, and the noise-canceling feature works like a charm.",
+            "link": "https://www.google.com/goto?url=CAESoAIBxCJF18zI6GEUL74pJR_N45As3jJTYhFBCeGKDUVRdkKraBhvewl-5ZU5joMkrNKnKOmzJTMSLyLo0jBcwsvDftyZF6i5mkt-HyEINUa8AmoKCbo6mcUH5DVU-BiQrQn_kG27yuL0l8PleO7NvIE4qXdfV-wu_iYzeeKvCYpzswT4kdMtfCHhGxgKtqQLnRiOg9aGA34nYYe05T5d8Rc9VLhj8Yx075vRIxXBkvctzti98k_3SH5Wkf46nfPvbGUyuk7iPTg-RCxGR5rB3XV2V6eua6JSI9E7D_GxWm5iJTbqZrx2Zc3O0_l7CsZ2ypauIBk7Eck9TWnSZrTd4TirJuwSWDo7rshG3cp9PuGLMa2BRK1EMpfzzxGgqK5M3Fw&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ]
+      },
+      {
+        "title": "AirPods Max vs. Sony WH-1000XM5: My Review : r/headphones",
+        "link": "https://www.reddit.com/r/headphones/comments/uxiprd/airpods_max_vs_sony_wh1000xm5_my_review/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "4 years ago",
+        "items": [
+          {
+            "snippet": "Battery life is superb on the XM5s at 30 hours or 40 hours with no ANC/Transparency activated.",
+            "link": "https://www.reddit.com/r/headphones/comments/uxiprd/airpods_max_vs_sony_wh1000xm5_my_review/#:~:text=Battery%20life%20is%20superb%20on%20the%20XM5s,or%2040%20hours%20with%20no%20ANC/Transparency%20activated."
+          },
+          {
+            "snippet": "App support is a landslide victory to the XM5s with the ability to manually update the headphone, adjust EQ, set listening modes based on activity or location, ",
+            "link": "https://www.reddit.com/r/headphones/comments/uxiprd/airpods_max_vs_sony_wh1000xm5_my_review/#:~:text=App%20support%20is%20a%20landslide%20victory%20to,listening%20modes%20based%20on%20activity%20or%20location%2C"
+          },
+          {
+            "snippet": "The XM5s bass is much, much improved over the XM4 and now sounds very tactile, precise and still full of oomph and power.",
+            "link": "https://www.reddit.com/r/headphones/comments/uxiprd/airpods_max_vs_sony_wh1000xm5_my_review/#:~:text=The%20XM5s%20bass%20is%20much%2C%20much%20improved,and%20still%20full%20of%20oomph%20and%20power."
+          },
+          {
+            "snippet": "Battery life is superb on the XM5s at 30 hours or 40 hours with no ANC/Transparency activated.",
+            "link": "https://www.google.com/goto?url=CAESiwIBxCJF11DJPjHWZuCGFkkzVL_PajHVYffTNBDq2U9GeI5HoIjpdF3bOd22CpSgA2XtfKdJExrgtJcRM9aH_KRmGg8OL6iCd7YrOYMkHCphEQzzXjO8gczZBR4kFWWnswY_Zt3tEMYFbQyiGky_9zb2y77KP_r2bZPjsoVIDaouYdQKmmXm87vwIxEivA3XRGZirgOgQUaO81ReW2p9aHdhaDVQ9laMvHILOtlvYKacpzOuJg2RxWazUcox1XaN3KB8M5I0ttuWHUwMzTAdtUif4tnXnrBbKNQ5bV1Co2btkmPEIFTEsze0vj5XVyZVqmecVvHVaVwSxQ3utQu2cCPA-aSqnz_dL_bMWo8&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "App support is a landslide victory to the XM5s with the ability to manually update the headphone, adjust EQ, set listening modes based on activity or location,",
+            "link": "https://www.google.com/goto?url=CAESjwIBxCJF1xXXv3XDPPQkFncdtWWaSTzCEd8H840iuMnqdwL3Gc5256Rp05MPL72flJMfvqE52HpoNcQh05NhB5-L7NFEIsJTMkOQ-G0-V7RfV9Yd-LJyvtG9Muw6rRAG7tscl_1MGCxT2v0cFrdTjg3pzcSjBpXSa4ODY0-BiS0DoQWa3yy8QcfbDxNhHr_FeRSFiZIeZalJvAJYKg3zOOWajBPBhqOmrvS95q0ytbmJTBy4OMUTWjDiJTGaHhn-hIw54ed7fnZmR4U9ywJe8UuT-srNhdzf3e9v40KIPHRJtph-MlRUqw7K5yonpcn6o0NEQ4azQZtKJaiqh0yzkKN4TnWw6dRPY3vOINhR3sz1&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "The XM5s bass is much, much improved over the XM4 and now sounds very tactile, precise and still full of oomph and power.",
+            "link": "https://www.google.com/goto?url=CAESggIBxCJF1wTr0zamPUj5-gS5ItwwzzG7V3kiYqPZoA0O3k_SaD0RDo7By_JjkFpYGwW8rog9gxBr56YPgD4QRE_4G_HsLkmOcGnnw5eWEFa60IcqrFC6VKqFhsM4qCGZhC9rwq5ACTR_TqtfmfwZOrU-bIBGJFcpjUpdp_XGMDzdlzvxgfMXHbLYrycG2JhwQ7tCJr2GRV0a3eHoeOx8fgG33BAu_sxRK4PGMY8EDpRAfRA8AWckUgH7So79PYbKrNjOIDk_t301vYGhCwvCU-MqvOdaoO9DHxyUMug3CLs0ncnCILgHeyJcDKVuWfnjOS-iibpJorx62wQhtmUKnB9b58A&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ]
+      },
+      {
+        "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra vs Bowers & Wilkins PX8 : r/SonyHeadphones",
+        "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kdg4n1/sony_wh1000xm5_vs_bose_quietcomfort_ultra_vs/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "a year ago",
+        "items": [
+          {
+            "snippet": "Battery life as new was great and lasted easily ~32 hours (ANC mostly turned on) without dropping under 20%.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kdg4n1/sony_wh1000xm5_vs_bose_quietcomfort_ultra_vs/#:~:text=Battery%20life%20as%20new%20was%20great%20and,mostly%20turned%20on)%20without%20dropping%20under%2020%25."
+          },
+          {
+            "snippet": "XM5 -- Still incredible and blocks out nearly everything.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kdg4n1/sony_wh1000xm5_vs_bose_quietcomfort_ultra_vs/#:~:text=XM5%20%2D%2D%20Still%20incredible%20and%20blocks%20out%20nearly%20everything."
+          },
+          {
+            "snippet": "Incredible battery life which currently lasts ~36 hours (ANC mostly turned off) without dropping under 20%.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kdg4n1/sony_wh1000xm5_vs_bose_quietcomfort_ultra_vs/#:~:text=Incredible%20battery%20life%20which%20currently%20lasts%20~36,mostly%20turned%20off)%20without%20dropping%20under%2020%25."
+          },
+          {
+            "snippet": "Battery life as new was great and lasted easily ~32 hours (ANC mostly turned on) without dropping under 20%.",
+            "link": "https://www.google.com/goto?url=CAESlAIBxCJF11r1WBohZBQD-tNt2YtYyglIH__a9ke7-q2qeDZzsPRBK8hJv-eVz0Lv2KUVCbcc-AbmOouBiDUsXNPDW5_XkckB6Mb6Xhej5ex5DWFAOfcJYKs9EQ1XEHfyxGwI-WUw7Iqcsl9txyakcWMXiTe6uwlY9BsauBE0p3yZuF599242XfsITihOa9pHIennUaDI7UI9uYJPxCkyRnU_Xec0yT2GDbMsVyrzIOX8_ECkapjvECKQGtPyJes2_OqZQIARNWFM7qmDKsVlJW5RIZrDI8GThGbNk4Qb5HGiuBx3noNTmRTh7NkWYVq43RP8tVKkjyonAuJWta_4eUbNYM14a3CApcYdneh5WpEnLVJ2D-c&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "XM5 -- Still incredible and blocks out nearly everything.",
+            "link": "https://www.google.com/goto?url=CAES-AEBxCJF15SuNvTeDxLAgn_jNBLcpLiL6GA-GSFgarzZMDhD8YxX7DDp-eKHWsZuu6vNKbmXPcPtsQI7NtCi3YRntbVEAd4kVegNizjtG_sCw9nBumW7I70HQDZc2Rl3UzHMl5iKJ4AvdFOrFySJbAdkkgOYM3PxYFQGI7Os187X382DUBOdS17VOE-bZ3s6G4Q8ctNl6rNWGHvAt_x0DkqrPPqWBjo73Adw_NIpsJblvb6XjOSV_OThN62fUyLgj7EH3kZBfNC36rcTehE-K7obLCHu-00-wIp69reod9L6-aeF_zY7ZXvP5ewo9J4W_jqRO0j_D3kT1Q&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Incredible battery life which currently lasts ~36 hours (ANC mostly turned off) without dropping under 20%.",
+            "link": "https://www.google.com/goto?url=CAESpQIBxCJF1-3W5ngfWYejixfnu08t8eCWBkxIXPCQq26gw7dRwPv7eMAIrN7Q5gXf6bz15JycNp605a0DavBgAJda0cBp3tnuK9xrGXP1_aPM-6ZgB_3FeJge3EP_g2sE1U1V8YfLyK0nHuf5XmrHyhMwRTFwFc6iT9LdzxzG29-GJElEH5RKFeFg9SA-qLjlS7C1D6PbxTb42LTz6ep9aB55uKx1uNeS-uwBL9Ay0Y6X5uHhxBOep6VpdHH4g2ghpB9WidpJk0kdCG7lo9axyMwKr1HIX0wKlJQKTwETG96KEvk0QRMpY4_levXSJUZAR7QZBf_mRYkcds2QqVp_-jee-ON5n5aC6IdOTyxrIGdCXwbvpoYMoa237om20GbHy2dIdkVq9g&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ]
+      },
+      {
+        "title": "Why does the WH-1000XM5s’ noise-cancellation feel so underwhelming? : r/sony",
+        "link": "https://www.reddit.com/r/sony/comments/vwximu/why_does_the_wh1000xm5s_noisecancellation_feel_so/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "4 years ago",
+        "comments": 9,
+        "items": [
+          {
+            "snippet": "The ANC's performance has been awfully underwhelming in my experience as well on the XM5. This is my first pair of proper noise cancelling headphones, maybe I'm expecting too much from it but I upgraded from the Sony CH-710n thinking that it would be miles ahead in terms of noise cancelling but that's not the case at all, hissing sound is now replaced with a pressure feeling but that's it, noise cancelling is only slightly better but in some environments it's worse and for 2x the price...",
+            "link": "https://www.reddit.com/r/sony/comments/vwximu/comment/ifsqdcs/",
+            "top_answer": true,
+            "votes": 6
+          },
+          {
+            "snippet": "I haven’t had much time with the XM5’s but imo they suck as compared to my XM4’s. They might be new and a little more expensive but there’s a fuck ton of drawbacks and the biggest one for me is portability. I would suggest you get XM4’s.",
+            "link": "https://www.reddit.com/r/sony/comments/vwximu/comment/ifwbhb7/",
+            "votes": 2
+          },
+          {
+            "snippet": "I'm very happy with the sound quality, as they sound amazing (the sound stage is much more open, and the bass is still punchy but a lot less muddy), and they're",
+            "link": "https://www.reddit.com/r/sony/comments/vwximu/why_does_the_wh1000xm5s_noisecancellation_feel_so/#:~:text=I'm%20very%20happy%20with%20the%20sound%20quality%2C,but%20a%20lot%20less%20muddy)%2C%20and%20they're"
+          },
+          {
+            "snippet": "Feels more or less the same as my XM3s and doesn't block out as much sound as I was hoping (still hear my kitchen/bathroom fans, people talking, cars driving, e",
+            "link": "https://www.reddit.com/r/sony/comments/vwximu/why_does_the_wh1000xm5s_noisecancellation_feel_so/#:~:text=Feels%20more%20or%20less%20the%20same%20as,kitchen/bathroom%20fans%2C%20people%20talking%2C%20cars%20driving%2C%20e"
+          },
+          {
+            "snippet": "I can still hear my kitchen fan or my bathroom fan, and noises when I'm on the bus, and people talking or cars driving by, etc., when I'm using these headphones",
+            "link": "https://www.reddit.com/r/sony/comments/vwximu/why_does_the_wh1000xm5s_noisecancellation_feel_so/#:~:text=I%20can%20still%20hear%20my%20kitchen%20fan,by%2C%20etc.%2C%20when%20I'm%20using%20these%20headphones"
+          },
+          {
+            "snippet": "The ANC's performance has been awfully underwhelming in my experience as well on the XM5. This is my first pair of proper noise cancelling headphones, maybe I'm expecting too much from it but I upgraded from the Sony CH-710n thinking that it would be miles ahead in terms of noise cancelling but that's not the case at all, hissing sound is now replaced with a pressure feeling but that's it, noise cancelling is only slightly better but in some environments it's worse and for 2x the price...",
+            "link": "https://www.google.com/goto?url=CAESeQHEIkXXpNAvmwA1mmGrreuyOm2gpa6cQZey0CuClssueEuX_Yfh1Po9AznZVuYN-zE-c6Eh-mzrSwSIC3yj4PTbNmAoARrlAdX8i4SRxKlVETMjS0j9xvUAM-oXdyxpMhu8y45FB0TfxWfTuqVzCi3lb1lM01OterI&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "I haven’t had much time with the XM5’s but imo they suck as compared to my XM4’s. They might be new and a little more expensive but there’s a fuck ton of drawbacks and the biggest one for me is portability. I would suggest you get XM4’s.",
+            "link": "https://www.google.com/goto?url=CAESeQHEIkXXD-NXVkvXuRa6O1g5zndlksNvLNdyfXe_edZaVhY_5rMc20Ksu3aQJ9v00DevUfWG_M1TpC6t_f0cr2OA97AYVKxV0f6pElvwo4Hom5aDUQCFgxohxse3IhDPpq07m4ymHFXQa-fLSBUx1uS4a8o1Cc2wMoM&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "I'm very happy with the sound quality, as they sound amazing (the sound stage is much more open, and the bass is still punchy but a lot less muddy), and they're",
+            "link": "https://www.google.com/goto?url=CAESigIBxCJF14U9rycD5EMBQjajNp6Gf-Q3xBrRM1xHJzPMaHW6fNXWcrDDCXihGy5v9T4bobALwXpqfCrw2ag-BGspP7eKoZb5Z3Rfi3MzQCvFmYeb177llN0_U2cTimmzAMTw8Dc3ESHMBwA7Z6Px-MEeeAa8z2oBmtl0eOD2FIMvBsX4fU1zxECr7Q__j_9p3Dqk7MZWrQUEoTIP_XliTLcyfJSYKgV-Qkyv7VBQgYkN7e37iH9SHUk9GrEYDgGZA_0dyS351xltPYQVWcZuJuKd2OX23u9aPZ-jiORv26kHJlFFoLPdG7SKlRNfrH_2Ux3aMaIi3Iqe50SqaW9cz9r-QJw7R0pJyAXJgw&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Feels more or less the same as my XM3s and doesn't block out as much sound as I was hoping (still hear my kitchen/bathroom fans, people talking, cars driving, e",
+            "link": "https://www.google.com/goto?url=CAESmAIBxCJF1wY3-XoW_bjrRuIXCDUfjoHe35JDGNH2dJIXhG7F6ockR2fzwfkQyn2thrCX7pfniA_uHvYKnyz5GP3vNSj7LPD2fjLZIRoVX3mKNra3R-XBTImZ6ospVydvP7rH71yWBe3BKxWm3ANyDcvFeSUhyGbMREEiG2USq0SCZATChuBAiM-ApFPhE_QX61VmxydICwRNd_FaYiteiQSofNGaeQwn3CQo61-bCOkOsKeL4P18LCaXtT7I956ga8oetdv6y86OzifPS1ltqMbNz8MP6EN1Xbpc3F3jCiQ6aeUU8sbmObBlIuPWQck2yJDNJ_samcJWGuykj5LYS1HUsYaK8NziZYcppe2aoLg1CFcSBiVvWrrM&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "I can still hear my kitchen fan or my bathroom fan, and noises when I'm on the bus, and people talking or cars driving by, etc., when I'm using these headphones",
+            "link": "https://www.google.com/goto?url=CAESigIBxCJF14QGnXhXv5w9qTy8cXYbLUkL6yArqyIg0skMo6pub5jRJkRp9Z6QZtUYPiC6MZg4reB4fEVHUu--yGr0uupCgeNuvIHABhT75zUhEXDmDb_uMfAKotVMIr38TWOxTbKMPQUe6d_Ho3rwskPX_q8Eh6_1nxqhH6Xdf_P5ol6oP5i-bxJ1MJBrfBxKC-LvZk1_osgZ36VTQWp2YzgthJ5QHYD3fce16z7gz_T8crVctX2Z2WxpL2Y3tc68mtJB9zPXstxIOrM9SZNGlVL4BzOqrRcLPk7hA4rgsdXTma8CgFChgZ7-DXZjuGZU1uYY3dfsIVMciYUk2rSOloaFVXBYS8mQheh46A&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ],
+        "view_all": "https://www.google.com/goto?url=CAESmwEBxCJF1zjH5dxZBng5FtgeUq3Zo4vvXHKdybBtnFn-BMz2kaPECD75wHgUeBrmwxqbgOcsYDjJGLCMYqhreyjCn2wINtBQuLaQRipL2w6FJPvLSOXf5bO0zqrnOadlNJjzaKcDbHDPWqwOKprNuPPGcPy-YQZpIEBvGQs4VxrCgplwD2x1D9nEqxsO0MGyBA-fRhE6l63YTSzL2A&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+      },
+      {
+        "title": "Anyone here daily driving the Sony WH-1000XM5 Wireless Noise Canceling Headphones? : r/SonyHeadphones",
+        "link": "https://www.reddit.com/r/SonyHeadphones/comments/1rzl951/anyone_here_daily_driving_the_sony_wh1000xm5/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "8 months ago",
+        "comments": 8,
+        "items": [
+          {
+            "snippet": "Nonsorry i am daily driving the Sony WH-1000XM6 Wireless Noise Canceling Headphones",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1rzl951/comment/obmpi9j/",
+            "top_answer": true,
+            "votes": 4
+          },
+          {
+            "snippet": "2 years plus user here and I've been satisfied with the XM5. I didn't get mine solely for music. What has really worked well for me is the call quality and transparency mode. Allows me to take and make calls on the move and the transparency keeps me aware of my surroundings. Multipoint works well too and few issues switching between devices. Only downside has been the inability to fold them like the XM4's. My pads are starting to flake so I'll buy replacements on Amazon. I used the EQ to give it a slightly v-shaped sound. I'd say it has been value for money and I'll keep them as long as I can.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1rzl951/comment/obn10b1/",
+            "votes": 2
+          },
+          {
+            "snippet": "Comfort is probably the biggest win for me -- the softer padding and lighter clamp make it easy to wear for a few hours without noticing.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1rzl951/anyone_here_daily_driving_the_sony_wh1000xm5/#:~:text=Comfort%20is%20probably%20the%20biggest%20win%20for,wear%20for%20a%20few%20hours%20without%20noticing."
+          },
+          {
+            "snippet": "Battery life has also been pretty stress-free, I only need to charge every few days with regular use.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1rzl951/anyone_here_daily_driving_the_sony_wh1000xm5/#:~:text=Battery%20life%20has%20also%20been%20pretty%20stress%2Dfree%2C,charge%20every%20few%20days%20with%20regular%20use."
+          },
+          {
+            "snippet": "Only downside has been the inability to fold them like the XM4's.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1rzl951/anyone_here_daily_driving_the_sony_wh1000xm5/#:~:text=Only%20downside%20has%20been%20the%20inability%20to%20fold%20them%20like%20the%20XM4's."
+          },
+          {
+            "snippet": "Nonsorry i am daily driving the Sony WH-1000XM6 Wireless Noise Canceling Headphones",
+            "link": "https://www.google.com/goto?url=CAEShAEBxCJF18PRnTlVM22o-p6mLJw6L1pn93J0O_PtMVJhgjomLyv6RW7RI_etkPf1RBsmzvzG1DwTjn3P_530JS3FY0zOwbs9d4U3K0WqHEHg82DAIexGqAsLqIxWLygRwwVeabgyUwMFAzTJduGMuSo6pZxEi8LRWoQYI7uf7FSf8vHShiA&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "2 years plus user here and I've been satisfied with the XM5. I didn't get mine solely for music. What has really worked well for me is the call quality and transparency mode. Allows me to take and make calls on the move and the transparency keeps me aware of my surroundings. Multipoint works well too and few issues switching between devices. Only downside has been the inability to fold them like the XM4's. My pads are starting to flake so I'll buy replacements on Amazon. I used the EQ to give it a slightly v-shaped sound. I'd say it has been value for money and I'll keep them as long as I can.",
+            "link": "https://www.google.com/goto?url=CAEShAEBxCJF1zbY08zzMIvjFELu56k5kAm9LKpyHjaW5R5AuFC-TwKhCqYZ0L2M-3ViHNaqV7DXcIoPrwkRYlsXiYAA-YCR6Qtbn6zmRzZRWb3cn32y-OPbd4xqgZUrk-oSxJ2DwCYoh0eoDuumKSg3kB-7wCQ-0L8wP0BfNHaMFa8MzRdV1T4&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Comfort is probably the biggest win for me -- the softer padding and lighter clamp make it easy to wear for a few hours without noticing.",
+            "link": "https://www.google.com/goto?url=CAESkQIBxCJF11pG6Ol8t-RJWc-QFartToBGXpqhKZrVmRizWEnTayCL1Gze3dRysBdKb3uWAzPWni-jCmQbgB4dgoOjjV76TREoBHRibEeNfwG3s9bwTh5g5Ib6Fy5ejlpH0DLHUt1gqvXf_eZrBzkOV8o14LbsGdAKJz5B_ua3oEUSWrAkLby_EW8RBpwkU9HYFwScsHTYZdgz5EUP8l69zikufjGM1sUuWqZKSdvlbpHarctSCxqKGzxR8pgmXSH--nm_YadpMCDH6IIq7DC7Wg9dOFrF5uhAa3JmBK3_0vTjz27ARPwlxpKgObSABlbgUzzPfqbYrtZlHrEELFl4O-M3AdInRGDn658T189_s567s9I&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Battery life has also been pretty stress-free, I only need to charge every few days with regular use.",
+            "link": "https://www.google.com/goto?url=CAESnQIBxCJF11wAq0zLzt5oag_c6EP1F43vG1Ga0vYPqNalabKiR_a5uqNnV-b14y2Rcfb62aSHTZOin7_W44nXvFMtmUV-h47qkDYV5YfCUK6YT3mQvtKCzt4nIA4yw1Yduc5_2y27TGEXUlBpmRQU8IasxeJbyRTqbkG3EMth7xVJ6gU7_BPV29djCPmvXiPB0U0-jaMs5ISTmWGODsleXcUzbTuglBwG8wwYkl7qb2DxHmGtGkMoISCfLozRis67Z1UiXBGJpWg4VxlUgAjbDcvZ8rVIxY9HnNfXRDpsGNwbZJNrtOpyHKgXu8SdDKSMKhXI1FRI0uWenxL3DHXReUb5qwJD9zBwhtLuqg7XG1KEWspiXm7HaZ08M2wP-3c&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Only downside has been the inability to fold them like the XM4's.",
+            "link": "https://www.google.com/goto?url=CAESggIBxCJF19HXiunrsSKr_QbihbuRsoqqpmboLCVRZ73rNYhdez05PJS2WNFXziUMNf8BwURF9XI6GQg7Bj0_7a63zeMySwa95fkNgatvDbLs_ByEDnNauwe2DZ8p9hwVfP7LT_JIxC6kn58o1AVizfbeQmOnlhGV1RZ5xV-rHYuxGPnO2vNZC_zik1cO7rTReZC5Vz3Mgqnh2cJd9uUwwz-Su5hcZAqUbJNZ7v6ymp6awl2yzSe8E_4VBEHYZjyq9Sr9MBLOeNkzV7_qw3C3kcei2Z9zmBpITwZrq0ZbqEAlyd2-lzc0C4rbhimczIUxiPTQdvzDfsZDj4k8bmkPJfN9yq4&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ],
+        "view_all": "https://www.google.com/goto?url=CAESoQEBxCJF1_fKA8Dm2V4gGhs1uJqpBxBz9uwHVCbVxpkrnF0TPVGqwpcFueCOKXMgv6_hoFlPuFHm3_V8THlyECntcWSQwTn2ORgQmqHc4dofsRHXSS9gw6dd7KI6LezAhoY9ykvY7OdzvSuLyggE-BCsDRBWsazmjV9-UckcKko3WrWUnRr_USG5TCbAGC0Eoj-9bUCn7okPJ3oxExFg8bvlbg&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+      },
+      {
+        "title": "Wh-1000XM5 Review After 2 Years: The Good, the Bad, and Why I Still Love Them : r/SonyHeadphones",
+        "link": "https://www.reddit.com/r/SonyHeadphones/comments/1hcq85p/wh1000xm5_review_after_2_years_the_good_the_bad/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "2 years ago",
+        "items": [
+          {
+            "snippet": "They block out noise better than anything else I've tried, and they don't give me that weird pressure or nausea feeling like some other headphones do.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1hcq85p/wh1000xm5_review_after_2_years_the_good_the_bad/#:~:text=They%20block%20out%20noise%20better%20than%20anything,nausea%20feeling%20like%20some%20other%20headphones%20do."
+          },
+          {
+            "snippet": "The noise cancellation and sound quality (after EQ tweaks) are what make them stand out for me.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1hcq85p/wh1000xm5_review_after_2_years_the_good_the_bad/#:~:text=The%20noise%20cancellation%20and%20sound%20quality%20(after,what%20make%20them%20stand%20out%20for%20me."
+          },
+          {
+            "snippet": "Look, these headphones aren't perfect--they have their quirks like peeling material, occasional discomfort, and overheating in summer--but they're still amazing",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1hcq85p/wh1000xm5_review_after_2_years_the_good_the_bad/#:~:text=Look%2C%20these%20headphones%20aren't%20perfect%2D%2Dthey%20have%20their,and%20overheating%20in%20summer%2D%2Dbut%20they're%20still%20amazing"
+          },
+          {
+            "snippet": "They block out noise better than anything else I've tried, and they don't give me that weird pressure or nausea feeling like some other headphones do.",
+            "link": "https://www.google.com/goto?url=CAESnQIBxCJF1wHXVqtoUUCet6m10iuRLHKpEKeVpJDXLaNHDHFZg5oBbBeUX8uqU-LQGWfZ-oNhZIRV-yCRQgfTDap_1kd_3QqLAr-Z-2IkS1bYL4NLVzYhi9z4ERwyVINJyIgF0V4fp1e27Vwvj6wdCPyuEfZEJazOvefqYMeP4aSRRaP1z0n9YWZF9PcDfI7V4VhOoH0OYi7eXNnc87pBJ3VWS7QdQh6AaBOTSh3aluAayzSmZQRZ3nnU6r7Z323vOxPEVHAovbqempdt4CF-YlfWEezrJOu5d_WbH8WEdJahQKNi3vEC6FQXZPxKSU_snNWe4PyB6ZS4dWU4zO_lck7_kgtkHrLZ3GkuHYnbeNW8Rwt59RbFUWZyK2chuwo&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "The noise cancellation and sound quality (after EQ tweaks) are what make them stand out for me.",
+            "link": "https://www.google.com/goto?url=CAESlgIBxCJF13G2eAfUkrwipQO2ZH7RjKI2I-1oSYmCyp91vfMZa8_p0uEfd4mgFzAe7l5DOoUMCS8rLFdR1VBUdJMLKTCq9a7mGgMvLC_6yDA3yoALK8J3PRURyGJE7qpN1l43EFb3YC2n0PaLJNo0kYVUwV2xnAeZUvT2Qe2vTUvbbVIK_Tj51tZqmdCVtyc94Wh156e0j1Qcvy1JX2UlHMNFK8lL6nOzvYYswG8a3mug4kQNQRNQW_nTPuGgQKSaJU5z_b5JhIEg7a4vFpO_JJMbdqOn-lTrThvSKvJS-iB9zzCD1UCWH0e3K10zGzh9vf6YxqhHwUeaRSv6RgDxZinM88mdPb9oCC-wt-CmhRNl58fzwkiJmQ&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Look, these headphones aren't perfect--they have their quirks like peeling material, occasional discomfort, and overheating in summer--but they're still amazing",
+            "link": "https://www.google.com/goto?url=CAESuwIBxCJF19hJbB9hePymR2CxTTTOg9kmDjDcJ8MiMiJBvYM60zfHxzM_kzR3KdbpIgajdWZ0903t_8jHPVz9KHpedRjkeLNtax0iswAH7Yh0dtAPQe-PTE_3_bprOhS8JBp3Ii1KD6FwEWEYqAK-mjsbJG8aiQr6c8KgmNsU9CUBNGg-od4vGLr1ENkBRMsGMVmqBtttiUaijLpALLWRu-juO0S-noOzC_iOOAEtzYS3d5rvQj-YWSLs21CG6GCiWDQMuwaXt3-3SpQSELYZkmR1gETK6Y_g9kKcxojQYU2bFBsvrzzyHKem-LRDOkrbPzun1v7X_xlhv-s5hKG00piz2Q2ZGCCTJCm6C64EzjFy_sX274zNKRYW0mV2lC53w1E8Oi6uJ0zxzlmvvs4S8sWfCUZhTwcPH_2GIUM&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ]
+      },
+      {
+        "title": "Worth upgrading from Sony WH-1000XM5 to WH-1000XM6 ? : r/SonyHeadphones",
+        "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kvo21m/worth_upgrading_from_sony_wh1000xm5_to_wh1000xm6/",
+        "source": "Reddit",
+        "icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=SHOPPING&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "date": "a year ago",
+        "items": [
+          {
+            "snippet": "Also the noise canceling is absolutely amazing as well as the ambient sound mode is the clearest ambient noise I've ever heard on a headset.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kvo21m/worth_upgrading_from_sony_wh1000xm5_to_wh1000xm6/#:~:text=Also%20the%20noise%20canceling%20is%20absolutely%20amazing,noise%20I've%20ever%20heard%20on%20a%20headset."
+          },
+          {
+            "snippet": "Also the sound is much cleaner and the 10 band EQ allows for more precise sound staging so everyone can get the sound they want out of these headphones.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kvo21m/worth_upgrading_from_sony_wh1000xm5_to_wh1000xm6/#:~:text=Also%20the%20sound%20is%20much%20cleaner%20and,sound%20they%20want%20out%20of%20these%20headphones."
+          },
+          {
+            "snippet": "Pass through and noise cancelling is noticeably better.",
+            "link": "https://www.reddit.com/r/SonyHeadphones/comments/1kvo21m/worth_upgrading_from_sony_wh1000xm5_to_wh1000xm6/#:~:text=Pass%20through%20and%20noise%20cancelling%20is%20noticeably%20better."
+          },
+          {
+            "snippet": "Also the noise canceling is absolutely amazing as well as the ambient sound mode is the clearest ambient noise I've ever heard on a headset.",
+            "link": "https://www.google.com/goto?url=CAESmQIBxCJF10_hpGeM0bpP0470wOchVgoGnadAPvEDt6Gys-Rz0wD7VNPtwTIvhVDZG2qOnMwOWL51c_od1OzfKh-8OWpPgdxzjZhwsA8Zs-TONBzA8kVZfl0Lrj2ZRH6aABE8TQEmvro_eMQplDZbZv168EDjbXb9Tj3Krr0cKKyqgp74DLFck4RH97EKoSJazNrYZQkMdPaoR3NykKR1gst5BPE7Q0qzdckZnPbQXlPenuFG5WVfcEhq5-8y-FyVKme9kyL0XglMndtfmDT8xC5lpvy8t-iQRSYXeP4G3Y-rqZxqo79y0769ySN2EsPlwKBFwAHEvBYSGddPTbRmr_pk8i0HezA58dGMfzBVR3SHYwBEqqadRl1RIw&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Also the sound is much cleaner and the 10 band EQ allows for more precise sound staging so everyone can get the sound they want out of these headphones.",
+            "link": "https://www.google.com/goto?url=CAESkgIBxCJF1ypYAUwH3MshKj-BDLmPtZx7s_1u6F2T3wjQ0g4OvTqKieY79jEEBe0TQX8yPAFI3k0yOxQ9YbHb63wQMlv1etkRiOCMg4l4Jw7_qeGhjiR2XOslZpWRP8qZ6sWmGtsOpVRkfhGQVp1ChPqKNpwuDKPBnFmvEr5hj2hegfaRN79JiNt3kVXqUkfJONMZh8w5O7ncxkLuD9PQNzljCFRO3xbM2oLiipV8kH8sNMAZqkuK8e0x-sq7Cm-psAWDi6W1xk6dqlpsFz2Pu1Ax22chY60ovHfU6I7OTH7O1nHyzFOhnmJ6QpgxcK0kuT2zcwQ1WkHY68n5-0UMXflx78vaPhJn94nbOIy-p8OMNvJJ&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          },
+          {
+            "snippet": "Pass through and noise cancelling is noticeably better.",
+            "link": "https://www.google.com/goto?url=CAES9AEBxCJF17RPVyNu8kN_ttYxsrwOuNLU_DZaWztQc7PH7k0_4dvJToh4fV-wVcLk0_yfq1wCIk1b4enT7tH4yr5mFGG-U8TYE06iOvvhis3jUOqOKBW_5QyKae5vfgryMBPAUN42jnh26DFCjsGRMHLRjO6P2BxcrThxpFJO4AMnVTQibtS3cPd93-0ydyigPIC7Gkm_IvsgGZkjiztTinm0O17Yo3Kki5tw4OkmdQsFa3MEu86EBP1zaWIZ7HttmVdyrR93yZ93vgEctiUlGkRrdZ0JpRfxfB-74_85G0DRnVUa0bDnmXCNUa4NNJQukY-14wUX&gsessionid=zLFjR5ZDXCtITKXEprm_wfMx2zBjLkDpYmxMf_D5gqTX709QoHnJVw"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "Colour",
+        "items": [
+          {
+            "name": "Any Colour",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=5yBxm3icdVNJrqNWAFSUbQ7xL-DWAx5Tf3nBPHwzDwY2CHhgMKMxxv4oV8glfictdZZJLtN9mvxEyS6pXalUUqlU9dOXIluybjw16A-MpkkSp2mKJTEKhwyLM_DLNI_oViwN-p0mAI3RgGBIhqQxClAY_stpKv4yYjROURQkWIYEGANogsF-bfrsVIrj3zqgWIqFJMOSOA4gDhiS_DSj61doC-l_mX-0XUtM_0f8NK3LW316O3VvzfBWd2_l8LkYx7Ypv33_g2cJ3l7gtOenNPXK4jaXO8937T3HmzVHnZtU3a0uZnhHIV8p0qxDaUqPtk6Zd-CKi_64Kd5WpWNUTjZ5yZxLV94PLTYv865MEkG6agazuuxdpLPMHvOjvg4bzYGxopXAf37yJM4V1NTjDMnTfGkvnBzt_qLxz0-cJOy5LGMlfaS98-JsdcY3XkWZAhtmMS2J6z1sDT0xwnUwsQs-hQMkrdndiIcw3p-fFMtSDlLK8YEnpVIkGbavWeZeE_dYRUMWUBCHFSJphv7oG3uMZmkMstQ7E_bzR83es9QHCD6w2If3RncfvX0Po_DVHWub3IY7oy7FS9-hrX1-EsN9C-9VAOV4OzgDtNaaCZzXdvFmRVMHvZ7PEjFMENPl8sT9hecn8z2GcLkKAid5hCPx7ZIzPn2NrzC6jtZZMHccxSIGDrdW8q1XmR3pubP9dQbJBriWLRtNB0PcrEVvAeAWTHNOF8hI7Dpr68UmjVPMHTsymg1Ww7u12xrCIxa0q433SmSpu-zmfPPWXXu7SptboMUx80tU59TLZTwvpod4Uu9gaqWT5D3a5qZemwZ0xLJ7hMSQhlK6Q4cbvF4wI8Rngl-UVLVo-aIa98GxCjyiJjG6HLBQP55oPMa7Ihe2OvdDZNevTSGWR0E08DuztKoMANCLhGKcZucy83se1Z78SjmtB6y_IiVuhLiSoR8ZZXPijTbg3SWzVDhegFFf7XgJiZ4iLIWzQA_PMH0w1zhvZYLa-Uk-2HidIHAsRLkYWIxUKuKAP1JtwvuXAzRyJdCO3GK_csTteMPu7W91maGuGUqrqsr53ytCBqcwFtKAfV8JAAxkPvUN-kIwDIaxFMV-HrNprYpv3-HSTeOFi8Y7gSvFHeric9chkb-5YFIC-UQgpR6zPuEPoXlOWllA-FSjDsm-igxPmSxTumLBZlYZgQIPoCoXsIMP2C3vl7Mlm3h57g5IROcsLCDakiSLjEfRLkEewEfY17hL6E5EJMdclFujd5djpN9DEW0ZpoHyzOsx1mVmFMaoZV-NkLfMTq4Non51OlmJ8E72NtR5oK6SsJvjMBkMiexzhXkkg0wWhEtINZqNUO5iD1s8CfUuju5Ilp1MCaUYZ93AHRsnqC1DCgg34mAI9AAdydDFuyPyk9iX5cZV3SQnZD7aUO04Pz-uc_UVcKpN3yr6pdzYRKMhwrTSnJyOw1U6VYMcZ7iP_zyUgQQNqT8BCGXISQ",
+            "serpapi_google_product_link": "https://serpapi.com/search.json?engine=google_product&page_token=5yBxm3icdVNJrqNWAFSUbQ7xL-DWAx5Tf3nBPHwzDwY2CHhgMKMxxv4oV8glfictdZZJLtN9mvxEyS6pXalUUqlU9dOXIluybjw16A-MpkkSp2mKJTEKhwyLM_DLNI_oViwN-p0mAI3RgGBIhqQxClAY_stpKv4yYjROURQkWIYEGANogsF-bfrsVIrj3zqgWIqFJMOSOA4gDhiS_DSj61doC-l_mX-0XUtM_0f8NK3LW316O3VvzfBWd2_l8LkYx7Ypv33_g2cJ3l7gtOenNPXK4jaXO8937T3HmzVHnZtU3a0uZnhHIV8p0qxDaUqPtk6Zd-CKi_64Kd5WpWNUTjZ5yZxLV94PLTYv865MEkG6agazuuxdpLPMHvOjvg4bzYGxopXAf37yJM4V1NTjDMnTfGkvnBzt_qLxz0-cJOy5LGMlfaS98-JsdcY3XkWZAhtmMS2J6z1sDT0xwnUwsQs-hQMkrdndiIcw3p-fFMtSDlLK8YEnpVIkGbavWeZeE_dYRUMWUBCHFSJphv7oG3uMZmkMstQ7E_bzR83es9QHCD6w2If3RncfvX0Po_DVHWub3IY7oy7FS9-hrX1-EsN9C-9VAOV4OzgDtNaaCZzXdvFmRVMHvZ7PEjFMENPl8sT9hecn8z2GcLkKAid5hCPx7ZIzPn2NrzC6jtZZMHccxSIGDrdW8q1XmR3pubP9dQbJBriWLRtNB0PcrEVvAeAWTHNOF8hI7Dpr68UmjVPMHTsymg1Ww7u12xrCIxa0q433SmSpu-zmfPPWXXu7SptboMUx80tU59TLZTwvpod4Uu9gaqWT5D3a5qZemwZ0xLJ7hMSQhlK6Q4cbvF4wI8Rngl-UVLVo-aIa98GxCjyiJjG6HLBQP55oPMa7Ihe2OvdDZNevTSGWR0E08DuztKoMANCLhGKcZucy83se1Z78SjmtB6y_IiVuhLiSoR8ZZXPijTbg3SWzVDhegFFf7XgJiZ4iLIWzQA_PMH0w1zhvZYLa-Uk-2HidIHAsRLkYWIxUKuKAP1JtwvuXAzRyJdCO3GK_csTteMPu7W91maGuGUqrqsr53ytCBqcwFtKAfV8JAAxkPvUN-kIwDIaxFMV-HrNprYpv3-HSTeOFi8Y7gSvFHeric9chkb-5YFIC-UQgpR6zPuEPoXlOWllA-FSjDsm-igxPmSxTumLBZlYZgQIPoCoXsIMP2C3vl7Mlm3h57g5IROcsLCDakiSLjEfRLkEewEfY17hL6E5EJMdclFujd5djpN9DEW0ZpoHyzOsx1mVmFMaoZV-NkLfMTq4Non51OlmJ8E72NtR5oK6SsJvjMBkMiexzhXkkg0wWhEtINZqNUO5iD1s8CfUuju5Ilp1MCaUYZ93AHRsnqC1DCgg34mAI9AAdydDFuyPyk9iX5cZV3SQnZD7aUO04Pz-uc_UVcKpN3yr6pdzYRKMhwrTSnJyOw1U6VYMcZ7iP_zyUgQQNqT8BCGXISQ"
+          },
+          {
+            "name": "Black",
+            "selected": true,
+            "available": true,
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=5yBxm3icdVNJrqNWAFSUbQ7xL-DWAx5Tf3nBPHwzDwY2CHhgMKMxxv4oV8glfictdZZJLtN9mvxEyS6pXalUUqlU9dOXIluybjw16A-MpkkSp2mKJTEKhwyLM_DLNI_oViwN-p0mAI3RgGBIhqQxClAY_stpKv4yYjROURQkWIYEGANogsF-bfrsVIrj3zqgWIqFJMOSOA4gDhiS_DSj61doC-l_mX-0XUtM_0f8NK3LW316O3VvzfBWd2_l8LkYx7Ypv33_g2cJ3l7gtOenNPXK4jaXO8937T3HmzVHnZtU3a0uZnhHIV8p0qxDaUqPtk6Zd-CKi_64Kd5WpWNUTjZ5yZxLV94PLTYv865MEkG6agazuuxdpLPMHvOjvg4bzYGxopXAf37yJM4V1NTjDMnTfGkvnBzt_qLxz0-cJOy5LGMlfaS98-JsdcY3XkWZAhtmMS2J6z1sDT0xwnUwsQs-hQMkrdndiIcw3p-fFMtSDlLK8YEnpVIkGbavWeZeE_dYRUMWUBCHFSJphv7oG3uMZmkMstQ7E_bzR83es9QHCD6w2If3RncfvX0Po_DVHWub3IY7oy7FS9-hrX1-EsN9C-9VAOV4OzgDtNaaCZzXdvFmRVMHvZ7PEjFMENPl8sT9hecn8z2GcLkKAid5hCPx7ZIzPn2NrzC6jtZZMHccxSIGDrdW8q1XmR3pubP9dQbJBriWLRtNB0PcrEVvAeAWTHNOF8hI7Dpr68UmjVPMHTsymg1Ww7u12xrCIxa0q433SmSpu-zmfPPWXXu7SptboMUx80tU59TLZTwvpod4Uu9gaqWT5D3a5qZemwZ0xLJ7hMSQhlK6Q4cbvF4wI8Rngl-UVLVo-aIa98GxCjyiJjG6HLBQP55oPMa7Ihe2OvdDZNevTSGWR0E08DuztKoMANCLhGKcZucy83se1Z78SjmtB6y_IiVuhLiSoR8ZZXPijTbg3SWzVDhegFFf7XgJiZ4iLIWzQA_PMH0w1zhvZYLa-Uk-2HidIHAsRLkYWIxUKuKAP1JtwvuXAzRyJdCO3GK_csTteMPu7W91maGuGUqrqsr53ytCBqcwFtKAfV8JAAxkPvUN-kIwDIaxFMV-HrNprYpv3-HSTeOFi8Y7gSvFHeric9chkb-5YFIC-UQgpR6zPuEPoXlOWllA-FSjDsm-igxPmSxTumLBZlYZgQIPoCoXsIMP2C3vl7Mlm3h57g5IROcsLCDakiSLjEfRLkEewEfY17hL6E5EJMdclFujd5djpN9DEW0ZpoHyzOsx1mVmFMaoZV-NkLfMTq4Non51OlmJ8E72NtR5oK6SsJvjMBkMiexzhXkkg0wWhEtINZqNUO5iD1s8CfUuju5Ilp1MCaUYZ93AHRsnqC1DCgg34mAI9AAdydDFuyPyk9iX5cZV3SQnZD7aUO04Pz-uc_UVcKpN3yr6pdzYRKMhwrTSnJyOw1U6VYMcZ7iP_zyUgQQNqT8BCGXISQ",
+            "serpapi_google_product_link": "https://serpapi.com/search.json?engine=google_product&page_token=5yBxm3icdVNJrqNWAFSUbQ7xL-DWAx5Tf3nBPHwzDwY2CHhgMKMxxv4oV8glfictdZZJLtN9mvxEyS6pXalUUqlU9dOXIluybjw16A-MpkkSp2mKJTEKhwyLM_DLNI_oViwN-p0mAI3RgGBIhqQxClAY_stpKv4yYjROURQkWIYEGANogsF-bfrsVIrj3zqgWIqFJMOSOA4gDhiS_DSj61doC-l_mX-0XUtM_0f8NK3LW316O3VvzfBWd2_l8LkYx7Ypv33_g2cJ3l7gtOenNPXK4jaXO8937T3HmzVHnZtU3a0uZnhHIV8p0qxDaUqPtk6Zd-CKi_64Kd5WpWNUTjZ5yZxLV94PLTYv865MEkG6agazuuxdpLPMHvOjvg4bzYGxopXAf37yJM4V1NTjDMnTfGkvnBzt_qLxz0-cJOy5LGMlfaS98-JsdcY3XkWZAhtmMS2J6z1sDT0xwnUwsQs-hQMkrdndiIcw3p-fFMtSDlLK8YEnpVIkGbavWeZeE_dYRUMWUBCHFSJphv7oG3uMZmkMstQ7E_bzR83es9QHCD6w2If3RncfvX0Po_DVHWub3IY7oy7FS9-hrX1-EsN9C-9VAOV4OzgDtNaaCZzXdvFmRVMHvZ7PEjFMENPl8sT9hecn8z2GcLkKAid5hCPx7ZIzPn2NrzC6jtZZMHccxSIGDrdW8q1XmR3pubP9dQbJBriWLRtNB0PcrEVvAeAWTHNOF8hI7Dpr68UmjVPMHTsymg1Ww7u12xrCIxa0q433SmSpu-zmfPPWXXu7SptboMUx80tU59TLZTwvpod4Uu9gaqWT5D3a5qZemwZ0xLJ7hMSQhlK6Q4cbvF4wI8Rngl-UVLVo-aIa98GxCjyiJjG6HLBQP55oPMa7Ihe2OvdDZNevTSGWR0E08DuztKoMANCLhGKcZucy83se1Z78SjmtB6y_IiVuhLiSoR8ZZXPijTbg3SWzVDhegFFf7XgJiZ4iLIWzQA_PMH0w1zhvZYLa-Uk-2HidIHAsRLkYWIxUKuKAP1JtwvuXAzRyJdCO3GK_csTteMPu7W91maGuGUqrqsr53ytCBqcwFtKAfV8JAAxkPvUN-kIwDIaxFMV-HrNprYpv3-HSTeOFi8Y7gSvFHeric9chkb-5YFIC-UQgpR6zPuEPoXlOWllA-FSjDsm-igxPmSxTumLBZlYZgQIPoCoXsIMP2C3vl7Mlm3h57g5IROcsLCDakiSLjEfRLkEewEfY17hL6E5EJMdclFujd5djpN9DEW0ZpoHyzOsx1mVmFMaoZV-NkLfMTq4Non51OlmJ8E72NtR5oK6SsJvjMBkMiexzhXkkg0wWhEtINZqNUO5iD1s8CfUuju5Ilp1MCaUYZ93AHRsnqC1DCgg34mAI9AAdydDFuyPyk9iX5cZV3SQnZD7aUO04Pz-uc_UVcKpN3yr6pdzYRKMhwrTSnJyOw1U6VYMcZ7iP_zyUgQQNqT8BCGXISQ"
+          },
+          {
+            "name": "Blue",
+            "available": true,
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=UiKCXnicdVRLrqNWFFSUaRbxNuDWvXD5vScPAAPGz_w_BiYIuGAwX2OMbZQ1ZBGvk5Y6wyTKXrpXk9dRMktqdlQqqVSqOj99zpIpafpjhf-ADENRBMPQHAVpArEcwaLPw9jjazZV-HeGBAxkAMlSLMVAGtCQ-OU4ZN-EkCFomkYkx1IAsoAhWfhr1SbHfNP_zQOaozlEsRxFEAARgKWojyO-fEGmGP-X-EfTNjbx_5Afh3l6K49vx-at6t7K5i3vPmV9X1f51-9_cAzRWYu8-vIUx06eXcd85bi2ueYFveTpUxVvV7MNNecgpjNN6aUvDfHB3NH6DdibaXe_Ks5SxH2QDyZ1Tqxzk9_2NRyncZVHkShdVI2dbe62YZLE7NPDbu4Whgd9wSie-_LkSLwtbmOH1yRHdaW1eLTU26sqvDzxkrjmk4STdj3jnCZrKROhcgpaFzk_CRlpM9_8WttFmj93OjwTg98hyhjthbyL_e3lSTEMZS_FvOA5UiwFkma6qqGv1c0aFgziAI0IVGCKYZlnV1tDhmMg4uj3S1yPz6q55ugPCHzg4If3RFfPzrpFgf-w-9Kklu7GbqfstW3wUr88bfx1jW6Fh-Rw2VsdMuaS9axHPTmjom67XTmeJLIbENzJ-ZH_hpcn_d2GeL6IIi85pCUJ9ZSyLnMJLyi49MZJ1Fc8zWEWdddaco2HzPXM2JjuPIJoAXzN5ZW6A11YzVlrAGBnbHWKJ8RK3Dyq89mktGPIHxoqGDVOJZq5WSrSISe8KrX3SGSpOa_GdHHmVX29SIud4cnS03NQpvTruT9NuoMFateg2IgHybnX1XV7qSrQkNPq7pNd7EvxCu-v6HKGmk-MpDAp8dZg5PNWu3WWkREBPWyC8x76u8ORIUKiyVJxKVPXx2b5qLJNfhA3GnFjp3orAwB2WUSzVrWy2fHdz9Yc3EI5znvYXrASVmJYyMgNtLw6ClrtCfaUGFvUn4FWXsxw8smWJg2FN0CLTii-s5cwrWWSXrlR2plEGWFwyDZy1nGQUgpyT9xjdSDa1z3SUsVTD_xkPnjyerjCW_1bmSe4qbrcKIp8_HeKiCVoyCEGcO8tAYBF7Me2wp9JloWQo2nuU58Mc5F9_Y6QrqognlXB8mwpbHATnpoGb4SrDQbFk48kVso-aSNh7-unqJZFTAwlbrDsbrHmKIOhSxfoLXqRkNhzAC5SEe5dwC1pO50MWSfyU7PHG3xK_AzhJYqSQLtn9eSlHrr7bUnY5M4KyOiQbuRaa-3pEOxu_gYvCVRBfhJ2IWwSPfBDXHMPzRcMvZFLjSwfViMrAdHIzoIbB5RF5Ddj6EedJlFtqrD3qJOpjLRJqcSj5stN6MDJkXBrE_iGZdlKFF8KCc727L6yvNLQJI-0Ax75YOfhA-XbRHPAbhS6slzZWztKSVkIFlxa1s_3y1h8AfzWZK4F85ovXKQyCEM11wer4YktE2-9lGD5538WyiKSQfT7Ryv-lI6oElp9ThUOZlUvhe0dRtZfxTLSWA",
+            "serpapi_google_product_link": "https://serpapi.com/search.json?engine=google_product&page_token=UiKCXnicdVRLrqNWFFSUaRbxNuDWvXD5vScPAAPGz_w_BiYIuGAwX2OMbZQ1ZBGvk5Y6wyTKXrpXk9dRMktqdlQqqVSqOj99zpIpafpjhf-ADENRBMPQHAVpArEcwaLPw9jjazZV-HeGBAxkAMlSLMVAGtCQ-OU4ZN-EkCFomkYkx1IAsoAhWfhr1SbHfNP_zQOaozlEsRxFEAARgKWojyO-fEGmGP-X-EfTNjbx_5Afh3l6K49vx-at6t7K5i3vPmV9X1f51-9_cAzRWYu8-vIUx06eXcd85bi2ueYFveTpUxVvV7MNNecgpjNN6aUvDfHB3NH6DdibaXe_Ks5SxH2QDyZ1Tqxzk9_2NRyncZVHkShdVI2dbe62YZLE7NPDbu4Whgd9wSie-_LkSLwtbmOH1yRHdaW1eLTU26sqvDzxkrjmk4STdj3jnCZrKROhcgpaFzk_CRlpM9_8WttFmj93OjwTg98hyhjthbyL_e3lSTEMZS_FvOA5UiwFkma6qqGv1c0aFgziAI0IVGCKYZlnV1tDhmMg4uj3S1yPz6q55ugPCHzg4If3RFfPzrpFgf-w-9Kklu7GbqfstW3wUr88bfx1jW6Fh-Rw2VsdMuaS9axHPTmjom67XTmeJLIbENzJ-ZH_hpcn_d2GeL6IIi85pCUJ9ZSyLnMJLyi49MZJ1Fc8zWEWdddaco2HzPXM2JjuPIJoAXzN5ZW6A11YzVlrAGBnbHWKJ8RK3Dyq89mktGPIHxoqGDVOJZq5WSrSISe8KrX3SGSpOa_GdHHmVX29SIud4cnS03NQpvTruT9NuoMFateg2IgHybnX1XV7qSrQkNPq7pNd7EvxCu-v6HKGmk-MpDAp8dZg5PNWu3WWkREBPWyC8x76u8ORIUKiyVJxKVPXx2b5qLJNfhA3GnFjp3orAwB2WUSzVrWy2fHdz9Yc3EI5znvYXrASVmJYyMgNtLw6ClrtCfaUGFvUn4FWXsxw8smWJg2FN0CLTii-s5cwrWWSXrlR2plEGWFwyDZy1nGQUgpyT9xjdSDa1z3SUsVTD_xkPnjyerjCW_1bmSe4qbrcKIp8_HeKiCVoyCEGcO8tAYBF7Me2wp9JloWQo2nuU58Mc5F9_Y6QrqognlXB8mwpbHATnpoGb4SrDQbFk48kVso-aSNh7-unqJZFTAwlbrDsbrHmKIOhSxfoLXqRkNhzAC5SEe5dwC1pO50MWSfyU7PHG3xK_AzhJYqSQLtn9eSlHrr7bUnY5M4KyOiQbuRaa-3pEOxu_gYvCVRBfhJ2IWwSPfBDXHMPzRcMvZFLjSwfViMrAdHIzoIbB5RF5Ddj6EedJlFtqrD3qJOpjLRJqcSj5stN6MDJkXBrE_iGZdlKFF8KCc727L6yvNLQJI-0Ax75YOfhA-XbRHPAbhS6slzZWztKSVkIFlxa1s_3y1h8AfzWZK4F85ovXKQyCEM11wer4YktE2-9lGD5538WyiKSQfT7Ryv-lI6oElp9ThUOZlUvhe0dRtZfxTLSWA"
+          },
+          {
+            "name": "Midnight Blue",
+            "available": true,
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=q2PWLnicdVTLjqNWFFSUbT6ilb1H98LlNS0vAPNym_fDwAYBFwzmaYyxG-Ub8hE9yUiTZZKfmXxNOlGyS2p3VCqpVKo6P37J0zlth1ONf4cMQ1EEw9AcBWkCsRzBoi_jNOBbPtf4N4YEDGQAyVIsxUAa0JD4-TTmfwkhQ9A0jUiOpQBkAUOy8Je6S0_FbvibBzRHc4hiOYogACIAS1GfJnz9iiwx-S_xD5Zj7pL_IT-Ny_xWnd5O7Vvdv1XtW9F_zoehqYs_vv3ONUV3K_La81OSuEV-m4qN6znWlheMiqfPdaJuFgfq7lHMFpoyqkAak6O1p407cHbz_nFT3LVMhrAYLeqS2pe2uB8aOM3TpohjUbpqOrs43H3HpKk1ZMf90q8MD4aSUXzv-cmVeEdUE5fXJVfzpK14srX7iyY8P_GSuOXTlJP2A-OeZ3utUqF2S9oQuSCNGGm33ING38d6sPQGvBBj0CPKnJyVfIjD_flJMU3lICW84LtSIoWSbnmaaWy13RaWDOIAjQhUYophmY-evoUMx0DE0e-XuJ0-ataWoz8g8IGDH94T3Xx0tx0Kg1dnqCxq7e-sOucvXYvX5vlpF2wbdC99JEfrwe6RuVSsb782szspmtrvq-kskf2I4F4uTvxfeH4y3m2Il6so8pJL2pLQzBnrMdfoisLrYJ5FY8PTHGZRf2skz3yVuYGZWstbJhCvgG-4otb2oI_qJe9MAJycrc_JjFiJWyZtuViUfor4Y0uFk85pRLu0a0265Iw3lf4eiSy1l82Ure6yaW5XaXVyPNtGdgmrjH65DOfZcLFA7VuUmMkouY-mvqnXugYtOW8eAdkngZRs8OGGrheoB8RECrOSqCYjX1T93ttmToT0uAsvBxjsjyeGiIg2z8S1yrwAW9Vrne-Ko7jTiTs7N6oMANjnMc3a9cZhp3c_qjV6pXJaDrC7YiWqxaiUkRfqRX0S9MYXnDk1VTRcgF5drWgOyI4mTYU3QYfOKHmw1yhrZJLeeHHWW0QVY3DMd3Lec5BSSvJAPBJtJLqXA9IzxdeO_Gy98uTteIP35teqSHFb94VZlsX07xQRS9CQQwzg3lsCAIvYT12Nv5AsCyFH09znIR2XMv_jG0K6aYJ40QTbd6SoxW10blu8E24OGBVfPpFYqYa0i4VDYJzjRhYxMVa4xbKnYt1VRtOQrtBfjTIlse8CXGYiPHiAW7NuPpuyQRTn9oB3-JwGOcJrHKeh_sib2c989Ai6inDIvR2S8THbyY3eOfMx3N-DHV5TqIHiLOwj2KZGGES44V71QDCNVq50snq1W1kJiVZ2V9y6oCrjoJ2iIO51ieoyhX3EvUzlpENKFZ70QG4jF86uhDuHwHcsy3aqBFJEcI7vDLXtV6Yu-aQT8igAex8fqcAh2iP24siT5dpRnTgjZSFccWXbPz2uU_kV8KrF3ErmpVi5WGMQhlphjHbLEyqTqH5GsPzHfxbKIpJB9PtHK79-L1V5LXTGkikczOvByI5tk3Vtn6r2KeoeMLb_BJ3213A",
+            "serpapi_google_product_link": "https://serpapi.com/search.json?engine=google_product&page_token=q2PWLnicdVTLjqNWFFSUbT6ilb1H98LlNS0vAPNym_fDwAYBFwzmaYyxG-Ub8hE9yUiTZZKfmXxNOlGyS2p3VCqpVKo6P37J0zlth1ONf4cMQ1EEw9AcBWkCsRzBoi_jNOBbPtf4N4YEDGQAyVIsxUAa0JD4-TTmfwkhQ9A0jUiOpQBkAUOy8Je6S0_FbvibBzRHc4hiOYogACIAS1GfJnz9iiwx-S_xD5Zj7pL_IT-Ny_xWnd5O7Vvdv1XtW9F_zoehqYs_vv3ONUV3K_La81OSuEV-m4qN6znWlheMiqfPdaJuFgfq7lHMFpoyqkAak6O1p407cHbz_nFT3LVMhrAYLeqS2pe2uB8aOM3TpohjUbpqOrs43H3HpKk1ZMf90q8MD4aSUXzv-cmVeEdUE5fXJVfzpK14srX7iyY8P_GSuOXTlJP2A-OeZ3utUqF2S9oQuSCNGGm33ING38d6sPQGvBBj0CPKnJyVfIjD_flJMU3lICW84LtSIoWSbnmaaWy13RaWDOIAjQhUYophmY-evoUMx0DE0e-XuJ0-ataWoz8g8IGDH94T3Xx0tx0Kg1dnqCxq7e-sOucvXYvX5vlpF2wbdC99JEfrwe6RuVSsb782szspmtrvq-kskf2I4F4uTvxfeH4y3m2Il6so8pJL2pLQzBnrMdfoisLrYJ5FY8PTHGZRf2skz3yVuYGZWstbJhCvgG-4otb2oI_qJe9MAJycrc_JjFiJWyZtuViUfor4Y0uFk85pRLu0a0265Iw3lf4eiSy1l82Ure6yaW5XaXVyPNtGdgmrjH65DOfZcLFA7VuUmMkouY-mvqnXugYtOW8eAdkngZRs8OGGrheoB8RECrOSqCYjX1T93ttmToT0uAsvBxjsjyeGiIg2z8S1yrwAW9Vrne-Ko7jTiTs7N6oMANjnMc3a9cZhp3c_qjV6pXJaDrC7YiWqxaiUkRfqRX0S9MYXnDk1VTRcgF5drWgOyI4mTYU3QYfOKHmw1yhrZJLeeHHWW0QVY3DMd3Lec5BSSvJAPBJtJLqXA9IzxdeO_Gy98uTteIP35teqSHFb94VZlsX07xQRS9CQQwzg3lsCAIvYT12Nv5AsCyFH09znIR2XMv_jG0K6aYJ40QTbd6SoxW10blu8E24OGBVfPpFYqYa0i4VDYJzjRhYxMVa4xbKnYt1VRtOQrtBfjTIlse8CXGYiPHiAW7NuPpuyQRTn9oB3-JwGOcJrHKeh_sib2c989Ai6inDIvR2S8THbyY3eOfMx3N-DHV5TqIHiLOwj2KZGGES44V71QDCNVq50snq1W1kJiVZ2V9y6oCrjoJ2iIO51ieoyhX3EvUzlpENKFZ70QG4jF86uhDuHwHcsy3aqBFJEcI7vDLXtV6Yu-aQT8igAex8fqcAh2iP24siT5dpRnTgjZSFccWXbPz2uU_kV8KrF3ErmpVi5WGMQhlphjHbLEyqTqH5GsPzHfxbKIpJB9PtHK79-L1V5LXTGkikczOvByI5tk3Vtn6r2KeoeMLb_BJ3213A"
+          },
+          {
+            "name": "Silver",
+            "available": true,
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=wAdO0XicdVRLrqNWFFSUaRbxNuDWvXD5vScPAAPGz_w_BiYIuGAwX2OMbZQ1ZBGvk5Y6wySDbKV7NXkdJbOkZkelkkqlqvPT5yyZkqY_VvgPyDAURTAMzVGQJhDLESz6PIw9vmZThX9nSMBABpAsxVIMpAENiV-OQ_ZNCBmCpmlEciwFIAsYkoW_Vm1yzDf93zygOZpDFMtRBAEQAViK-jjiyxdkivF_iX80bWMT_w_5cZint_L4dmzequ6tbN7y7lPW93WVf_3-B8cQnbXIqy9Pcezk2XXMV45rm2te0EuePlXxdjXbUHMOYjrTlF760hAfzB2t34C9mXb3q-IsRdwH-WBS58Q6N_ltX8NxGld5FInSRdXY2eZuGyZJzD497OZuYXjQF4ziuS9PjsTb4jZ2eE1yVFdai0dLvb2qwssTL4lrPkk4adczzmmyljIRKqegdZHzk5CRNvPNr7VdpPlzp8MzMfgdoozRXsi72N9enhTDUPZSzAueI8VSIGmmqxr6Wt2sYcEgDtCIQAWmGJZ5drU1ZDgGIo5-v8T1-Kyaa47-gMAHDn54T3T17KxbFPgPuy9Naulu7HbKXtsGL_XL08Zf1-hWeEgOl73VIWMuWc961JMzKuq225XjSSK7AcGdnB_5b3h50t9tiOeLKPKSQ1qSUE8p6zKX8IKCS2-cRH3F0xxmUXetJdd4yFzPjI3pziOIFsDXXF6pO9CF1Zy1BgB2xlaneEKsxM2jOp9NSjuG_KGhglHjVKKZm6UiHXLCq1J7j0SWmvNqTBdnXtXXi7TYGZ4sPT0HZUq_nvvTpDtYoHYNio14kJx7XV23l6oCDTmt7j7Zxb4Ur_D-ii5nqPnESAqTEm8NRj5vtVtnGRkR0MMmOO-hvzscGSIkmiwVlzJ1fWyWjyrb5AdxoxE3dqq3MgBgl0U0a1Urmx3f_WzNwS2U47yH7QUrYSWGhYzcQMuro6DVnmBPibFF_Rlo5cUMJ59sadJQeAO06ITiO3sJ01om6ZUbpZ1JlBEGh2wjZx0HKaUg98Q9Vgeifd0jLVU89cBP5oMnr4crvNW_lXmCm6rLjaLIx3-niFiChhxiAPfeEgBYxH5sK_yZZFkIOZrmPvXJMBfZ1-8I6aoK4lkVLM-WwgY34alp8Ea42mBQPPlIYqXskzYS9r5-impZxMRQ4gbL7hZrjjIYunSB3qIXCYk9B-AiFeHeBdySttPJkHUiPzV7vMGnxM8QXqIoCbR7Vk9e6qG735aETe6sgIwO6UautdaeDsHu5m_wkkAV5CdhF8Im0QM_xDX30HzB0Bu51MjyYTWyEhCN7Cy4cUBZRH4zhn7UaRLVpgp7jzqZykiblEo8ar7chA6cHAm3NoFvWJatRPGlkOBsz-4ryysNTfJIO-CRD3YePlC-TTQH7EahK8uVvbWjlJSFYMGlZf18v4zFF8BvTeZaMK_5wkUqgzBUc32wGp7YMvHWSwmWf_5noSwiGUS_f7TiT6nkK6HV51ThYFb1SkY0F9z6j78AbM_TZA",
+            "serpapi_google_product_link": "https://serpapi.com/search.json?engine=google_product&page_token=wAdO0XicdVRLrqNWFFSUaRbxNuDWvXD5vScPAAPGz_w_BiYIuGAwX2OMbZQ1ZBGvk5Y6wySDbKV7NXkdJbOkZkelkkqlqvPT5yyZkqY_VvgPyDAURTAMzVGQJhDLESz6PIw9vmZThX9nSMBABpAsxVIMpAENiV-OQ_ZNCBmCpmlEciwFIAsYkoW_Vm1yzDf93zygOZpDFMtRBAEQAViK-jjiyxdkivF_iX80bWMT_w_5cZint_L4dmzequ6tbN7y7lPW93WVf_3-B8cQnbXIqy9Pcezk2XXMV45rm2te0EuePlXxdjXbUHMOYjrTlF760hAfzB2t34C9mXb3q-IsRdwH-WBS58Q6N_ltX8NxGld5FInSRdXY2eZuGyZJzD497OZuYXjQF4ziuS9PjsTb4jZ2eE1yVFdai0dLvb2qwssTL4lrPkk4adczzmmyljIRKqegdZHzk5CRNvPNr7VdpPlzp8MzMfgdoozRXsi72N9enhTDUPZSzAueI8VSIGmmqxr6Wt2sYcEgDtCIQAWmGJZ5drU1ZDgGIo5-v8T1-Kyaa47-gMAHDn54T3T17KxbFPgPuy9Naulu7HbKXtsGL_XL08Zf1-hWeEgOl73VIWMuWc961JMzKuq225XjSSK7AcGdnB_5b3h50t9tiOeLKPKSQ1qSUE8p6zKX8IKCS2-cRH3F0xxmUXetJdd4yFzPjI3pziOIFsDXXF6pO9CF1Zy1BgB2xlaneEKsxM2jOp9NSjuG_KGhglHjVKKZm6UiHXLCq1J7j0SWmvNqTBdnXtXXi7TYGZ4sPT0HZUq_nvvTpDtYoHYNio14kJx7XV23l6oCDTmt7j7Zxb4Ur_D-ii5nqPnESAqTEm8NRj5vtVtnGRkR0MMmOO-hvzscGSIkmiwVlzJ1fWyWjyrb5AdxoxE3dqq3MgBgl0U0a1Urmx3f_WzNwS2U47yH7QUrYSWGhYzcQMuro6DVnmBPibFF_Rlo5cUMJ59sadJQeAO06ITiO3sJ01om6ZUbpZ1JlBEGh2wjZx0HKaUg98Q9Vgeifd0jLVU89cBP5oMnr4crvNW_lXmCm6rLjaLIx3-niFiChhxiAPfeEgBYxH5sK_yZZFkIOZrmPvXJMBfZ1-8I6aoK4lkVLM-WwgY34alp8Ea42mBQPPlIYqXskzYS9r5-impZxMRQ4gbL7hZrjjIYunSB3qIXCYk9B-AiFeHeBdySttPJkHUiPzV7vMGnxM8QXqIoCbR7Vk9e6qG735aETe6sgIwO6UautdaeDsHu5m_wkkAV5CdhF8Im0QM_xDX30HzB0Bu51MjyYTWyEhCN7Cy4cUBZRH4zhn7UaRLVpgp7jzqZykiblEo8ar7chA6cHAm3NoFvWJatRPGlkOBsz-4ryysNTfJIO-CRD3YePlC-TTQH7EahK8uVvbWjlJSFYMGlZf18v4zFF8BvTeZaMK_5wkUqgzBUc32wGp7YMvHWSwmWf_5noSwiGUS_f7TiT6nkK6HV51ThYFb1SkY0F9z6j78AbM_TZA"
+          },
+          {
+            "name": "Silver, White",
+            "available": true,
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=GS4ZYnicdVTLjqNWFFSUbT6ilb1HF7i8uuUFYMC4zfthYIOACwZzeRhjbKN8Qz6iJxlpskzyMzNfk54o2SW1OyqVVCpVnZ8_5-mU4v5Yoz8JlqVpkmUZniYYEnI8ycHPw9ijaz7V6A-WAizBAoqjOZolGMAQ5K_HIf8mJFiSYRhI8RwNCA6wFEf8Vrfpsdj0f_OA4Rke0hxPkySAJOBo-uOILl-gJSX_Jf7JcsxN8j_kx2Ge3qrj2xG_1d1bhd-K7lPe901dfP3-B9eU3LUkaC9PSeIW-XUsVq7nWGtBNCqBOdXJdjU7hO4epGxmaKMK5CE5WDvGuAFnM-3uV9VdyqQPi8Giz6l9xsVt3xDjNK6KOJbki6Zzs8PfNmyaWn122M3dwgqgL1nV916eXFlwpG3iCrrsap68lo62dnvVxJcnQZbWQpry8q5n3dNkL1Uq1m7JGBIfpBErb-Zb0Oi7WA_mziDO5BB0kDZHZ6HuUn97eVJNU93LiSD6rpzIoaxbnmYaa22zJkoW8oCBJCwRzXLss6evCZZnCcgz75e0Hp81a80zHyD4wBMf3hNdPbvrFobBw-kri166G7ed8tcWo6V5edoE6wbeSh8q0bK3O2jOFefbj2ZyR1XbdrtqPMlUN0BipxRH4Rtenox3G9L5IkmC7FK2LDZTxnnsJbrA8NKbJ8lYCQyPONhdG9kzHwrfsyO2vHkE8QKEhi9qbQe6qJ7z1gTAybn6lEyQk_l51OazRevHSDhgOhx1XiPxjJeacqkJrSr9PRJFxufVmC3uvGquF3lxcjTZRnYOq4x5PfenyXCRSO8wTMxkkN17U1-3l7oGmJpW94DqkkBOVmh_hZczoQfkSImTmmxNVjlv9VtnmzkZMsMmPO-JYHc4smRE4jyTlirzAmRVjzrfFAdpo5M3bmq2CgBgl8cMZ9crhxvf_WytwSvV47wn2gtSo1qKSgV6oV7UR1FvfNGZUnML-zPQq4sVTQHVMpSpCiZo4Qkmd-4SZY1CMSsvzjqLrGIEDvlGyTueoNWS2pP3RBvI9nUP9Uz1tYMwWQ-Buh6uxK35vSpShOuuMMuyGP-dIuRIhuAhC_j3lgDAQe5jW6PPFMcRBM8w_Kc-HeYy__odKV81UTprou07coQRjk4Yo414dcCg-sqRQmrVp20s7gPjFDeKhMihQhgp3hbprjqYhnwh_MUoUwr5LkBlJhF7D_BL1k4nUzHI4oT3aINOaZBDtMRxGur3vJn8zIf3oK1Ih9rZIRUfso3S6K0zHcLdLdigJSU0UJzEXUTg1AiDCDX8Qw9E08BKpVPVw8aKGpJYcReEXVCVcYDHKIg7XabbTOXucafQOeVQcoVGPVBw5BKTK6PWIdENKYqdqoEckbzjO31t-5Wpyz7lhAIMwM5HBzpwSHxAXhx5ilI7WyfOKEUMF1TZ9i_3y1h-AcLWYq8l-1osfKyxEBFaYQw2Fsgtm2z9jOSE538WykGKhcz7Ryu__ChXeS22xpypPJHXvZGT-ILa4LGXRCpVMYjtvwCX9NbD",
+            "serpapi_google_product_link": "https://serpapi.com/search.json?engine=google_product&page_token=GS4ZYnicdVTLjqNWFFSUbT6ilb1HF7i8uuUFYMC4zfthYIOACwZzeRhjbKN8Qz6iJxlpskzyMzNfk54o2SW1OyqVVCpVnZ8_5-mU4v5Yoz8JlqVpkmUZniYYEnI8ycHPw9ijaz7V6A-WAizBAoqjOZolGMAQ5K_HIf8mJFiSYRhI8RwNCA6wFEf8Vrfpsdj0f_OA4Rke0hxPkySAJOBo-uOILl-gJSX_Jf7JcsxN8j_kx2Ge3qrj2xG_1d1bhd-K7lPe901dfP3-B9eU3LUkaC9PSeIW-XUsVq7nWGtBNCqBOdXJdjU7hO4epGxmaKMK5CE5WDvGuAFnM-3uV9VdyqQPi8Giz6l9xsVt3xDjNK6KOJbki6Zzs8PfNmyaWn122M3dwgqgL1nV916eXFlwpG3iCrrsap68lo62dnvVxJcnQZbWQpry8q5n3dNkL1Uq1m7JGBIfpBErb-Zb0Oi7WA_mziDO5BB0kDZHZ6HuUn97eVJNU93LiSD6rpzIoaxbnmYaa22zJkoW8oCBJCwRzXLss6evCZZnCcgz75e0Hp81a80zHyD4wBMf3hNdPbvrFobBw-kri166G7ed8tcWo6V5edoE6wbeSh8q0bK3O2jOFefbj2ZyR1XbdrtqPMlUN0BipxRH4Rtenox3G9L5IkmC7FK2LDZTxnnsJbrA8NKbJ8lYCQyPONhdG9kzHwrfsyO2vHkE8QKEhi9qbQe6qJ7z1gTAybn6lEyQk_l51OazRevHSDhgOhx1XiPxjJeacqkJrSr9PRJFxufVmC3uvGquF3lxcjTZRnYOq4x5PfenyXCRSO8wTMxkkN17U1-3l7oGmJpW94DqkkBOVmh_hZczoQfkSImTmmxNVjlv9VtnmzkZMsMmPO-JYHc4smRE4jyTlirzAmRVjzrfFAdpo5M3bmq2CgBgl8cMZ9crhxvf_WytwSvV47wn2gtSo1qKSgV6oV7UR1FvfNGZUnML-zPQq4sVTQHVMpSpCiZo4Qkmd-4SZY1CMSsvzjqLrGIEDvlGyTueoNWS2pP3RBvI9nUP9Uz1tYMwWQ-Buh6uxK35vSpShOuuMMuyGP-dIuRIhuAhC_j3lgDAQe5jW6PPFMcRBM8w_Kc-HeYy__odKV81UTprou07coQRjk4Yo414dcCg-sqRQmrVp20s7gPjFDeKhMihQhgp3hbprjqYhnwh_MUoUwr5LkBlJhF7D_BL1k4nUzHI4oT3aINOaZBDtMRxGur3vJn8zIf3oK1Ih9rZIRUfso3S6K0zHcLdLdigJSU0UJzEXUTg1AiDCDX8Qw9E08BKpVPVw8aKGpJYcReEXVCVcYDHKIg7XabbTOXucafQOeVQcoVGPVBw5BKTK6PWIdENKYqdqoEckbzjO31t-5Wpyz7lhAIMwM5HBzpwSHxAXhx5ilI7WyfOKEUMF1TZ9i_3y1h-AcLWYq8l-1osfKyxEBFaYQw2Fsgtm2z9jOSE538WykGKhcz7Ryu__ChXeS22xpypPJHXvZGT-ILa4LGXRCpVMYjtvwCX9NbD"
+          },
+          {
+            "name": "Smoky Pink",
+            "available": true,
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=JVx4J3icdVRLrqNWFFSUaRbxNuDWvXD5vScPAAPGz_w_BiYIuGAwX2OMbZQ1ZBGvk5Y6wyTj7KN7NXkdJbOkZkelkkqlqvPT5yyZkqY_VvgPyDAURTAMzVGQJhDLESz6PIw9vmZThX9nSMBABpAsxVIMpAENiV-OQ_ZNCBmCpmlEciwFIAsYkoW_Vm1yzDf93zygOZpDFMtRBAEQAViK-jjiyxdkivF_iX80bWMT_w_5cZint_L4dmzequ6tbN7y7lPW93WVf_3-B8cQnbXIqy9Pcezk2XXMV45rm2te0EuePlXxdjXbUHMOYjrTlF760hAfzB2t34C9mXb3q-IsRdwH-WBS58Q6N_ltX8NxGld5FInSRdXY2eZuGyZJzD497OZuYXjQF4ziuS9PjsTb4jZ2eE1yVFdai0dLvb2qwssTL4lrPkk4adczzmmyljIRKqegdZHzk5CRNvPNr7VdpPlzp8MzMfgdoozRXsi72N9enhTDUPZSzAueI8VSIGmmqxr6Wt2sYcEgDtCIQAWmGJZ5drU1ZDgGIo5-v8T1-Kyaa47-gMAHDn54T3T17KxbFPgPuy9Naulu7HbKXtsGL_XL08Zf1-hWeEgOl73VIWMuWc961JMzKuq225XjSSK7AcGdnB_5b3h50t9tiOeLKPKSQ1qSUE8p6zKX8IKCS2-cRH3F0xxmUXetJdd4yFzPjI3pziOIFsDXXF6pO9CF1Zy1BgB2xlaneEKsxM2jOp9NSjuG_KGhglHjVKKZm6UiHXLCq1J7j0SWmvNqTBdnXtXXi7TYGZ4sPT0HZUq_nvvTpDtYoHYNio14kJx7XV23l6oCDTmt7j7Zxb4Ur_D-ii5nqPnESAqTEm8NRj5vtVtnGRkR0MMmOO-hvzscGSIkmiwVlzJ1fWyWjyrb5AdxoxE3dqq3MgBgl0U0a1Urmx3f_WzNwS2U47yH7QUrYSWGhYzcQMuro6DVnmBPibFF_Rlo5cUMJ59sadJQeAO06ITiO3sJ01om6ZUbpZ1JlBEGh2wjZx0HKaUg98Q9Vgeifd0jLVU89cBP5oMnr4crvNW_lXmCm6rLjaLIx3-niFiChhxiAPfeEgBYxH5sK_yZZFkIOZrmPvXJMBfZ1-8I6aoK4lkVLM-WwgY34alp8Ea42mBQPPlIYqXskzYS9r5-impZxMRQ4gbL7hZrjjIYunSB3qIXCYk9B-AiFeHeBdySttPJkHUiPzV7vMGnxM8QXqIoCbR7Vk9e6qG735aETe6sgIwO6UautdaeDsHu5m_wkkAV5CdhF8Im0QM_xDX30HzB0Bu51MjyYTWyEhCN7Cy4cUBZRH4zhn7UaRLVpgp7jzqZykiblEo8ar7chA6cHAm3NoFvWJatRPGlkOBsz-4ryysNTfJIO-CRD3YePlC-TTQH7EahK8uVvbWjlJSFYMGlZf18v4zFF8BvTeZaMK_5wkUqgzBUc32wGp7YMvHWSwmWf_5noSwiGUS_f7TiT6m0KqHV51ThYFb1rxkB54Ssj5nSXJPbX2eE1W8",
+            "serpapi_google_product_link": "https://serpapi.com/search.json?engine=google_product&page_token=JVx4J3icdVRLrqNWFFSUaRbxNuDWvXD5vScPAAPGz_w_BiYIuGAwX2OMbZQ1ZBGvk5Y6wyTj7KN7NXkdJbOkZkelkkqlqvPT5yyZkqY_VvgPyDAURTAMzVGQJhDLESz6PIw9vmZThX9nSMBABpAsxVIMpAENiV-OQ_ZNCBmCpmlEciwFIAsYkoW_Vm1yzDf93zygOZpDFMtRBAEQAViK-jjiyxdkivF_iX80bWMT_w_5cZint_L4dmzequ6tbN7y7lPW93WVf_3-B8cQnbXIqy9Pcezk2XXMV45rm2te0EuePlXxdjXbUHMOYjrTlF760hAfzB2t34C9mXb3q-IsRdwH-WBS58Q6N_ltX8NxGld5FInSRdXY2eZuGyZJzD497OZuYXjQF4ziuS9PjsTb4jZ2eE1yVFdai0dLvb2qwssTL4lrPkk4adczzmmyljIRKqegdZHzk5CRNvPNr7VdpPlzp8MzMfgdoozRXsi72N9enhTDUPZSzAueI8VSIGmmqxr6Wt2sYcEgDtCIQAWmGJZ5drU1ZDgGIo5-v8T1-Kyaa47-gMAHDn54T3T17KxbFPgPuy9Naulu7HbKXtsGL_XL08Zf1-hWeEgOl73VIWMuWc961JMzKuq225XjSSK7AcGdnB_5b3h50t9tiOeLKPKSQ1qSUE8p6zKX8IKCS2-cRH3F0xxmUXetJdd4yFzPjI3pziOIFsDXXF6pO9CF1Zy1BgB2xlaneEKsxM2jOp9NSjuG_KGhglHjVKKZm6UiHXLCq1J7j0SWmvNqTBdnXtXXi7TYGZ4sPT0HZUq_nvvTpDtYoHYNio14kJx7XV23l6oCDTmt7j7Zxb4Ur_D-ii5nqPnESAqTEm8NRj5vtVtnGRkR0MMmOO-hvzscGSIkmiwVlzJ1fWyWjyrb5AdxoxE3dqq3MgBgl0U0a1Urmx3f_WzNwS2U47yH7QUrYSWGhYzcQMuro6DVnmBPibFF_Rlo5cUMJ59sadJQeAO06ITiO3sJ01om6ZUbpZ1JlBEGh2wjZx0HKaUg98Q9Vgeifd0jLVU89cBP5oMnr4crvNW_lXmCm6rLjaLIx3-niFiChhxiAPfeEgBYxH5sK_yZZFkIOZrmPvXJMBfZ1-8I6aoK4lkVLM-WwgY34alp8Ea42mBQPPlIYqXskzYS9r5-impZxMRQ4gbL7hZrjjIYunSB3qIXCYk9B-AiFeHeBdySttPJkHUiPzV7vMGnxM8QXqIoCbR7Vk9e6qG735aETe6sgIwO6UautdaeDsHu5m_wkkAV5CdhF8Im0QM_xDX30HzB0Bu51MjyYTWyEhCN7Cy4cUBZRH4zhn7UaRLVpgp7jzqZykiblEo8ar7chA6cHAm3NoFvWJatRPGlkOBsz-4ryysNTfJIO-CRD3YePlC-TTQH7EahK8uVvbWjlJSFYMGlZf18v4zFF8BvTeZaMK_5wkUqgzBUc32wGp7YMvHWSwmWf_5noSwiGUS_f7TiT6m0KqHV51ThYFb1rxkB54Ssj5nSXJPbX2eE1W8"
+          }
+        ]
+      }
+    ],
+    "reviews_images_count": "8035+",
+    "variant_thumbnails": [
+      {
+        "color": "Black",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSUcQ0YjtCeu5qrOd6NLGU8annkY3IuHkP15oqdQS1DPaBNoX0CHR6c91wMt5O9ZPbkrIkXTrOmAjZONMylAsg8PqChbbQvLrZFiRSD3UPyKXaB0-Pv_gA"
+      },
+      {
+        "color": "Blue",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRA9E1gZgYosUexDEvntLQLv1lnQR8Di0eZfUSV4q1l-ZwqY2M9rcc_Wlvi-lrKfouef4QZ158-AfQgWWy1l-Uwbv7ejzshBIDc1W2ITOnwuZb9f3V59Dw"
+      },
+      {
+        "color": "Midnight Blue",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTCbC-EpzMHoYcEYMPvKHIGyYteguukkGGxoNmAFTWssMIe0ukYPJ2IaJYpuk5Pymi6kxpFOat1l_-6_NiCrvaDnfFxo_Z6cfOi2NBphkvC6cU2eVDpHFI"
+      },
+      {
+        "color": "Silver",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQxytgLRh31Lu31jOPzY_cE7v07UtA_eazKOQJznU-ZCwWCqsRWbPbVLi875PilEiYI109PRcehM1tq8ucXktkwC250HBxxXZirlq6pwnt8VGGK82_2Jw"
+      },
+      {
+        "color": "Silver, White",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSYUtsDBCicjUnkNPOaBrusnF1cIxJhbm9U2QK1kF9L2eRvsPA5IVjtNeJuKH9RlNK3o4wL9MAwlSKHBDXE3T0m3gMAD6rbEqno0C7W7w"
+      },
+      {
+        "color": "Smoky Pink",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT5an-H1m7OIJDlnxAOnf6Bij_ZUpHE8eA-Bs0HqpHjRWR3Df62oIjwAHScUZcbnHn5Bu6H-z5TwPobnPTbDb8hMqFAiYsCFPHPIP6Br8ijkm4PVz6-x2Q"
+      }
+    ],
+    "product_attributes": [
+      {
+        "name": "brand",
+        "value": "Sony"
+      },
+      {
+        "name": "form",
+        "value": "Over-ear"
+      },
+      {
+        "name": "type",
+        "value": "Headphones"
+      },
+      {
+        "name": "colour",
+        "value": "Black"
+      },
+      {
+        "name": "assistant support",
+        "value": "Google Assistant"
+      },
+      {
+        "name": "assistant support",
+        "value": "Amazon Alexa"
+      },
+      {
+        "name": "assistant support",
+        "value": "Siri"
+      },
+      {
+        "name": "Colour",
+        "value": "Black"
+      }
+    ],
+    "price_insights": {
+      "price_history": true,
+      "currency": "INR",
+      "price_tracking_available": true,
+      "stores": [
+        {
+          "name": "JioMart Electronic",
+          "prices": [
+            {
+              "date": "Jun 9, 2026",
+              "price": 31990
+            },
+            {
+              "date": "Jul 5, 2026",
+              "price": 22990
+            },
+            {
+              "date": "Jul 14, 2026",
+              "price": 31990
+            },
+            {
+              "date": "Jul 21, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Aug 1, 2026",
+              "price": 31990
+            },
+            {
+              "date": "Aug 8, 2026",
+              "price": 26990
+            },
+            {
+              "date": "Aug 10, 2026",
+              "price": 25990
+            },
+            {
+              "date": "Aug 16, 2026",
+              "price": 22990
+            },
+            {
+              "date": "Aug 19, 2026",
+              "price": 31990
+            },
+            {
+              "date": "Sep 18, 2026",
+              "price": 27990
+            },
+            {
+              "date": "Sep 19, 2026",
+              "price": 27989
+            },
+            {
+              "date": "Oct 9, 2026",
+              "price": 16990
+            },
+            {
+              "date": "Oct 12, 2026",
+              "price": 31990
+            },
+            {
+              "date": "Oct 13, 2026",
+              "price": 17490
+            },
+            {
+              "date": "Oct 16, 2026",
+              "price": 22990
+            },
+            {
+              "date": "Oct 20, 2026",
+              "price": 23089
+            },
+            {
+              "date": "Oct 21, 2026",
+              "price": 31990
+            },
+            {
+              "date": "Oct 25, 2026",
+              "price": 22990
+            }
+          ]
+        },
+        {
+          "name": "AJIO.com",
+          "prices": [
+            {
+              "date": "Dec 12, 2025",
+              "price": 25179
+            },
+            {
+              "date": "Feb 28, 2026",
+              "price": 27999
+            },
+            {
+              "date": "Mar 3, 2026",
+              "price": 25662
+            },
+            {
+              "date": "Mar 6, 2026",
+              "price": 25179
+            },
+            {
+              "date": "Mar 28, 2026",
+              "price": 25662
+            },
+            {
+              "date": "Apr 7, 2026",
+              "price": 25980
+            },
+            {
+              "date": "Apr 16, 2026",
+              "price": 25000
+            },
+            {
+              "date": "Apr 26, 2026",
+              "price": 27800
+            },
+            {
+              "date": "Apr 28, 2026",
+              "price": 25175
+            },
+            {
+              "date": "May 7, 2026",
+              "price": 27800
+            },
+            {
+              "date": "May 8, 2026",
+              "price": 25175
+            },
+            {
+              "date": "May 24, 2026",
+              "price": 26998
+            },
+            {
+              "date": "May 25, 2026",
+              "price": 24374
+            },
+            {
+              "date": "Jun 20, 2026",
+              "price": 26998
+            },
+            {
+              "date": "Jun 22, 2026",
+              "price": 24374
+            },
+            {
+              "date": "Jul 29, 2026",
+              "price": 26998
+            },
+            {
+              "date": "Aug 1, 2026",
+              "price": 24374
+            },
+            {
+              "date": "Aug 5, 2026",
+              "price": 26998
+            },
+            {
+              "date": "Aug 6, 2026",
+              "price": 24374
+            },
+            {
+              "date": "Sep 15, 2026",
+              "price": 34990
+            },
+            {
+              "date": "Sep 16, 2026",
+              "price": 26998
+            },
+            {
+              "date": "Sep 17, 2026",
+              "price": 23664
+            },
+            {
+              "date": "Oct 13, 2026",
+              "price": 34990
+            },
+            {
+              "date": "Oct 26, 2026",
+              "price": 22271
+            },
+            {
+              "date": "Oct 29, 2026",
+              "price": 22163
+            }
+          ]
+        },
+        {
+          "name": "Amazon.in",
+          "prices": [
+            {
+              "date": "Jun 16, 2026",
+              "price": 27627
+            },
+            {
+              "date": "Jun 17, 2026",
+              "price": 27636
+            },
+            {
+              "date": "Jun 19, 2026",
+              "price": 27627
+            },
+            {
+              "date": "Jun 22, 2026",
+              "price": 27499
+            },
+            {
+              "date": "Jun 23, 2026",
+              "price": 27229
+            },
+            {
+              "date": "Jun 24, 2026",
+              "price": 27390
+            },
+            {
+              "date": "Jun 25, 2026",
+              "price": 26990
+            },
+            {
+              "date": "Jun 26, 2026",
+              "price": 28027
+            },
+            {
+              "date": "Jun 27, 2026",
+              "price": 26990
+            },
+            {
+              "date": "Jun 28, 2026",
+              "price": 27027
+            },
+            {
+              "date": "Jun 29, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Jun 30, 2026",
+              "price": 27999
+            },
+            {
+              "date": "Jul 1, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Jul 2, 2026",
+              "price": 25254
+            },
+            {
+              "date": "Jul 3, 2026",
+              "price": 23940
+            },
+            {
+              "date": "Jul 5, 2026",
+              "price": 25254
+            },
+            {
+              "date": "Jul 6, 2026",
+              "price": 23990
+            },
+            {
+              "date": "Jul 7, 2026",
+              "price": 24989
+            },
+            {
+              "date": "Jul 10, 2026",
+              "price": 22990
+            },
+            {
+              "date": "Jul 11, 2026",
+              "price": 24989
+            },
+            {
+              "date": "Jul 13, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Jul 14, 2026",
+              "price": 29427
+            },
+            {
+              "date": "Jul 15, 2026",
+              "price": 29386
+            },
+            {
+              "date": "Jul 16, 2026",
+              "price": 29490
+            },
+            {
+              "date": "Jul 17, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Aug 6, 2026",
+              "price": 25990
+            },
+            {
+              "date": "Aug 19, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Aug 20, 2026",
+              "price": 29790
+            },
+            {
+              "date": "Aug 22, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Aug 31, 2026",
+              "price": 29526
+            },
+            {
+              "date": "Sep 2, 2026",
+              "price": 29485
+            },
+            {
+              "date": "Sep 3, 2026",
+              "price": 28499
+            },
+            {
+              "date": "Sep 6, 2026",
+              "price": 28485
+            },
+            {
+              "date": "Sep 7, 2026",
+              "price": 28435
+            },
+            {
+              "date": "Sep 8, 2026",
+              "price": 28335
+            },
+            {
+              "date": "Sep 9, 2026",
+              "price": 28268
+            },
+            {
+              "date": "Sep 10, 2026",
+              "price": 27989
+            },
+            {
+              "date": "Sep 13, 2026",
+              "price": 27985
+            },
+            {
+              "date": "Sep 14, 2026",
+              "price": 27929
+            },
+            {
+              "date": "Sep 15, 2026",
+              "price": 27965
+            },
+            {
+              "date": "Sep 16, 2026",
+              "price": 27985
+            },
+            {
+              "date": "Sep 17, 2026",
+              "price": 27785
+            },
+            {
+              "date": "Sep 18, 2026",
+              "price": 26990
+            },
+            {
+              "date": "Sep 19, 2026",
+              "price": 27490
+            },
+            {
+              "date": "Sep 20, 2026",
+              "price": 27326
+            },
+            {
+              "date": "Sep 21, 2026",
+              "price": 27989
+            },
+            {
+              "date": "Sep 22, 2026",
+              "price": 29490
+            },
+            {
+              "date": "Sep 23, 2026",
+              "price": 27989
+            },
+            {
+              "date": "Sep 24, 2026",
+              "price": 29723
+            },
+            {
+              "date": "Sep 25, 2026",
+              "price": 29647
+            },
+            {
+              "date": "Sep 26, 2026",
+              "price": 29747
+            },
+            {
+              "date": "Sep 28, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Sep 30, 2026",
+              "price": 28926
+            },
+            {
+              "date": "Oct 5, 2026",
+              "price": 27990
+            },
+            {
+              "date": "Oct 7, 2026",
+              "price": 19989
+            },
+            {
+              "date": "Oct 10, 2026",
+              "price": 19489
+            },
+            {
+              "date": "Oct 12, 2026",
+              "price": 26999
+            },
+            {
+              "date": "Oct 13, 2026",
+              "price": 19989
+            },
+            {
+              "date": "Oct 21, 2026",
+              "price": 27998
+            },
+            {
+              "date": "Oct 22, 2026",
+              "price": 19989
+            },
+            {
+              "date": "Nov 15, 2026",
+              "price": 24990
+            },
+            {
+              "date": "Nov 16, 2026",
+              "price": 27998
+            },
+            {
+              "date": "Nov 18, 2026",
+              "price": 28990
+            },
+            {
+              "date": "Nov 19, 2026",
+              "price": 25890
+            },
+            {
+              "date": "Nov 20, 2026",
+              "price": 24989
+            },
+            {
+              "date": "Dec 3, 2026",
+              "price": 24499
+            },
+            {
+              "date": "Dec 4, 2026",
+              "price": 23999
+            },
+            {
+              "date": "Dec 5, 2026",
+              "price": 23242
+            },
+            {
+              "date": "Dec 7, 2026",
+              "price": 29990
+            },
+            {
+              "date": "Dec 8, 2026",
+              "price": 22999
+            },
+            {
+              "date": "Dec 9, 2026",
+              "price": 28990
+            },
+            {
+              "date": "Dec 11, 2026",
+              "price": 24999
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

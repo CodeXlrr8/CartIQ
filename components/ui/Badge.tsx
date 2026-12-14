@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { CheckCircle2, Clock, ShieldAlert } from "lucide-react";
+import { CheckCircle2, Clock, Info, ShieldAlert, TriangleAlert } from "lucide-react";
 import { cn } from "@/lib/cn";
 import type { CountdownStatus } from "@/lib/dates";
 
@@ -30,18 +30,18 @@ export function Badge({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium leading-5 whitespace-nowrap tabular",
+        "inline-flex min-h-6 max-w-full items-center gap-1.5 rounded-full border px-2.5 text-xs font-semibold leading-4 tabular",
         TONE_STYLES[tone],
         className
       )}
     >
       {pulsingDot && (
         <span className="relative flex h-2 w-2" aria-hidden="true">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cq-amber opacity-75" />
+          <span className="animate-[ping_300ms_ease-out_2] absolute inline-flex h-full w-full rounded-full bg-cq-amber opacity-75" />
           <span className="relative inline-flex rounded-full h-2 w-2 bg-cq-amber" />
         </span>
       )}
-      {icon && <span className="shrink-0 inline-flex">{icon}</span>}
+      {!pulsingDot && <span className="shrink-0 inline-flex" aria-hidden>{icon ?? (tone==="green" ? <CheckCircle2 size={12}/> : tone==="red" ? <TriangleAlert size={12}/> : <Info size={12}/>)}</span>}
       <span>{children}</span>
     </span>
   );
@@ -82,7 +82,7 @@ export function VerdictBadge({
       tone={current.tone}
       icon={current.icon}
       className={cn(
-        size === "md" && "px-3 py-1 text-xs font-semibold",
+        size === "md" && "px-3",
         className
       )}
     >
@@ -100,7 +100,7 @@ export function CountdownBadge({
 }) {
   if (status.tier === "none") {
     return (
-      <Badge tone="neutral" className={className}>
+      <Badge tone="neutral" className={cn("font-medium", className)}>
         {status.label}
       </Badge>
     );
@@ -113,16 +113,25 @@ export function CountdownBadge({
     overdue: "red",
   };
 
+  // Every tier stays one legible row: bold label, tier colour, and an icon
+  // (or the pulsing dot for urgent) that reads at a glance.
   return (
     <Badge
       tone={toneMap[status.tier]}
       pulsingDot={status.tier === "urgent"}
       icon={
-        status.tier !== "urgent" ? (
+        status.tier === "overdue" ? (
+          <TriangleAlert className="h-3 w-3" aria-hidden="true" />
+        ) : status.tier !== "urgent" ? (
           <Clock className="h-3 w-3" aria-hidden="true" />
         ) : undefined
       }
-      className={className}
+      className={cn(
+        "font-semibold",
+        status.tier === "neutral" && "text-cq-text/85",
+        status.tier === "overdue" && "border-cq-red/60",
+        className
+      )}
     >
       {status.label}
     </Badge>

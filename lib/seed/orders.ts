@@ -398,13 +398,12 @@ export function generateSeedOrders(anchorDate: Date = new Date()): Order[] {
       source: "seed",
     },
 
-    // 16. Last month order with MID-LIFE warranty (~60% remaining, Mint)
-    // Using a 6-month warranty started 72 days ago (~108d left of 183d = ~59% Mint!)
+    // 16. Electronics purchase in the previous 30-day window with an active warranty.
     {
       id: "ord-midlife-warranty",
       store: "Reliance Digital",
       orderNo: "RD-4410928371",
-      orderDate: d(72),
+      orderDate: d(59),
       items: [
         {
           name: "Logitech MX Master 3S Wireless Mouse",
@@ -416,12 +415,12 @@ export function generateSeedOrders(anchorDate: Date = new Date()): Order[] {
       total: 8995,
       category: "Electronics",
       returnWindowDays: 7,
-      returnDeadline: d(65),
+      returnDeadline: d(52),
       warranty: {
         months: 6,
         serial: "LOGI-MX3S-77129A",
-        startsOn: d(72),
-        expiresOn: addMonthsToISO(d(72), 6),
+        startsOn: d(59),
+        expiresOn: addMonthsToISO(d(59), 6),
       },
       source: "seed",
     },

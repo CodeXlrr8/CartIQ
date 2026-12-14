@@ -25,7 +25,245 @@ const noopStorage: StateStorage = {
   removeItem: () => {},
 };
 
+export const STORE_STORAGE_KEY = "cartiq-vault-v1";
+export const STORE_VERSION = 2;
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function isValidOrder(order: unknown): order is Order {
+  if (!isRecord(order)) return false;
+  if (typeof order.id !== "string" || !order.id) return false;
+  if (typeof order.store !== "string" || !order.store) return false;
+  if (typeof order.orderNo !== "string") return false;
+  if (typeof order.orderDate !== "string") return false;
+  if (!Array.isArray(order.items)) return false;
+  for (const item of order.items) {
+    if (!isRecord(item)) return false;
+    if (typeof item.name !== "string") return false;
+    if (typeof item.qty !== "number" || !Number.isFinite(item.qty)) return false;
+    if (typeof item.unitPrice !== "number" || !Number.isFinite(item.unitPrice)) {
+      return false;
+    }
+  }
+  if (typeof order.total !== "number" || !Number.isFinite(order.total)) {
+    return false;
+  }
+  if (typeof order.category !== "string" || !order.category) return false;
+  if (
+    typeof order.returnWindowDays !== "number" ||
+    !Number.isFinite(order.returnWindowDays)
+  ) {
+    return false;
+  }
+  if (
+    order.returnDeadline !== null &&
+    order.returnDeadline !== undefined &&
+    typeof order.returnDeadline !== "string"
+  ) {
+    return false;
+  }
+  return true;
+}
+
+function isValidPriceAlert(alert: unknown): alert is PriceAlert {
+  if (!isRecord(alert)) return false;
+  return (
+    typeof alert.id === "string" &&
+    typeof alert.productId === "string" &&
+    typeof alert.variantId === "string" &&
+    typeof alert.targetPrice === "number" &&
+    Number.isFinite(alert.targetPrice) &&
+    typeof alert.createdAt === "string"
+  );
+}
+
+function isValidGuardWatch(watch: unknown): watch is GuardWatch {
+  if (!isRecord(watch)) return false;
+  return (
+    typeof watch.orderId === "string" &&
+    typeof watch.itemIndex === "number" &&
+    Number.isFinite(watch.itemIndex) &&
+    typeof watch.paidPrice === "number" &&
+    Number.isFinite(watch.paidPrice) &&
+    typeof watch.monitorUntil === "string" &&
+    typeof watch.livePrice === "number" &&
+    Number.isFinite(watch.livePrice)
+  );
+}
+
+type PersistedDefaults = Pick<
+  CartIQState,
+  | "orders"
+  | "priceAlerts"
+  | "guardWatches"
+  | "readNotificationIds"
+  | "avoidedOverpaySavings"
+  | "sidebarCollapsed"
+>;
+
+function sanitizeArrayField<T>(
+  rawValue: unknown,
+  validator: (item: unknown) => item is T,
+  fallback: T[]
+): T[] | undefined {
+  if (rawValue === undefined) return undefined;
+  if (!Array.isArray(rawValue)) return fallback;
+  const valid = rawValue.filter(validator);
+  if (rawValue.length > 0 && valid.length === 0) return fallback;
+  return valid;
+}
+
+/**
+ * Sanitizes persisted store fields, preserving valid user data and resetting
+ * corrupted or incompatible slices back to safe defaults.
+ */
+export function sanitizePersistedState(
+  persisted: unknown,
+  defaults: PersistedDefaults
+): Partial<CartIQState> {
+  if (!isRecord(persisted)) return {};
+  const next: Partial<CartIQState> = {};
+
+  if (persisted.dataMode === "live" || persisted.dataMode === "demo") {
+    next.dataMode = persisted.dataMode;
+  }
+
+  const orders = sanitizeArrayField(
+    persisted.orders,
+    isValidOrder,
+    defaults.orders
+  );
+  if (orders !== undefined) next.orders = orders;
+
+  const priceAlerts = sanitizeArrayField(
+    persisted.priceAlerts,
+    isValidPriceAlert,
+    defaults.priceAlerts
+  );
+  if (priceAlerts !== undefined) next.priceAlerts = priceAlerts;
+
+  const guardWatches = sanitizeArrayField(
+    persisted.guardWatches,
+    isValidGuardWatch,
+    defaults.guardWatches
+  );
+  if (guardWatches !== undefined) next.guardWatches = guardWatches;
+
+  if (persisted.readNotificationIds !== undefined) {
+    next.readNotificationIds = Array.isArray(persisted.readNotificationIds)
+      ? persisted.readNotificationIds.filter(
+          (id): id is string => typeof id === "string"
+        )
+      : defaults.readNotificationIds;
+  }
+
+  if (persisted.avoidedOverpaySavings !== undefined) {
+    next.avoidedOverpaySavings =
+      typeof persisted.avoidedOverpaySavings === "number" &&
+      Number.isFinite(persisted.avoidedOverpaySavings) &&
+      persisted.avoidedOverpaySavings >= 0
+        ? persisted.avoidedOverpaySavings
+        : defaults.avoidedOverpaySavings;
+  }
+
+  if (persisted.sidebarCollapsed !== undefined) {
+    next.sidebarCollapsed =
+      typeof persisted.sidebarCollapsed === "boolean"
+        ? persisted.sidebarCollapsed
+        : defaults.sidebarCollapsed;
+  }
+
+  return next;
+}
+
+/**
+ * Migrates stored Zustand state across versions and resets incompatible
+ * or corrupted payloads without touching unrelated localStorage entries.
+ */
+export function migrateCartIQState(
+  persistedState: unknown,
+  version: number
+): Partial<CartIQState> {
+  const fresh = createSeedBundle(new Date());
+  const defaults: PersistedDefaults = {
+    orders: fresh.orders,
+    priceAlerts: fresh.priceAlerts,
+    guardWatches: fresh.guardWatches,
+    readNotificationIds: [],
+    avoidedOverpaySavings: fresh.avoidedOverpaySavings,
+    sidebarCollapsed: false,
+  };
+
+  if (version > STORE_VERSION || !isRecord(persistedState)) {
+    return defaults;
+  }
+
+  return {
+    ...defaults,
+    ...sanitizePersistedState(persistedState, defaults),
+  };
+}
+
+/**
+ * Wraps localStorage access so corrupted JSON only removes the store key
+ * (never unrelated localStorage entries) and storage errors never crash.
+ */
+export function createSafeStorage(rawStorage?: StateStorage): StateStorage {
+  const getTarget = (): StateStorage => {
+    if (rawStorage) return rawStorage;
+    try {
+      return typeof window !== "undefined" ? window.localStorage : noopStorage;
+    } catch {
+      return noopStorage;
+    }
+  };
+
+  return {
+    getItem: (name) => {
+      const storage = getTarget();
+      try {
+        const raw = storage.getItem(name);
+        if (raw === null) return null;
+        if (typeof raw !== "string") {
+          try {
+            storage.removeItem(name);
+          } catch {}
+          return null;
+        }
+        const parsed: unknown = JSON.parse(raw);
+        if (!isRecord(parsed)) {
+          try {
+            storage.removeItem(name);
+          } catch {}
+          return null;
+        }
+        return raw;
+      } catch {
+        try {
+          storage.removeItem(name);
+        } catch {}
+        return null;
+      }
+    },
+    setItem: (name, value) => {
+      try {
+        getTarget().setItem(name, value);
+      } catch {}
+    },
+    removeItem: (name) => {
+      try {
+        getTarget().removeItem(name);
+      } catch {}
+    },
+  };
+}
+
 export interface CartIQState {
+  dataMode?: "demo" | "live";
+  setDataMode: (mode: "demo" | "live") => void;
+  catalogUpdatedAt: string;
   // Catalog & seed data
   products: Product[];
   priceHistory: PriceHistoryByProduct;
@@ -40,6 +278,10 @@ export interface CartIQState {
   readNotificationIds: string[];
   avoidedOverpaySavings: number;
   sidebarCollapsed: boolean;
+
+  // First-run & tour state (remembered in localStorage)
+  welcomeShown: boolean;
+  tourCompleted: boolean;
 
   // Ephemeral UI state
   searchQuery: string;
@@ -63,6 +305,7 @@ export interface CartIQState {
     productId: string;
     variantId: string;
     targetPrice: number;
+    seller?: string;
     store?: Store;
   }) => PriceAlert;
   removePriceAlert: (alertId: string) => void;
@@ -83,6 +326,8 @@ const initialSeed = createSeedBundle(new Date());
 export const useCartIQStore = create<CartIQState>()(
   persist(
     (set, get) => ({
+      setDataMode: (dataMode) => set({dataMode}),
+      catalogUpdatedAt: new Date().toISOString(),
       products: initialSeed.products,
       priceHistory: initialSeed.priceHistory,
       storeOffers: initialSeed.storeOffers,
@@ -96,6 +341,10 @@ export const useCartIQStore = create<CartIQState>()(
       avoidedOverpaySavings: initialSeed.avoidedOverpaySavings,
       sidebarCollapsed: false,
 
+      // First-run & tour state (remembered in localStorage)
+      welcomeShown: false,
+      tourCompleted: false,
+
       searchQuery: "",
       receiptDrawerOpen: false,
       highlightedOrderId: null,
@@ -108,6 +357,10 @@ export const useCartIQStore = create<CartIQState>()(
       closeReceiptDrawer: () => set({ receiptDrawerOpen: false }),
       toggleSidebar: () =>
         set((state) => ({ sidebarCollapsed: !state.sidebarCollapsed })),
+
+      setWelcomeShown: (shown: boolean) => set({ welcomeShown: shown }),
+      setTourCompleted: () => set({ tourCompleted: true }),
+      resetTourAndWelcome: () => set({ welcomeShown: false, tourCompleted: false }),
 
       addOrder: (order) =>
         set((state) => {
@@ -163,6 +416,7 @@ export const useCartIQStore = create<CartIQState>()(
           variantId: input.variantId,
           targetPrice: Math.round(input.targetPrice),
           store: input.store,
+          seller: input.seller,
           createdAt: new Date().toISOString(),
         };
         set((state) => ({ priceAlerts: [alert, ...state.priceAlerts] }));
@@ -295,6 +549,7 @@ export const useCartIQStore = create<CartIQState>()(
       resetDemoData: () => {
         const fresh = createSeedBundle(new Date());
         set({
+          catalogUpdatedAt: new Date().toISOString(),
           products: fresh.products,
           priceHistory: fresh.priceHistory,
           storeOffers: fresh.storeOffers,
@@ -307,15 +562,17 @@ export const useCartIQStore = create<CartIQState>()(
           avoidedOverpaySavings: fresh.avoidedOverpaySavings,
           searchQuery: "",
           highlightedOrderId: null,
+          welcomeShown: false,
+          tourCompleted: false,
         });
       },
     }),
     {
-      name: "cartiq-vault-v1",
-      storage: createJSONStorage(() =>
-        typeof window !== "undefined" ? window.localStorage : noopStorage
-      ),
+      name: STORE_STORAGE_KEY,
+      version: STORE_VERSION,
+      storage: createJSONStorage(() => createSafeStorage()),
       partialize: (state) => ({
+        dataMode: state.dataMode,
         orders: state.orders,
         priceAlerts: state.priceAlerts,
         guardWatches: state.guardWatches,
@@ -323,8 +580,20 @@ export const useCartIQStore = create<CartIQState>()(
         avoidedOverpaySavings: state.avoidedOverpaySavings,
         sidebarCollapsed: state.sidebarCollapsed,
       }),
+      migrate: (persistedState, version) =>
+        migrateCartIQState(persistedState, version),
+      merge: (persistedState, currentState) => ({
+        ...currentState,
+        ...sanitizePersistedState(persistedState, currentState),
+      }),
       onRehydrateStorage: () => (state) => {
-        state?.markHydrated();
+        if (state) {
+          state.markHydrated();
+        } else {
+          queueMicrotask(() => {
+            useCartIQStore.getState().markHydrated();
+          });
+        }
       },
     }
   )

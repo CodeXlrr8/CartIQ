@@ -8,10 +8,13 @@ import { cn } from "@/lib/cn";
 import { formatINR } from "@/lib/format";
 import { useCartIQStore } from "@/lib/store";
 import { Button } from "@/components/ui/Button";
+import { ErrorBoundary } from "@/components/ui/ErrorBoundary";
 import { NotificationBell } from "./NotificationBell";
 
 const KNOWN_DOMAINS = [
   "amazon.",
+  "amzn.in/",
+  "a.co/",
   "flipkart.",
   "croma.",
   "reliancedigital.",
@@ -268,7 +271,9 @@ export function TopBar() {
             <span className="hidden sm:inline">Add Receipt</span>
             <span className="sm:hidden">Receipt</span>
           </Button>
-          <NotificationBell />
+          <ErrorBoundary compact section="Notifications">
+            <NotificationBell />
+          </ErrorBoundary>
         </div>
       </div>
     </header>

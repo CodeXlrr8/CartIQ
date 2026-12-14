@@ -54,13 +54,18 @@ export interface StoreOffer {
   store: Store;
   variantId: string;
   price: number;
-  mrp: number;
+  comparisonPrice?: number;
+  mrp: number | null;
   deliveryFee: number;
   platformFee: number;
   bankOffers: BankOffer[];
-  sellerRating: number;
+  seller?: string;
+  link?: string;
+  listingTitle?: string;
+  rating?: number;
+  sellerRating: number | null;
   ratingCount: number;
-  inStock: boolean;
+  inStock: boolean | null;
 }
 
 export interface Review {
@@ -123,6 +128,7 @@ export interface PriceAlert {
   productId: string;
   variantId: string;
   targetPrice: number;
+  seller?: string;
   store?: Store;
   createdAt: string;
   triggeredAt?: string;

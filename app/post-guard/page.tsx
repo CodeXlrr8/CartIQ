@@ -6,13 +6,15 @@ import { Monitoring } from "@/components/guard/Monitoring";
 import { Watchdog } from "@/components/guard/Watchdog";
 import { WarrantyVault } from "@/components/guard/WarrantyVault";
 import { partitionArbitrageWatches } from "@/lib/guard";
-import { AlertOctagon, Zap } from "lucide-react";
+import { AlertOctagon, ArrowRight, Zap } from "lucide-react";
 import { formatINR } from "@/lib/format";
 import { useCartIQStore } from "@/lib/store";
 import { toast } from "@/lib/toast";
 import { CountdownBadge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { EmptyIllustration } from "@/components/ui/EmptyState";
+import { ErrorBoundary } from "@/components/ui/ErrorBoundary";
 import { Skeleton } from "@/components/ui/Skeleton";
 
 export default function PostGuardPage() {
@@ -32,7 +34,12 @@ export default function PostGuardPage() {
   },[hydrated]);
 
   if (!hydrated) {
-    return <Skeleton className="h-72" />;
+    return <div className="space-y-6" role="status">
+      <span className="sr-only">Loading Post-Guard</span>
+      <div className="space-y-2"><Skeleton className="h-8 w-64" /><Skeleton className="h-4 w-96 max-w-full" /></div>
+      <div className="grid gap-4 sm:grid-cols-2"><Skeleton className="h-32" /><Skeleton className="h-32" /></div>
+      <Skeleton className="h-48" />
+    </div>;
   }
 
   const { activeAlerts, monitoring } = partitionArbitrageWatches(guardWatches,orders,now);
@@ -66,16 +73,23 @@ export default function PostGuardPage() {
         </Button>
       </div>
 
+      <ErrorBoundary section="Post-Buy Arbitrage Alerts">
       {/* Active Arbitrage Alerts */}
-      <section id="arbitrage" className="scroll-mt-20 space-y-3">
-        <h2 className="text-sm font-semibold uppercase tracking-wider text-cq-muted">
+      <section id="arbitrage" className="scroll-mt-20 space-y-4">
+        <h2 className="text-lg font-semibold tracking-tight text-cq-text">
           Post-Buy Arbitrage Alerts ({activeAlerts.length})
         </h2>
-        {!activeAlerts.length && <p className="text-sm text-cq-muted">No eligible price drops right now.</p>}
-        {activeAlerts.map(({watch,order,itemName,savings,returnCountdown,productId,variantId,variantLabel}) => {
+        {!activeAlerts.length && <div className="flex flex-col items-center gap-3 rounded-2xl border border-cq-border bg-cq-surface px-6 py-10 text-center">
+          <EmptyIllustration />
+          <p className="text-sm text-cq-muted">No eligible price drops right now.</p>
+          <Link href="/pre-check" className="inline-flex h-9 items-center gap-2 rounded-xl border border-cq-border bg-cq-bg px-4 text-sm text-cq-text transition-colors hover:bg-cq-border">
+            Run a Pre-Check<ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>}
+        {activeAlerts.map(({watch,order,itemName,savings,returnCountdown,productId,variantId,variantLabel}, index) => {
           const params = new URLSearchParams({product:productId ?? itemName, variant:variantId ?? variantLabel ?? ""});
           return (
-            <Card key={`${watch.orderId}-${watch.itemIndex}`} tone="red">
+            <Card key={`${watch.orderId}-${watch.itemIndex}`} tone="red" delay={Math.min(index, 5) * 0.05}>
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div className="space-y-1">
                   <div className="flex flex-wrap items-center gap-2">
@@ -107,10 +121,17 @@ export default function PostGuardPage() {
           );
         })}
       </section>
+      </ErrorBoundary>
 
-      <Monitoring items={monitoring} simulate={simulate} />
-      <Watchdog orders={orders} now={now} />
-      <WarrantyVault orders={orders} now={now} />
+      <ErrorBoundary section="Price monitoring">
+        <Monitoring items={monitoring} simulate={simulate} />
+      </ErrorBoundary>
+      <ErrorBoundary section="Returns and refunds">
+        <Watchdog orders={orders} now={now} />
+      </ErrorBoundary>
+      <ErrorBoundary section="Warranty vault">
+        <WarrantyVault orders={orders} now={now} />
+      </ErrorBoundary>
     </div>
   );
 }

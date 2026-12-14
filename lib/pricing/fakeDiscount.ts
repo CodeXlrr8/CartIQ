@@ -153,3 +153,30 @@ export function detectFakeHikes(
     flaggedDates,
   };
 }
+
+/** Minimum priced days of history before hike detection is meaningful. */
+export const MIN_HISTORY_DAYS = 7;
+
+export function emptyHikes(): HikeDetectionResult {
+  return { detected: false, zones: [], latestZone: null, flaggedDates: new Set() };
+}
+
+export interface HistoryGate {
+  /** False when there is not enough history yet: show "Needs 7+ days of data". */
+  ready: boolean;
+  /** Priced days present in the series. */
+  days: number;
+  hikes: HikeDetectionResult;
+}
+
+/**
+ * Live histories start with one or two points, where a hike verdict would be
+ * noise. Detection runs only once at least `MIN_HISTORY_DAYS` priced days exist,
+ * and only over points that carry an MRP (an advertised discount needs one).
+ */
+export function detectHikesWithGate(series: DailyPricePoint[], visibleStartDate?: string): HistoryGate {
+  const days = series.filter(point => point.inStock && point.price !== null).length;
+  if (days < MIN_HISTORY_DAYS) return { ready: false, days, hikes: emptyHikes() };
+  const withMrp = series.map(point => point.mrp > 0 ? point : { ...point, inStock: false });
+  return { ready: true, days, hikes: detectFakeHikes(withMrp, visibleStartDate) };
+}

@@ -45,6 +45,43 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+/* Shimmer sweep for skeleton placeholders */
+@keyframes cq-shimmer {
+  100% {
+    translate: 100% 0;
+  }
+}
+
+@keyframes cq-draw {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cq-history .recharts-area {
+    animation: cq-draw 300ms ease-out;
+  }
+}
+
+@layer components {
+  main { overflow-wrap: anywhere; }
+  main section > h2 { letter-spacing: -0.025em; }
+  main h3 { letter-spacing: -0.015em; }
+  main .recharts-sector { transition: fill-opacity 150ms; }
+  main a[class*="rounded"] { transition: background-color 150ms, scale 150ms; }
+  main a[class*="rounded"]:active { scale: 0.97; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 .cq-red-tint {
   background-color: var(--cq-red-tint);
   border-color: var(--cq-red);
